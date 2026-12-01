@@ -1,0 +1,48 @@
+
+=== Cardiovascular disease, 70k exams (OpenML #45547; licence unknown)
+    n=69,976  outcome rate 50.0%  inputs 12  duplicates removed 24
+  Majority baseline    AUROC 0.500±0.000  acc 0.500  bal.acc 0.500  Brier 0.250  calib.err 0.000
+  Logistic regression  AUROC 0.792±0.000  acc 0.729  bal.acc 0.729  Brier 0.186  calib.err 0.033
+  Random forest        AUROC 0.802±0.000  acc 0.736  bal.acc 0.736  Brier 0.180  calib.err 0.012
+  XGBoost              AUROC 0.803±0.000  acc 0.737  bal.acc 0.737  Brier 0.180  calib.err 0.004
+  LightGBM             AUROC 0.801±0.000  acc 0.736  bal.acc 0.736  Brier 0.180  calib.err 0.008
+
+=== CDC Diabetes Health Indicators, BRFSS survey (UCI #891)
+    n=229,474  outcome rate 15.3%  inputs 21  duplicates removed 24,206
+  Majority baseline    AUROC 0.500±0.000  acc 0.847  bal.acc 0.500  Brier 0.130  calib.err 0.000
+  Logistic regression  AUROC 0.807±0.000  acc 0.850  bal.acc 0.564  Brier 0.108  calib.err 0.012
+  Random forest        AUROC 0.813±0.000  acc 0.853  bal.acc 0.546  Brier 0.106  calib.err 0.011
+  XGBoost              AUROC 0.817±0.000  acc 0.854  bal.acc 0.571  Brier 0.105  calib.err 0.002
+  LightGBM             AUROC 0.817±0.000  acc 0.854  bal.acc 0.572  Brier 0.105  calib.err 0.002
+
+=== HCV data: liver disease vs blood donor (UCI #571, CC BY 4.0)
+    n=608  outcome rate 12.3%  inputs 12  duplicates removed 0
+  Majority baseline    AUROC 0.500±0.000  acc 0.877  bal.acc 0.500  Brier 0.108  calib.err 0.000
+  Logistic regression  AUROC 0.968±0.005  acc 0.961  bal.acc 0.861  Brier 0.032  calib.err 0.015
+  Random forest        AUROC 0.981±0.001  acc 0.968  bal.acc 0.892  Brier 0.028  calib.err 0.039
+  XGBoost              AUROC 0.983±0.001  acc 0.982  bal.acc 0.941  Brier 0.014  calib.err 0.013
+  LightGBM             AUROC 0.990±0.001  acc 0.986  bal.acc 0.950  Brier 0.013  calib.err 0.015
+
+=== NHANES 2017-18: diabetes, screening WITHOUT glucose/HbA1c (adults 20+)
+    n=5,018  outcome rate 21.2%  inputs 17  duplicates removed 0
+  Majority baseline    AUROC 0.500±0.000  acc 0.788  bal.acc 0.500  Brier 0.167  calib.err 0.000
+  Logistic regression  AUROC 0.818±0.001  acc 0.813  bal.acc 0.638  Brier 0.129  calib.err 0.018
+  Random forest        AUROC 0.823±0.001  acc 0.816  bal.acc 0.615  Brier 0.128  calib.err 0.022
+  XGBoost              AUROC 0.828±0.002  acc 0.818  bal.acc 0.655  Brier 0.126  calib.err 0.020
+  LightGBM             AUROC 0.822±0.003  acc 0.815  bal.acc 0.655  Brier 0.130  calib.err 0.044
+
+=== NHANES 2017-18: CKD, screening WITHOUT creatinine/urine albumin (adults 20+)
+    n=4,827  outcome rate 19.1%  inputs 17  duplicates removed 0
+  Majority baseline    AUROC 0.500±0.000  acc 0.809  bal.acc 0.500  Brier 0.155  calib.err 0.000
+  Logistic regression  AUROC 0.796±0.001  acc 0.835  bal.acc 0.634  Brier 0.120  calib.err 0.012
+  Random forest        AUROC 0.804±0.002  acc 0.838  bal.acc 0.624  Brier 0.119  calib.err 0.020
+  XGBoost              AUROC 0.800±0.002  acc 0.837  bal.acc 0.652  Brier 0.120  calib.err 0.016
+  LightGBM             AUROC 0.793±0.002  acc 0.836  bal.acc 0.652  Brier 0.122  calib.err 0.038
+
+=== NHANES 2017-18: ever told heart failure/CHD/angina/MI/stroke (cross-sectional)
+    n=5,459  outcome rate 12.0%  inputs 16  duplicates removed 40
+  Majority baseline    AUROC 0.500±0.000  acc 0.880  bal.acc 0.500  Brier 0.105  calib.err 0.000
+  Logistic regression  AUROC 0.841±0.000  acc 0.879  bal.acc 0.562  Brier 0.086  calib.err 0.010
+  Random forest        AUROC 0.835±0.003  acc 0.879  bal.acc 0.532  Brier 0.087  calib.err 0.009
+  XGBoost              AUROC 0.829±0.001  acc 0.879  bal.acc 0.562  Brier 0.089  calib.err 0.017
+  LightGBM             AUROC 0.823±0.002  acc 0.877  bal.acc 0.566  Brier 0.092  calib.err 0.037
