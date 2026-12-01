@@ -1,164 +1,198 @@
-# DDHT — Doctor Decision Helper Tool
+<div align="center">
 
-A frontend prototype of a healthcare record management system where **patients**
-manage their own medical records and **doctors** can access a patient's records
-only when strict, explicit conditions are met.
+# DDHT · Doctor Decision Helper Tool
 
-This is an **academic prototype**. It is not a production medical system, does
-not provide medical advice, and is not intended for real clinical use.
+**Patient-controlled medical records, a record-grounded AI assistant, and measured decision support for doctors.**
 
-## Purpose
+IT314 Software Engineering · Autumn 2026 · Group project led by **Sriram Abbaraju**
 
-DDHT demonstrates a centralized system for:
+![React](https://img.shields.io/badge/React_19-20232a?logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_4-0F172A?logo=tailwindcss&logoColor=38BDF8)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-610_passing-c81e2e)
+![Coverage](https://img.shields.io/badge/coverage-98%25-c81e2e)
 
-- **Patients** to view, manage, and upload their own medical records, and to
-  control exactly which doctors can see them.
-- **Doctors** to search for patients and view their history — but only for
-  patients who meet the platform's access rule (see below).
-- **Administrators** to manage users, verify doctors, and audit every access
-  attempt made on the platform.
+<img src="docs/readme/sign-in.jpg" alt="DDHT sign-in page" width="900">
 
-## No AI
+</div>
 
-This prototype intentionally contains **no AI, LLM, RAG, embeddings, vector
-databases, LangChain, external AI APIs, OCR, or automated medical
-recommendations of any kind**. All diagnoses, prescriptions, consultations,
-and record data are predefined, static mock data or data created through the
-UI by the user during a session. Any AI capability for the broader DDHT
-project is explicitly out of scope for this build.
-
-## The core access-control rule
-
-This is the single most important business rule in the application:
-
-> A doctor may access a patient's medical records **only if**:
-> 1. The doctor has previously treated the patient, **AND**
-> 2. The patient has explicitly authorized that doctor to view their records.
->
-> If either condition is false, access is denied — no exceptions.
-
-This logic lives in one place, `src/utils/accessControl.js`
-(`canAccessPatient`, `grantAccess`, `revokeAccess`), and every UI surface —
-patient search, dashboards, consent management — reads from it rather than
-hardcoding access decisions.
-
-When access is denied, **no medical data is ever rendered** — not diagnoses,
-prescriptions, history, consultations, or documents. Only the patient's name
-and the specific denial reason are shown.
-
-## Features
-
-- **Role-based login** for Patient, Doctor, and Administrator, with one-click
-  demo account fill-in and easy account switching.
-- **Doctor workspace**: dashboard with stats and recent activity, patient
-  search with a visually explicit access-decision panel, and (once access is
-  granted) tabs for Profile, Timeline, Medical Records, Diagnoses,
-  Prescriptions, Consultations, and Documents.
-- **Patient portal**: dashboard, profile, medical records (with type/date
-  filtering), chronological medical timeline, document upload (simulated),
-  and consent management to grant/revoke doctor access in real time.
-- **Admin console**: system-wide dashboard, user management (view,
-  activate/deactivate), doctor verification, and a full access-history audit
-  log (every granted and denied attempt, with reasons).
-- **Consistent design system**: sidebar/header navigation, dashboard cards,
-  status badges (icon + text, never color alone), tables, timelines, modals,
-  toasts, search/filter bars, empty states, and error messages.
-- **Record preservation**: records and documents added by doctors can never be
-  deleted. A patient can delete only a document they uploaded themselves
-  (after a confirmation step); doctors and admins have no delete option.
-- **Responsive layout**: usable from mobile through desktop, with a
-  collapsible sidebar on small screens.
-
-## Technology stack
-
-- [React 19](https://react.dev/) + [Vite](https://vite.dev/)
-- [React Router v7](https://reactrouter.com/) for client-side routing
-- [Tailwind CSS v4](https://tailwindcss.com/) for styling
-- [lucide-react](https://lucide.dev/) for icons
-- Plain JavaScript (JSX), no TypeScript
-- All data is **mock data held in React state** (Context API) — there is no
-  backend, database, or server. Changes made during a session (uploads,
-  consent grants/revokes, user activation, doctor verification) live only in
-  memory and reset on a full page reload.
-
-## Installation & running
-
-```bash
-npm install
-npm run dev
-```
-
-Then open the URL Vite prints (typically `http://localhost:5173`).
-
-Other scripts:
-
-```bash
-npm run build     # production build
-npm run preview   # preview the production build
-npm run lint       # run oxlint
-```
-
-## Demo credentials
-
-All demo accounts are shown directly on the login page with one-click fill.
-
-| Role          | Email               | Password    | Notes                                   |
-|---------------|----------------------|-------------|------------------------------------------|
-| Doctor        | doctor@ddht.demo     | doctor123   | Dr. Raj Mehta — General Physician        |
-| Patient       | patient@ddht.demo    | patient123  | Rahul Sharma — has an authorized doctor  |
-| Administrator | admin@ddht.demo      | admin123    | Meera Joshi — system administrator       |
-
-Additional demo doctors and patients (same password pattern: `doctor123` /
-`patient123`) are seeded for a richer demo — see `src/data/mockData.js`.
-
-## Main user flows
-
-### Doctor: access granted
-
-Login as Doctor → Patient Search → search "Rahul Sharma" → both
-`previouslyVisited` and `authorized` are `true` → **Access Granted** → full
-profile, history, timeline, records, diagnoses, prescriptions, consultations,
-and documents become visible.
-
-### Doctor: access denied (not authorized)
-
-Search "Priya Shah" → previously treated, but **not authorized** → **Access
-Denied** — "The patient has not authorized you to access their medical
-records." No medical data is shown.
-
-### Doctor: access denied (never treated)
-
-Search "Aman Patel" → authorized, but **never previously treated** →
-**Access Denied** — "You have not previously treated this patient." No
-medical data is shown.
-
-### Patient: consent revoke
-
-Login as Patient (Rahul Sharma) → Consent Management → Revoke Access on
-Dr. Raj Mehta → log back in as that doctor and search for Rahul again →
-access is now denied immediately, reflecting the revoked consent.
-
-### Admin: verification & audit
-
-Login as Administrator → Doctor Verification → verify a pending doctor →
-Access History → see every granted/denied attempt across the system, with
-filters by result and doctor.
-
-## Prototype limitations
-
-- **No backend or persistence.** All state lives in memory via React
-  Context. A full page reload (or closing the tab) resets everything back to
-  the seeded mock data.
-- **No real authentication.** Login is a simple mock credential check against
-  a static user list — not suitable for production use.
-- **No real file storage.** "Uploaded" documents are simulated: metadata is
-  recorded and a text preview is generated, but no actual file is stored or
-  transmitted anywhere.
-- **No AI, medical reasoning, or decision support** of any kind — this is
-  intentional and out of scope for this build.
-- Data is fictional and for demonstration only; it does not represent real
-  patients, doctors, or medical records.
+> [!NOTE]
+> Academic project. Every patient, doctor and record in this repository is **fictional**. DDHT is not a medical device and must not be used for real clinical decisions.
 
 ---
 
-DDHT Prototype — Academic Demonstration Only.
+## Contents
+
+- [Why DDHT](#why-ddht)
+- [What it does](#what-it-does)
+- [Screenshots](#screenshots)
+- [How it works](#how-it-works)
+- [The access rule](#the-access-rule)
+- [Tech stack](#tech-stack)
+- [Run it locally](#run-it-locally)
+- [Repository layout](#repository-layout)
+- [How we built it: sprints](#how-we-built-it-sprints)
+- [Team](#team)
+- [Sprint 1 prototype](#sprint-1-prototype)
+
+---
+
+## Why DDHT
+
+A patient's history is usually scattered across hospitals, paper reports and phone photos. A doctor seeing them for the
+first time has minutes to understand it. DDHT puts the record in one place, **lets the patient decide who may see it**,
+and gives the doctor tools that read the record for them, without ever making the decision for them.
+
+## What it does
+
+| For | Features |
+|---|---|
+| 🧑 **Patients** | Sign up with email verification · book a visit through a short chat with health questions · upload reports (checked automatically) · records, medicines, test reports and timeline · grant, revoke or answer doctors' consent requests · see who viewed their data |
+| 🩺 **Doctors** | Apply online and get verified · patient workspace with the patient's latest answers shown first · **AI assistant**: history summary, questions and report comparison, every statement linked to its source · **Decision support**: lab trends, published risk scores, a measured heart model, medicine-safety checks · availability and appointments |
+| 🛎️ **Reception** | Confirm or reschedule visits · check patients in and record vitals and symptoms |
+| 🛡️ **Admins** | Review doctor applications · manage users · full audit log of every access, AI query and consent change · seasonal local diseases per city |
+
+**Safety by design**
+
+- The AI only sees the authorized patient's own records and cites them; it **refuses to diagnose or prescribe**.
+- Numbers in decision support come from published formulas and a measured model, **never from the language model**.
+- Admins run the system but **cannot read medical records**. Dark mode for every role.
+
+## Screenshots
+
+| Patient home | Doctor workspace |
+|---|---|
+| <img src="docs/readme/patient-home.jpg" alt="Patient home"> | <img src="docs/readme/doctor-workspace.jpg" alt="Doctor workspace"> |
+| **AI history summary with sources** | **Decision support** |
+| <img src="docs/readme/doctor-ai-summary.jpg" alt="AI summary"> | <img src="docs/readme/decision-support.jpg" alt="Decision support"> |
+| **Patient controls doctor access** | **Admin console** |
+| <img src="docs/readme/patient-consent.jpg" alt="Doctor access"> | <img src="docs/readme/admin-dashboard.jpg" alt="Admin console"> |
+| **Dark mode: patient** | **Dark mode: doctor** |
+| <img src="docs/readme/patient-home-dark.jpg" alt="Patient dark mode"> | <img src="docs/readme/decision-support-dark.jpg" alt="Doctor dark mode"> |
+
+## How it works
+
+<img src="docs/readme/architecture.png" alt="Architecture" width="850">
+
+<details>
+<summary><b>End-to-end workflow</b> (patient → reception → doctor → AI and decision support → audit)</summary>
+
+<br>
+<img src="docs/readme/workflow.png" alt="System workflow">
+</details>
+
+<details>
+<summary><b>Use cases by role</b></summary>
+
+<br>
+<img src="docs/readme/use-cases.png" alt="Use cases">
+</details>
+
+**The AI pipeline.** Uploaded PDFs are checked, their text is extracted (PyMuPDF), split into chunks and embedded into a
+Chroma index tagged with the patient's ID. When a doctor asks a question, the server first re-checks consent, then searches
+**only that patient's** chunks and sends them to the model. The main model is GPT-OSS 120B on Groq; if it is busy or out of
+quota, GPT-OSS 20B, Gemini 2.5 Flash and a local MedGemma take over automatically.
+
+**Decision support.** Lab values are read from report text with regular expressions (every value traceable to its page).
+On top of them run published formulas (eGFR, FIB-4, ASCVD risk, anaemia and diabetes ranges), a heart-disease logistic
+regression model (AUROC 0.90 on the Cleveland data, chosen after benchmarking 7 algorithms) and cited medicine-interaction
+rules. Missing inputs are asked for, never guessed.
+
+## The access rule
+
+> A doctor can open a patient's records **only while the patient's consent is granted**. Doctors can send a consent
+> request; the patient approves or declines. Revoking consent blocks access immediately.
+
+The rule is enforced in one place on the server (`access_control`) and used by every records, documents, upload and AI
+endpoint. A refused request returns no medical data, and every attempt, granted or denied, is written to the audit log.
+
+## Tech stack
+
+| Layer | Technology |
+|---|---|
+| Frontend | React 19, Vite, Tailwind CSS 4, React Router 7, lucide-react |
+| Backend | FastAPI, SQLAlchemy, Pydantic, Alembic (14 migrations), JWT + bcrypt |
+| Database | PostgreSQL (31 tables) |
+| AI | Groq GPT-OSS 120B with automatic fallbacks, Chroma vector store, all-MiniLM embeddings (Ollama), PyMuPDF |
+| Decision support | NumPy inference of a scikit-learn model, published clinical formulas |
+| Testing | pytest (610 tests, 98% coverage), oxlint |
+
+## Run it locally
+
+The full system lives in [`full-system/`](full-system). Setup, environment variables and demo accounts are in
+**[full-system/README.md](full-system/README.md)**. In short:
+
+```bash
+cd full-system
+./start.sh --no-tunnel   # PostgreSQL, API (port 8000) and web app (http://localhost:5174)
+./start.sh               # same, plus a temporary public HTTPS link
+./stop.sh                # stop everything
+```
+
+Demo accounts (fictional, local only): `patient@ddht.demo` / `patient123`, `doctor@ddht.demo` / `doctor123`,
+`reception@ddht.demo` / `reception123`, `admin@ddht.demo` / `admin123`.
+
+## Repository layout
+
+```text
+.
+├── full-system/            The complete application
+│   ├── backend/app/
+│   │   ├── modules/        auth · records · appointments · booking · doctors · admin · ai · decision_support
+│   │   └── shared/         access_control · audit · storage · document_processing
+│   ├── backend/tests/      pytest suite
+│   ├── frontend/src/       React app (features/, pages/, components/)
+│   ├── ml/                 model training and benchmarks
+│   ├── docs/               test report, pipeline review and diagrams
+│   ├── ARCHITECTURE.md
+│   └── IMPLEMENTATION_CHECKLIST.md
+├── src/                    Sprint 1 prototype (React, mock data)
+└── docs/readme/            images used in this README
+```
+
+## How we built it: sprints
+
+Sprint 1 was the frontend prototype. The full system was built in Sprints 2 to 5: **each sprint, each group built one whole
+module**, and every member committed their own files from their own GitHub account. Each sprint ended with one reviewed
+pull request per group and a GitHub release.
+
+| Group | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 |
+|---|---|---|---|---|
+| **Group 1** | Database, core & consent | Project setup & shared UI | Patient records & doctor workspace | Documentation |
+| **Group 2** | Documents & uploads | Booking chat | AI assistant | Decision support + ML |
+| **Group 3** | Authentication | Doctor sign-up | Appointments & reception | Admin |
+
+## Team
+
+**Group leader: Sriram Abbaraju**
+
+| Group 1 | Group 2 | Group 3 |
+|---|---|---|
+| Anmol | **Sriram Abbaraju** (leader) | Nena |
+| Sahil | Parth | Alvitha |
+| Ram | Yash | Harsh |
+
+Course: IT314 Software Engineering, Autumn 2026 · Instructor: Prof. Saurabh Tiwari
+
+---
+
+## Sprint 1 prototype
+
+The repository root still contains the original **frontend-only prototype** (Sprint 1): React pages with mock data, no
+backend and no AI. It demonstrates the first version of the access rule (previous visit **and** consent), checked in
+`src/utils/accessControl.js`.
+
+```bash
+npm install
+npm run dev       # http://localhost:5173
+```
+
+Demo accounts are shown on its login page (`doctor@ddht.demo` / `doctor123`, `patient@ddht.demo` / `patient123`,
+`admin@ddht.demo` / `admin123`). All prototype data lives in memory and resets on reload.
+
+<div align="center">
+<br>
+<sub>DDHT · IT314 Software Engineering · Autumn 2026 · All data is fictional · Not for clinical use</sub>
+</div>
