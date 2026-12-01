@@ -1,0 +1,585 @@
+{
+ "variants": {
+  "clinic": {
+   "inputs": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg"
+   ],
+   "numeric": [
+    {
+     "name": "age",
+     "median": 56.0,
+     "mean": 54.43894389438944,
+     "scale": 9.02373483119838
+    },
+    {
+     "name": "sex",
+     "median": 1.0,
+     "mean": 0.6798679867986799,
+     "scale": 0.46652707030245294
+    },
+    {
+     "name": "trestbps",
+     "median": 130.0,
+     "mean": 131.68976897689768,
+     "scale": 17.570681239512478
+    },
+    {
+     "name": "chol",
+     "median": 241.0,
+     "mean": 246.69306930693068,
+     "scale": 51.6914064726489
+    },
+    {
+     "name": "fbs",
+     "median": 0.0,
+     "mean": 0.1485148514851485,
+     "scale": 0.3556096038825341
+    }
+   ],
+   "categorical": [
+    {
+     "name": "cp",
+     "mode": 4.0,
+     "categories": [
+      1.0,
+      2.0,
+      3.0,
+      4.0
+     ]
+    },
+    {
+     "name": "restecg",
+     "mode": 0.0,
+     "categories": [
+      0.0,
+      1.0,
+      2.0
+     ]
+    }
+   ],
+   "coef": [
+    0.4575897328885759,
+    0.8580003024769098,
+    0.2843288100276326,
+    0.19964227492455758,
+    0.011113042136086826,
+    -0.5449109139115729,
+    -0.6195622715540383,
+    -0.5372996432899191,
+    1.6998401819276499,
+    -0.4301083162934214,
+    0.45630568280747474,
+    -0.02813001334193709
+   ],
+   "intercept": -0.5878694305517577,
+   "fixtures": [
+    {
+     "inputs": {
+      "age": 52.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 125.0,
+      "chol": 212.0,
+      "fbs": 0.0,
+      "restecg": 0.0
+     },
+     "probability": 0.7109618522757802
+    },
+    {
+     "inputs": {
+      "age": 41.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 130.0,
+      "chol": 204.0,
+      "fbs": 0.0,
+      "restecg": 2.0
+     },
+     "probability": 0.033430675548068264
+    },
+    {
+     "inputs": {
+      "age": 52.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 152.0,
+      "chol": 298.0,
+      "fbs": 1.0,
+      "restecg": 0.0
+     },
+     "probability": 0.367169851724323
+    },
+    {
+     "inputs": {
+      "age": 42.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 120.0,
+      "chol": 240.0,
+      "fbs": 1.0,
+      "restecg": 0.0
+     },
+     "probability": 0.14360154555853719
+    },
+    {
+     "inputs": {
+      "age": 62.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 160.0,
+      "chol": 164.0,
+      "fbs": 0.0,
+      "restecg": 2.0
+     },
+     "probability": 0.5868592421093802
+    },
+    {
+     "inputs": {
+      "age": 44.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 112.0,
+      "chol": 290.0,
+      "fbs": 0.0,
+      "restecg": 2.0
+     },
+     "probability": 0.7285438050092433
+    },
+    {
+     "inputs": {
+      "age": 58.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 150.0,
+      "chol": 270.0,
+      "fbs": 0.0,
+      "restecg": 2.0
+     },
+     "probability": 0.9033359703045198
+    },
+    {
+     "inputs": {
+      "age": 56.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 130.0,
+      "chol": 256.0,
+      "fbs": 1.0,
+      "restecg": 2.0
+     },
+     "probability": 0.3893213278673942
+    },
+    {
+     "inputs": {
+      "age": 69.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 160.0,
+      "chol": 234.0,
+      "fbs": 1.0,
+      "restecg": 2.0
+     },
+     "probability": 0.6460998131914106
+    },
+    {
+     "inputs": {
+      "age": 60.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 120.0,
+      "chol": 178.0,
+      "fbs": 1.0,
+      "restecg": 0.0
+     },
+     "probability": 0.04966569706320399
+    },
+    {
+     "inputs": {
+      "age": 66.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 146.0,
+      "chol": 278.0,
+      "fbs": 0.0,
+      "restecg": 2.0
+     },
+     "probability": 0.1870090853410614
+    },
+    {
+     "inputs": {
+      "age": 58.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 120.0,
+      "chol": 284.0,
+      "fbs": 0.0,
+      "restecg": 2.0
+     },
+     "probability": 0.3738024101177505
+    }
+   ]
+  },
+  "full": {
+   "inputs": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+   ],
+   "numeric": [
+    {
+     "name": "age",
+     "median": 56.0,
+     "mean": 54.43894389438944,
+     "scale": 9.02373483119838
+    },
+    {
+     "name": "sex",
+     "median": 1.0,
+     "mean": 0.6798679867986799,
+     "scale": 0.46652707030245294
+    },
+    {
+     "name": "trestbps",
+     "median": 130.0,
+     "mean": 131.68976897689768,
+     "scale": 17.570681239512478
+    },
+    {
+     "name": "chol",
+     "median": 241.0,
+     "mean": 246.69306930693068,
+     "scale": 51.6914064726489
+    },
+    {
+     "name": "fbs",
+     "median": 0.0,
+     "mean": 0.1485148514851485,
+     "scale": 0.3556096038825341
+    },
+    {
+     "name": "thalach",
+     "median": 153.0,
+     "mean": 149.6072607260726,
+     "scale": 22.83722455049312
+    },
+    {
+     "name": "exang",
+     "median": 0.0,
+     "mean": 0.32673267326732675,
+     "scale": 0.4690185854386935
+    },
+    {
+     "name": "oldpeak",
+     "median": 0.8,
+     "mean": 1.0396039603960396,
+     "scale": 1.1591574732421364
+    },
+    {
+     "name": "ca",
+     "median": 0.0,
+     "mean": 0.6633663366336634,
+     "scale": 0.9328323142577896
+    }
+   ],
+   "categorical": [
+    {
+     "name": "cp",
+     "mode": 4.0,
+     "categories": [
+      1.0,
+      2.0,
+      3.0,
+      4.0
+     ]
+    },
+    {
+     "name": "restecg",
+     "mode": 0.0,
+     "categories": [
+      0.0,
+      1.0,
+      2.0
+     ]
+    },
+    {
+     "name": "slope",
+     "mode": 1.0,
+     "categories": [
+      1.0,
+      2.0,
+      3.0
+     ]
+    },
+    {
+     "name": "thal",
+     "mode": 3.0,
+     "categories": [
+      3.0,
+      6.0,
+      7.0
+     ]
+    }
+   ],
+   "coef": [
+    -0.10461475606663878,
+    0.6504631954805024,
+    0.37314884409958665,
+    0.21300196353083664,
+    -0.1377621887504294,
+    -0.37517679889009986,
+    0.3735690277715817,
+    0.39786263388496107,
+    1.0923263027574042,
+    -0.6522064269572961,
+    0.13020260708033837,
+    -0.5751627597435348,
+    1.0971888461122747,
+    -0.27179879981956484,
+    0.10920492230160476,
+    0.16261614400974156,
+    -0.4656127402961704,
+    0.5191479783569438,
+    -0.05351297156899237,
+    -0.4579308291159769,
+    -0.3166399018202633,
+    0.774592997428022
+   ],
+   "intercept": -0.41625886893517033,
+   "fixtures": [
+    {
+     "inputs": {
+      "age": 52.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 125.0,
+      "chol": 212.0,
+      "fbs": 0.0,
+      "restecg": 0.0,
+      "thalach": 168.0,
+      "exang": 0.0,
+      "oldpeak": 1.0,
+      "slope": 1.0,
+      "ca": 2.0,
+      "thal": 7.0
+     },
+     "probability": 0.8759273970108503
+    },
+    {
+     "inputs": {
+      "age": 41.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 130.0,
+      "chol": 204.0,
+      "fbs": 0.0,
+      "restecg": 2.0,
+      "thalach": 172.0,
+      "exang": 0.0,
+      "oldpeak": 1.4,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+     },
+     "probability": 0.03645377717402241
+    },
+    {
+     "inputs": {
+      "age": 52.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 152.0,
+      "chol": 298.0,
+      "fbs": 1.0,
+      "restecg": 0.0,
+      "thalach": 178.0,
+      "exang": 0.0,
+      "oldpeak": 1.2,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+     },
+     "probability": 0.3301662788620411
+    },
+    {
+     "inputs": {
+      "age": 42.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 120.0,
+      "chol": 240.0,
+      "fbs": 1.0,
+      "restecg": 0.0,
+      "thalach": 194.0,
+      "exang": 0.0,
+      "oldpeak": 0.8,
+      "slope": 3.0,
+      "ca": 0.0,
+      "thal": 7.0
+     },
+     "probability": 0.08272799358389209
+    },
+    {
+     "inputs": {
+      "age": 62.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 160.0,
+      "chol": 164.0,
+      "fbs": 0.0,
+      "restecg": 2.0,
+      "thalach": 145.0,
+      "exang": 0.0,
+      "oldpeak": 6.2,
+      "slope": 3.0,
+      "ca": 3.0,
+      "thal": 7.0
+     },
+     "probability": 0.9943469083647224
+    },
+    {
+     "inputs": {
+      "age": 44.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 112.0,
+      "chol": 290.0,
+      "fbs": 0.0,
+      "restecg": 2.0,
+      "thalach": 153.0,
+      "exang": 0.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+     },
+     "probability": 0.5066483223020832
+    },
+    {
+     "inputs": {
+      "age": 58.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 150.0,
+      "chol": 270.0,
+      "fbs": 0.0,
+      "restecg": 2.0,
+      "thalach": 111.0,
+      "exang": 1.0,
+      "oldpeak": 0.8,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+     },
+     "probability": 0.9176996765513844
+    },
+    {
+     "inputs": {
+      "age": 56.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 130.0,
+      "chol": 256.0,
+      "fbs": 1.0,
+      "restecg": 2.0,
+      "thalach": 142.0,
+      "exang": 1.0,
+      "oldpeak": 0.6,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 6.0
+     },
+     "probability": 0.5936524719473458
+    },
+    {
+     "inputs": {
+      "age": 69.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 160.0,
+      "chol": 234.0,
+      "fbs": 1.0,
+      "restecg": 2.0,
+      "thalach": 131.0,
+      "exang": 0.0,
+      "oldpeak": 0.1,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 3.0
+     },
+     "probability": 0.44252949564588456
+    },
+    {
+     "inputs": {
+      "age": 60.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 120.0,
+      "chol": 178.0,
+      "fbs": 1.0,
+      "restecg": 0.0,
+      "thalach": 96.0,
+      "exang": 0.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+     },
+     "probability": 0.010216223080338028
+    },
+    {
+     "inputs": {
+      "age": 66.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 146.0,
+      "chol": 278.0,
+      "fbs": 0.0,
+      "restecg": 2.0,
+      "thalach": 152.0,
+      "exang": 0.0,
+      "oldpeak": 0.0,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 3.0
+     },
+     "probability": 0.16502896460892635
+    },
+    {
+     "inputs": {
+      "age": 58.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 120.0,
+      "chol": 284.0,
+      "fbs": 0.0,
+      "restecg": 2.0,
+      "thalach": 160.0,
+      "exang": 0.0,
+      "oldpeak": 1.8,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+     },
+     "probability": 0.34503883761224446
+    }
+   ]
+  }
+ },
+ "outcome": "coronary artery disease: >50% narrowing of a major coronary artery on angiography"
+}
