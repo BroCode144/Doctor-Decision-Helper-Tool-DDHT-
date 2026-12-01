@@ -5,40 +5,40 @@
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Manrope", ui-sans-serif, system-ui, sans-serif;
 
-  /* Primary — blue (#2563EB = brand-600) */
-  --color-brand-50: #eff6ff;
-  --color-brand-100: #dbeafe;
-  --color-brand-200: #bfdbfe;
-  --color-brand-300: #93c5fd;
-  --color-brand-400: #60a5fa;
-  --color-brand-500: #3b82f6;
-  --color-brand-600: #2563eb;
-  --color-brand-700: #1d4ed8;
-  --color-brand-800: #1e40af;
-  --color-brand-900: #1e3a8a;
-  --color-brand-950: #172554;
+  /* Primary — crimson red (#C81E2E = brand-600) */
+  --color-brand-50: #fff1f2;
+  --color-brand-100: #ffe1e3;
+  --color-brand-200: #ffc7cb;
+  --color-brand-300: #ff9ea4;
+  --color-brand-400: #f8636c;
+  --color-brand-500: #e5283a;
+  --color-brand-600: #c81e2e;
+  --color-brand-700: #a8172a;
+  --color-brand-800: #8b1626;
+  --color-brand-900: #761724;
+  --color-brand-950: #41070f;
 
-  /* Secondary — sky (#0EA5E9 = accent-500) */
-  --color-accent-50: #f0f9ff;
-  --color-accent-100: #e0f2fe;
-  --color-accent-200: #bae6fd;
-  --color-accent-400: #38bdf8;
-  --color-accent-500: #0ea5e9;
-  --color-accent-600: #0284c7;
-  --color-accent-700: #0369a1;
+  /* Secondary — same red family */
+  --color-accent-50: #fff1f2;
+  --color-accent-100: #ffe1e3;
+  --color-accent-200: #ffc7cb;
+  --color-accent-400: #f8636c;
+  --color-accent-500: #e5283a;
+  --color-accent-600: #c81e2e;
+  --color-accent-700: #a8172a;
 
-  /* Neutrals — slate (background #F8FAFC = ink-50, text #0F172A = ink-900) */
-  --color-ink-50: #f8fafc;
-  --color-ink-100: #f1f5f9;
-  --color-ink-200: #e2e8f0;
-  --color-ink-300: #cbd5e1;
-  --color-ink-400: #94a3b8;
-  --color-ink-500: #64748b;
-  --color-ink-600: #475569;
-  --color-ink-700: #334155;
-  --color-ink-800: #1e293b;
-  --color-ink-900: #0f172a;
-  --color-ink-950: #020617;
+  /* Neutrals — plain grey/black (background #FAFAFA = ink-50, text #171717 = ink-900) */
+  --color-ink-50: #fafafa;
+  --color-ink-100: #f4f4f4;
+  --color-ink-200: #e5e5e5;
+  --color-ink-300: #d4d4d4;
+  --color-ink-400: #a3a3a3;
+  --color-ink-500: #737373;
+  --color-ink-600: #525252;
+  --color-ink-700: #404040;
+  --color-ink-800: #262626;
+  --color-ink-900: #171717;
+  --color-ink-950: #0a0a0a;
 }
 
 html,
@@ -163,21 +163,21 @@ body {
 
 html.dark {
   color-scheme: dark;
-  --surface: #111a2e;
-  --color-ink-50: #0a1120;
-  --color-ink-100: #172137;
-  --color-ink-200: #223049;
-  --color-ink-300: #334155;
-  --color-ink-400: #7b8aa0;
-  --color-ink-500: #94a3b8;
-  --color-ink-600: #b4c0d0;
-  --color-ink-700: #cbd5e1;
-  --color-ink-800: #e2e8f0;
-  --color-ink-900: #f1f5f9;
-  --color-red-50: #302031;
-  --color-red-100: #3d2232;
-  --color-red-200: #582735;
-  --color-red-300: #802f39;
+  --surface: #262628;
+  --color-ink-50: #1b1b1d;
+  --color-ink-100: #2e2e31;
+  --color-ink-200: #3c3c40;
+  --color-ink-300: #4d4d52;
+  --color-ink-400: #9a9aa0;
+  --color-ink-500: #b0b0b6;
+  --color-ink-600: #c6c6cb;
+  --color-ink-700: #dadade;
+  --color-ink-800: #ededf0;
+  --color-ink-900: #f8f8f9;
+  --color-red-50: #3b2022;
+  --color-red-100: #48252a;
+  --color-red-200: #5f2b31;
+  --color-red-300: #82343b;
   --color-red-700: #fca5a5;
   --color-red-800: #fecaca;
   --color-red-900: #fee2e2;
@@ -286,26 +286,26 @@ html.dark {
   --color-pink-800: #fbcfe8;
   --color-pink-900: #fce7f3;
   --color-pink-950: #fdf2f8;
-  --color-rose-50: #311f35;
-  --color-rose-100: #3e2138;
-  --color-rose-200: #5a263d;
-  --color-rose-300: #822c46;
+  --color-rose-50: #3b2024;
+  --color-rose-100: #48252c;
+  --color-rose-200: #5f2b35;
+  --color-rose-300: #833340;
   --color-rose-700: #fda4af;
   --color-rose-800: #fecdd3;
   --color-rose-900: #ffe4e6;
   --color-rose-950: #fff1f2;
-  --color-brand-50: #17294a;
-  --color-brand-100: #192f56;
-  --color-brand-200: #1e3b6e;
-  --color-brand-300: #264e92;
-  --color-brand-700: #4d8ef8;
-  --color-brand-800: #7fb1fa;
-  --color-brand-900: #a9cbfc;
-  --color-brand-950: #dbeafe;
-  --color-accent-50: #112d48;
-  --color-accent-100: #103653;
-  --color-accent-200: #10466a;
-  --color-accent-700: #38bdf8;
+  --color-brand-50: #3b1b1f;
+  --color-brand-100: #481f24;
+  --color-brand-200: #5f242b;
+  --color-brand-300: #802b35;
+  --color-brand-700: #f26b74;
+  --color-brand-800: #f79aa1;
+  --color-brand-900: #fbc5c9;
+  --color-brand-950: #fde3e5;
+  --color-accent-50: #3b1b1f;
+  --color-accent-100: #481f24;
+  --color-accent-200: #5f242b;
+  --color-accent-700: #f26b74;
 }
 
 :root {
@@ -318,7 +318,7 @@ html.dark {
     background-color: var(--surface);
   }
   html.dark :where(.bg-white\/90) {
-    background-color: rgb(17 26 46 / 0.9);
+    background-color: rgb(38 38 40 / 0.9);
   }
   html.dark :where(.to-white) {
     --tw-gradient-to: var(--surface);
