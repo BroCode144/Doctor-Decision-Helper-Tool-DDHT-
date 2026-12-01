@@ -1,0 +1,45 @@
+
+=== UCI Heart Disease (Cleveland)  (n=303, outcome rate 45.9%, 13 inputs; duplicates removed 0) ===
+  Majority baseline      AUROC 0.500±0.000  acc 0.541  bal.acc 0.500  Brier 0.248  calib.err 0.000
+  Logistic regression    AUROC 0.904±0.003  acc 0.840  bal.acc 0.837  Brier 0.121  calib.err 0.048
+  Random forest          AUROC 0.904±0.004  acc 0.826  bal.acc 0.822  Brier 0.127  calib.err 0.070
+  XGBoost                AUROC 0.884±0.004  acc 0.813  bal.acc 0.809  Brier 0.142  calib.err 0.089
+  LightGBM               AUROC 0.878±0.005  acc 0.813  bal.acc 0.808  Brier 0.160  calib.err 0.144
+  Calibrated XGBoost     AUROC 0.888±0.008  acc 0.826  bal.acc 0.822  Brier 0.133  calib.err 0.043
+  Calibrated LightGBM    AUROC 0.892±0.006  acc 0.823  bal.acc 0.819  Brier 0.132  calib.err 0.062
+
+=== UCI ILPD (Indian Liver Patient Dataset)  (n=570, outcome rate 71.2%, 10 inputs; duplicates removed 13) ===
+  Majority baseline      AUROC 0.500±0.000  acc 0.712  bal.acc 0.500  Brier 0.205  calib.err 0.000
+  Logistic regression    AUROC 0.751±0.004  acc 0.721  bal.acc 0.575  Brier 0.172  calib.err 0.031
+  Random forest          AUROC 0.729±0.008  acc 0.689  bal.acc 0.560  Brier 0.180  calib.err 0.054
+  XGBoost                AUROC 0.718±0.008  acc 0.691  bal.acc 0.582  Brier 0.196  calib.err 0.108
+  LightGBM               AUROC 0.721±0.007  acc 0.690  bal.acc 0.589  Brier 0.223  calib.err 0.177
+  Calibrated XGBoost     AUROC 0.722±0.009  acc 0.712  bal.acc 0.532  Brier 0.186  calib.err 0.073
+  Calibrated LightGBM    AUROC 0.731±0.007  acc 0.712  bal.acc 0.533  Brier 0.180  calib.err 0.056
+
+=== Pima Indians Diabetes (OpenML)  (n=768, outcome rate 34.9%, 8 inputs; duplicates removed 0) ===
+  Majority baseline      AUROC 0.500±0.000  acc 0.651  bal.acc 0.500  Brier 0.227  calib.err 0.000
+  Logistic regression    AUROC 0.833±0.003  acc 0.767  bal.acc 0.719  Brier 0.158  calib.err 0.036
+  Random forest          AUROC 0.833±0.004  acc 0.762  bal.acc 0.725  Brier 0.157  calib.err 0.028
+  XGBoost                AUROC 0.824±0.006  acc 0.755  bal.acc 0.723  Brier 0.166  calib.err 0.069
+  LightGBM               AUROC 0.812±0.009  acc 0.747  bal.acc 0.715  Brier 0.189  calib.err 0.139
+  Calibrated XGBoost     AUROC 0.823±0.008  acc 0.752  bal.acc 0.708  Brier 0.163  calib.err 0.050
+  Calibrated LightGBM    AUROC 0.819±0.007  acc 0.746  bal.acc 0.699  Brier 0.164  calib.err 0.035
+
+=== UCI Chronic Kidney Disease - all features  (n=400, outcome rate 62.5%, 24 inputs; duplicates removed 0) ===
+  Majority baseline      AUROC 0.500±0.000  acc 0.625  bal.acc 0.500  Brier 0.234  calib.err 0.000
+  Logistic regression    AUROC 1.000±0.000  acc 0.996  bal.acc 0.997  Brier 0.008  calib.err 0.029
+  Random forest          AUROC 1.000±0.000  acc 0.990  bal.acc 0.988  Brier 0.013  calib.err 0.051
+  XGBoost                AUROC 0.999±0.000  acc 0.989  bal.acc 0.988  Brier 0.009  calib.err 0.011
+  LightGBM               AUROC 1.000±0.000  acc 0.995  bal.acc 0.994  Brier 0.004  calib.err 0.006
+  Calibrated XGBoost     AUROC 0.998±0.002  acc 0.985  bal.acc 0.983  Brier 0.013  calib.err 0.030
+  Calibrated LightGBM    AUROC 1.000±0.000  acc 0.994  bal.acc 0.993  Brier 0.006  calib.err 0.029
+
+=== UCI Chronic Kidney Disease - without creatinine, urea, albumin, specific gravity  (n=400, outcome rate 62.5%, 20 inputs; duplicates removed 0) ===
+  Majority baseline      AUROC 0.500±0.000  acc 0.625  bal.acc 0.500  Brier 0.234  calib.err 0.000
+  Logistic regression    AUROC 0.992±0.002  acc 0.970  bal.acc 0.970  Brier 0.026  calib.err 0.027
+  Random forest          AUROC 0.993±0.001  acc 0.972  bal.acc 0.973  Brier 0.027  calib.err 0.045
+  XGBoost                AUROC 0.990±0.001  acc 0.968  bal.acc 0.968  Brier 0.028  calib.err 0.018
+  LightGBM               AUROC 0.994±0.001  acc 0.968  bal.acc 0.967  Brier 0.028  calib.err 0.030
+  Calibrated XGBoost     AUROC 0.983±0.001  acc 0.964  bal.acc 0.964  Brier 0.033  calib.err 0.035
+  Calibrated LightGBM    AUROC 0.993±0.001  acc 0.962  bal.acc 0.962  Brier 0.028  calib.err 0.034
