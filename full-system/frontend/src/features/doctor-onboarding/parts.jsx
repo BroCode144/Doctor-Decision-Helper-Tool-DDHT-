@@ -6,14 +6,14 @@ import { MovingBackground } from "../auth/DotField";
 /** Simple frame for the public doctor pages (no sign-in). */
 export function PublicShell({ title, subtitle, children, wide = false }) {
   return (
-    <div className="relative min-h-screen overflow-hidden bg-[#0b1430] px-4 py-8 sm:py-12">
+    <div className="relative min-h-screen overflow-hidden bg-[#0a0a0a] px-4 py-8 sm:py-12">
       <MovingBackground />
       <div className={`relative mx-auto w-full ${wide ? "max-w-3xl" : "max-w-lg"}`}>
         <Link to="/login" className="animate-rise-in mb-5 inline-flex items-center gap-2.5 text-white">
-          <span className="rounded-xl bg-white/10 p-2 ring-1 ring-white/20 backdrop-blur"><Stethoscope size={18} /></span>
+          <span className="rounded-lg bg-brand-600 p-2"><Stethoscope size={18} /></span>
           <span className="font-display text-lg font-bold tracking-wide">DDHT</span>
         </Link>
-        <div className="animate-rise-in rounded-3xl bg-white p-6 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.55)] ring-1 ring-white/20 sm:p-8" style={{ "--delay": "100ms" }}>
+        <div className="animate-rise-in rounded-2xl bg-white p-6 ring-1 ring-neutral-800 sm:p-8" style={{ "--delay": "100ms" }}>
           <h1 className="font-display text-2xl font-bold text-ink-900">{title}</h1>
           {subtitle && <p className="mt-1 text-sm text-ink-500">{subtitle}</p>}
           <div className="mt-6">{children}</div>
