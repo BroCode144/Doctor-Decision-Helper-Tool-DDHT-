@@ -1,0 +1,4 @@
+# Downloaded datasets: the training scripts fetch them again (some licences do not allow redistribution).
+data/*.csv
+data/*.parquet
+data/nhanes_2017/
