@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react";
 
 /**
  * Sign-in page background: a grid of small dots and plus signs.
- * Near the mouse they glide away and light up, then ease back into place.
+ * Near the mouse they glide away and turn red, then ease back into place.
  * Draws once (no movement) when the device asks for reduced motion.
  */
 export default function DotField({ gap = 30, radius = 150 }) {
@@ -45,8 +45,9 @@ export default function DotField({ gap = 30, radius = 150 }) {
         const ty = p.oy + (d ? (dy / d) * near * 28 : 0);
         p.x += (tx - p.x) * 0.12;
         p.y += (ty - p.y) * 0.12;
-        const alpha = 0.18 + near * 0.75;
-        ctx.strokeStyle = ctx.fillStyle = `rgba(${near > 0.05 ? "103,232,249" : "96,165,250"},${alpha})`;
+        // grey at rest, red near the cursor
+        const alpha = 0.14 + near * 0.8;
+        ctx.strokeStyle = ctx.fillStyle = `rgba(${near > 0.05 ? "229,40,58" : "255,255,255"},${alpha})`;
         if (p.plus) {
           const s = 3.5 + near * 2;
           ctx.lineWidth = 1.3;
@@ -97,13 +98,12 @@ export default function DotField({ gap = 30, radius = 150 }) {
   return <canvas ref={ref} className="absolute inset-0 h-full w-full" aria-hidden="true" />;
 }
 
-/** Slowly drifting colour glows behind a public page (sign-in, doctor sign-up), with dots that move away from the mouse. */
+/** Background behind a public page (sign-in, doctor sign-up): black, a thin red line on top,
+ * and grey dots that move away from the mouse and turn red. No colour glows. */
 export function MovingBackground() {
   return (
     <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
-      <div className="login-orb top-[-10%] left-[-5%] h-[28rem] w-[28rem] bg-brand-500/45" style={{ "--dx": "120px", "--dy": "80px", "--t": "20s" }} />
-      <div className="login-orb right-[-8%] bottom-[-15%] h-[32rem] w-[32rem] bg-cyan-400/30" style={{ "--dx": "-140px", "--dy": "-60px", "--t": "26s" }} />
-      <div className="login-orb top-[35%] left-[40%] h-[22rem] w-[22rem] bg-violet-500/30" style={{ "--dx": "-90px", "--dy": "110px", "--t": "30s" }} />
+      <div className="absolute inset-x-0 top-0 h-1 bg-brand-600" />
       <DotField />
     </div>
   );
