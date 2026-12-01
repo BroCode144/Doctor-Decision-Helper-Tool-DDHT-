@@ -1,0 +1,121 @@
+{
+  "name": "DDHT cardiac model (SKM-1)",
+  "version": "1.0",
+  "data": {
+    "source": "UCI Heart Disease, Cleveland subset (UCI #45)",
+    "license": "CC BY 4.0",
+    "population": "303 adults referred for coronary angiography, Cleveland Clinic, 1981-1984; age 29-77; 68% men",
+    "outcome_rate": 0.45874587458745875
+  },
+  "algorithm": "Logistic regression (median imputation, standardised numbers, one-hot categories)",
+  "why_this_algorithm": "Best or tied-best AUROC and calibration in the 7-algorithm benchmark (benchmark_models.py)",
+  "variants": {
+    "clinic": {
+      "inputs": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg"
+      ],
+      "auroc": 0.8311194946481839,
+      "auroc_sd": 0.0035937397163538724,
+      "accuracy": 0.7782178217821782,
+      "brier": 0.16565530149859556,
+      "calibration_bands": [
+        {
+          "predicted": "0.0-0.2",
+          "n": 82,
+          "mean_predicted": 0.0967064131919351,
+          "observed_rate": 0.10975609756097561
+        },
+        {
+          "predicted": "0.2-0.4",
+          "n": 66,
+          "mean_predicted": 0.30256266644970414,
+          "observed_rate": 0.2878787878787879
+        },
+        {
+          "predicted": "0.4-0.6",
+          "n": 40,
+          "mean_predicted": 0.49423785096318296,
+          "observed_rate": 0.55
+        },
+        {
+          "predicted": "0.6-0.8",
+          "n": 53,
+          "mean_predicted": 0.7074325613165156,
+          "observed_rate": 0.6792452830188679
+        },
+        {
+          "predicted": "0.8-1.0",
+          "n": 62,
+          "mean_predicted": 0.8642395092111659,
+          "observed_rate": 0.8548387096774194
+        }
+      ]
+    },
+    "full": {
+      "inputs": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+      ],
+      "auroc": 0.9039129671872258,
+      "auroc_sd": 0.0026822433411861626,
+      "accuracy": 0.8402640264026402,
+      "brier": 0.12117849319467493,
+      "calibration_bands": [
+        {
+          "predicted": "0.0-0.2",
+          "n": 114,
+          "mean_predicted": 0.07036451631941622,
+          "observed_rate": 0.08771929824561403
+        },
+        {
+          "predicted": "0.2-0.4",
+          "n": 43,
+          "mean_predicted": 0.28780355174940325,
+          "observed_rate": 0.3023255813953488
+        },
+        {
+          "predicted": "0.4-0.6",
+          "n": 25,
+          "mean_predicted": 0.47502789995489614,
+          "observed_rate": 0.36
+        },
+        {
+          "predicted": "0.6-0.8",
+          "n": 29,
+          "mean_predicted": 0.6926717096768532,
+          "observed_rate": 0.7586206896551724
+        },
+        {
+          "predicted": "0.8-1.0",
+          "n": 92,
+          "mean_predicted": 0.9446191905119516,
+          "observed_rate": 0.9239130434782609
+        }
+      ]
+    }
+  },
+  "limits": [
+    "The probability applies to patients similar to a 1980s angiography referral group, not to the general population or screening.",
+    "Small dataset (303 patients) from one hospital; not externally validated here.",
+    "Fluoroscopy (ca) and thallium (thal) results are close to the outcome itself; the clinic-visit calculation leaves them out.",
+    "Dataset quirk: patients with NO chest pain who were still referred for angiography had the most disease, so 'asymptomatic' raises the estimate. That reflects 1980s referral patterns, not that chest pain is protective.",
+    "Decision support only: not a diagnosis, and not a reason to skip standard testing."
+  ]
+}
