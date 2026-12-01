@@ -13,9 +13,9 @@ function Bubble({ from, delay, children }) {
   const ai = from === "ai";
   return (
     <div className={`animate-rise-in flex ${ai ? "justify-start" : "justify-end"}`} style={{ "--delay": `${delay}ms` }}>
-      <p className={`max-w-[85%] rounded-2xl px-3.5 py-2 text-sm leading-relaxed ${ai
-        ? "rounded-bl-md bg-white/95 text-slate-800 shadow-sm"
-        : "rounded-br-md bg-brand-500 text-white"}`}>
+      <p className={`max-w-[85%] rounded-xl px-3.5 py-2 text-sm leading-relaxed ${ai
+        ? "rounded-bl-sm bg-neutral-800 text-neutral-100"
+        : "rounded-br-sm bg-brand-600 text-white"}`}>
         {children}
       </p>
     </div>
@@ -190,43 +190,43 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="relative flex min-h-screen items-center justify-center overflow-hidden bg-[#0b1430] px-4 py-10">
+    <div className="relative flex min-h-screen items-center justify-center overflow-hidden bg-[#0a0a0a] px-4 py-10">
       <MovingBackground />
       <div className="relative grid w-full max-w-6xl items-center gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-14">
         {/* Left: who we are, the slogan and a short sample chat with the AI assistant */}
         <div className="text-white">
           <div className="animate-rise-in flex items-center gap-2.5">
-            <span className="rounded-xl bg-white/10 p-2 ring-1 ring-white/20 backdrop-blur"><Stethoscope size={20} /></span>
+            <span className="rounded-lg bg-brand-600 p-2"><Stethoscope size={20} /></span>
             <p className="font-display text-lg font-bold tracking-wide">DDHT</p>
           </div>
-          <p className="animate-rise-in mt-8 inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-cyan-200 ring-1 ring-white/15" style={{ "--delay": "80ms" }}>
-            <Sparkles size={13} /> AI health assistant
+          <p className="animate-rise-in mt-10 text-xs font-semibold tracking-[0.2em] text-brand-400 uppercase" style={{ "--delay": "80ms" }}>
+            AI health assistant
           </p>
-          <h1 className="animate-rise-in mt-4 font-display text-4xl leading-tight font-bold sm:text-5xl" style={{ "--delay": "140ms" }}>
+          <h1 className="animate-rise-in mt-3 font-display text-4xl leading-tight font-bold sm:text-5xl" style={{ "--delay": "140ms" }}>
             Healthcare that<br />
-            <span className="bg-gradient-to-r from-cyan-300 via-sky-300 to-violet-300 bg-clip-text text-transparent">listens first.</span>
+            <span className="text-brand-500">listens first.</span>
           </h1>
-          <p className="animate-rise-in mt-4 max-w-md text-base text-slate-300" style={{ "--delay": "200ms" }}>
+          <p className="animate-rise-in mt-4 max-w-md text-base text-neutral-400" style={{ "--delay": "200ms" }}>
             Tell our assistant how you feel. It books your visit and gets your doctor ready before you walk in.
           </p>
 
           {/* sample chat (desktop only) */}
-          <div className="animate-rise-in mt-8 hidden max-w-md rounded-3xl border border-white/10 bg-white/5 p-4 shadow-2xl backdrop-blur-md lg:block" style={{ "--delay": "300ms" }}>
-            <div className="mb-3 flex items-center gap-2 border-b border-white/10 pb-3">
-              <span className="relative rounded-full bg-gradient-to-br from-cyan-400 to-brand-500 p-1.5"><Sparkles size={14} /></span>
+          <div className="animate-rise-in mt-8 hidden max-w-md rounded-2xl border border-neutral-800 bg-[#141414] p-4 lg:block" style={{ "--delay": "300ms" }}>
+            <div className="mb-3 flex items-center gap-2 border-b border-neutral-800 pb-3">
+              <span className="rounded-md bg-brand-600 p-1.5"><Sparkles size={14} /></span>
               <p className="text-sm font-semibold">DDHT Assistant</p>
-              <span className="ml-auto flex items-center gap-1 text-xs text-emerald-300"><span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />online</span>
+              <span className="ml-auto flex items-center gap-1.5 text-xs text-neutral-400"><span className="h-1.5 w-1.5 rounded-full bg-brand-500" />online</span>
             </div>
             <div className="space-y-2.5">
               <Bubble from="ai" delay={700}>Hi! What&apos;s bothering you today?</Bubble>
               <Bubble from="me" delay={1500}>Headache and fever since Monday.</Bubble>
               <Bubble from="ai" delay={2300}>Sorry to hear that. A few quick questions, then I&apos;ll find you a slot.</Bubble>
               <div className="animate-rise-in flex items-center gap-2" style={{ "--delay": "3100ms" }}>
-                <span className="flex items-center gap-2 rounded-2xl rounded-bl-md bg-emerald-400/15 px-3.5 py-2 text-sm text-emerald-200 ring-1 ring-emerald-300/20">
-                  <CalendarCheck size={15} /> Visit booked
+                <span className="flex items-center gap-2 rounded-xl rounded-bl-sm border border-neutral-700 bg-neutral-900 px-3.5 py-2 text-sm text-neutral-200">
+                  <CalendarCheck size={15} className="text-brand-500" /> Visit booked
                 </span>
-                <span className="flex gap-1 rounded-2xl bg-white/10 px-3 py-3">
-                  {[0, 150, 300].map((d) => <span key={d} className="typing-dot h-1.5 w-1.5 rounded-full bg-white/70" style={{ animationDelay: `${d}ms` }} />)}
+                <span className="flex gap-1 rounded-xl bg-neutral-800 px-3 py-3">
+                  {[0, 150, 300].map((d) => <span key={d} className="typing-dot h-1.5 w-1.5 rounded-full bg-neutral-400" style={{ animationDelay: `${d}ms` }} />)}
                 </span>
               </div>
             </div>
@@ -234,15 +234,15 @@ export default function LoginPage() {
 
           <div className="animate-rise-in mt-6 hidden flex-wrap gap-2 lg:flex" style={{ "--delay": "400ms" }}>
             {FEATURES.map(({ icon: Icon, text }) => (
-              <span key={text} className="inline-flex items-center gap-1.5 rounded-full bg-white/5 px-3 py-1.5 text-xs text-slate-200 ring-1 ring-white/10">
-                <Icon size={13} className="text-cyan-300" /> {text}
+              <span key={text} className="inline-flex items-center gap-1.5 rounded-md border border-neutral-800 px-3 py-1.5 text-xs text-neutral-300">
+                <Icon size={13} className="text-brand-500" /> {text}
               </span>
             ))}
           </div>
         </div>
 
         {/* Right: the sign-in card */}
-        <div className="animate-rise-in w-full rounded-3xl bg-white p-8 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.55)] ring-1 ring-white/20 sm:p-10" style={{ "--delay": "150ms" }}>
+        <div className="animate-rise-in w-full rounded-2xl bg-white p-8 ring-1 ring-neutral-800 sm:p-10" style={{ "--delay": "150ms" }}>
           {verify ? (
             <>
               <h2 className="font-display text-2xl font-bold text-ink-900">Confirm your email</h2>
