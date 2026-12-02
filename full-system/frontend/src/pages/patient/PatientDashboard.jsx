@@ -24,11 +24,7 @@ import { useApi } from "../../hooks/useApi";
 import { Button, Card, EmptyState, ErrorState, Loading, StatusBadge } from "../../components/ui";
 import { MedicineRow, Timeline } from "../../features/records";
 import { useDocumentViewer } from "../../hooks/useDocumentViewer";
-
-function greeting(now) {
-  const h = now.getHours();
-  return h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening";
-}
+import { HeroBanner, Ring, greeting } from "../../components/ui/fancy";
 
 function age(dob) {
   if (!dob) return null;
@@ -63,20 +59,32 @@ export default function PatientDashboard() {
   const withAccess = data.consent.filter((c) => c.has_access);
   const medicines = data.prescriptions.filter((m) => m.status === "Active");
   const reports = data.records.filter((r) => ["LAB_REPORT", "IMAGING"].includes(r.record_type));
+  const fields = [data.profile.date_of_birth, data.profile.blood_group, data.profile.emergency_contact, data.profile.gender, data.profile.phone];
+  const profilePct = Math.round((fields.filter(Boolean).length / fields.length) * 100);
 
   return (
     <div className="space-y-6">
       {viewer}
-      <div className="flex flex-wrap items-end justify-between gap-4">
-        <div>
-          <p className="text-sm text-ink-500">{today.toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long" })}</p>
-          <h1 className="mt-0.5 font-display text-2xl font-bold text-ink-900 sm:text-3xl">{greeting(today)}, {firstName}</h1>
-        </div>
-        <div className="flex flex-wrap gap-2">
-          <Link to="/patient/upload"><Button variant="secondary" icon={UploadCloud}>Upload a report</Button></Link>
+      <HeroBanner
+        eyebrow={today.toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long" })}
+        title={`${greeting(today)}, ${firstName}`}
+        subtitle="Your records, medicines and visits in one place. You decide which doctors can see them."
+        chips={[
+          { icon: Pill, label: `${medicines.length} medicine${medicines.length === 1 ? "" : "s"} now` },
+          { icon: FlaskConical, label: `${reports.length} test report${reports.length === 1 ? "" : "s"}` },
+          { icon: ShieldCheck, label: `${withAccess.length} doctor${withAccess.length === 1 ? "" : "s"} can see your records` },
+        ]}
+        actions={<>
           <Link to="/patient/appointments/book"><Button icon={CalendarPlus}>Book an appointment</Button></Link>
-        </div>
-      </div>
+          <Link to="/patient/upload"><Button variant="secondary" icon={UploadCloud}>Upload a report</Button></Link>
+        </>}
+        side={
+          <Link to="/patient/profile" className="group flex items-center gap-3 rounded-2xl bg-white/5 p-3 ring-1 ring-white/10 transition hover:bg-white/10">
+            <Ring pct={profilePct} label="profile" />
+            <p className="max-w-[9rem] text-xs text-white/70">{profilePct < 100 ? "Complete your profile so doctors have what they need" : "Your profile is complete"} <span className="text-white group-hover:underline">→</span></p>
+          </Link>
+        }
+      />
 
       <div className="grid gap-6 lg:grid-cols-3">
         <div className="lg:col-span-2"><NextVisit /></div>
@@ -163,15 +171,15 @@ function Fact({ icon: Icon, label, value }) {
 
 function Shortcut({ to, icon: Icon, title, detail }) {
   return (
-    <Link to={to} className="group flex items-center gap-3 rounded-2xl border border-ink-100 bg-white p-4 shadow-sm transition-colors hover:border-brand-200 hover:bg-brand-50/40">
-      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-ink-100 text-ink-700 transition-colors group-hover:bg-brand-100 group-hover:text-brand-700">
+    <Link to={to} className="animate-rise-in group flex items-center gap-3 rounded-2xl border border-ink-100 bg-white p-4 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-brand-200 hover:bg-brand-50/40 hover:shadow-lg">
+      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-ink-100 text-ink-700 transition-colors group-hover:bg-brand-100 group-hover:text-brand-700 group-hover:scale-110 group-hover:-rotate-6 transition-transform">
         <Icon size={19} />
       </span>
       <span className="min-w-0 flex-1">
         <span className="block font-semibold text-ink-900">{title}</span>
         <span className="block truncate text-xs text-ink-500">{detail}</span>
       </span>
-      <ChevronRight size={16} className="text-ink-300 group-hover:text-brand-600" />
+      <ChevronRight size={16} className="text-ink-300 transition group-hover:translate-x-1 group-hover:text-brand-600" />
     </Link>
   );
 }
