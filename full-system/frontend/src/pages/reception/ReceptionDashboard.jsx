@@ -4,7 +4,8 @@ import { useToast } from "../../context/contexts";
 import { api } from "../../lib/api";
 import { fmtTime, viewerTimeZone } from "../../lib/time";
 import { useApi } from "../../hooks/useApi";
-import { Button, Card, EmptyState, ErrorState, Field, Loading, Modal, PageHeader, Select, StatusBadge, inputCls } from "../../components/ui";
+import { Button, Card, EmptyState, ErrorState, Field, Loading, Modal, Select, StatusBadge, inputCls } from "../../components/ui";
+import { HeroBanner, Ring, useNow } from "../../components/ui/fancy";
 import { SymptomList, VitalsRow } from "../../features/booking/IntakeParts";
 
 const SEVERITY = [{ value: "mild", label: "Mild" }, { value: "moderate", label: "Moderate" }, { value: "severe", label: "Severe" }];
@@ -36,45 +37,93 @@ export default function ReceptionDashboard() {
   const tz = viewerTimeZone();
   const { data, loading, error, reload } = useApi(() => api.get("/reception/appointments", { tz }), [tz], { pollMs: 30_000 });
   const [open, setOpen] = useState(null);
+  const now = useNow(15_000);
+
+  const list = data?.appointments || [];
+  const waiting = list.filter((a) => !a.checked_in);
+  const done = list.filter((a) => a.checked_in);
+  const flagged = list.filter((a) => a.entries.some((e) => e.red_flags.length)).length;
+  const pct = list.length ? Math.round((done.length / list.length) * 100) : 0;
+
+  const column = (title, rows, tone, emptyText) => (
+    <section className="rounded-3xl border border-ink-100 bg-ink-50/60 p-3">
+      <header className="mb-3 flex items-center justify-between px-2 pt-1">
+        <h2 className="flex items-center gap-2 font-display font-bold text-ink-900"><span className={`h-2.5 w-2.5 rounded-full ${tone}`} />{title}</h2>
+        <span className="rounded-full bg-white px-2.5 py-0.5 text-xs font-bold tabular-nums text-ink-700 shadow-sm">{rows.length}</span>
+      </header>
+      {rows.length === 0 ? <p className="px-2 pb-3 text-sm text-ink-400">{emptyText}</p> : (
+        <div className="space-y-3">
+          {rows.map((a, i) => {
+            const urgent = a.entries.some((e) => e.red_flags.length);
+            const soon = !a.checked_in && new Date(a.start_at) - now < 15 * 60_000;
+            return (
+              <article key={a.id} style={{ "--delay": `${i * 70}ms` }}
+                className={`animate-rise-in group rounded-2xl border bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg ${urgent ? "border-red-300 ring-2 ring-red-200" : "border-ink-100"}`}>
+                <div className="flex items-start justify-between gap-3">
+                  <div className="flex items-start gap-3">
+                    <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl transition group-hover:scale-105 ${a.checked_in ? "bg-green-50 text-green-700" : "bg-brand-50 text-brand-700"}`}><UserRound size={20} /></span>
+                    <div>
+                      <p className="font-display text-lg font-bold text-ink-900">{a.patient.name}</p>
+                      <p className="text-sm text-ink-500">{a.patient.id}{a.patient.gender ? ` · ${a.patient.gender}` : ""}</p>
+                    </div>
+                  </div>
+                  {urgent ? <span className="animate-pulse"><StatusBadge variant="danger">Warning sign</StatusBadge></span>
+                    : a.checked_in ? <StatusBadge variant="success">Checked in</StatusBadge>
+                    : soon ? <StatusBadge variant="warning">Due soon</StatusBadge> : <StatusBadge variant="neutral">Waiting</StatusBadge>}
+                </div>
+                <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-ink-700">
+                  <span className="inline-flex items-center gap-1.5"><Clock size={15} className="text-ink-400" /> {fmtTime(a.start_at)} – {fmtTime(a.end_at)}</span>
+                  <span className="inline-flex items-center gap-1.5"><Stethoscope size={15} className="text-ink-400" /> {a.doctor.name}</span>
+                </p>
+                {(a.entries.length > 0 || a.vitals.length > 0) && (
+                  <div className="mt-3 space-y-2">
+                    <SymptomList entries={a.entries} />
+                    {a.vitals.map((v) => <VitalsRow key={v.id} vitals={v} />)}
+                  </div>
+                )}
+                {a.can_check_in && (
+                  <div className="mt-4 flex justify-end border-t border-ink-100 pt-3">
+                    <Button icon={ClipboardPlus} onClick={() => setOpen(a)}>{a.checked_in ? "Add more" : "Check in"}</Button>
+                  </div>
+                )}
+              </article>
+            );
+          })}
+        </div>
+      )}
+    </section>
+  );
 
   return (
     <div className="space-y-5">
-      <PageHeader title="Today's check-in"
-        subtitle="Record what the patient tells you, any warning signs and the measurements. The doctor sees it straight away." />
+      <HeroBanner
+        eyebrow={now.toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long" })}
+        title="Today's check-in"
+        subtitle="Record what the patient tells you, any warning signs and the measurements. The doctor sees it straight away."
+        chips={[
+          { icon: Clock, label: `${waiting.length} waiting` },
+          { icon: CheckCircle2, label: `${done.length} checked in` },
+          ...(flagged ? [{ icon: AlertTriangle, label: `${flagged} with warning signs` }] : []),
+        ]}
+        side={
+          <div className="flex items-center gap-4 rounded-2xl bg-white/5 p-4 ring-1 ring-white/10">
+            <Ring pct={pct} color="#22c55e" label="checked in" />
+            <div>
+              <p className="font-display text-4xl font-bold tabular-nums">{now.toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" })}</p>
+              <p className="text-xs text-white/60">{list.length} appointment{list.length === 1 ? "" : "s"} today</p>
+            </div>
+          </div>
+        }
+      />
       {loading && <Loading />}
       <ErrorState error={error} onRetry={reload} />
-      {data?.appointments.length === 0 && <Card><EmptyState title="No appointments today" icon={Clock} /></Card>}
-      <div className="grid gap-4 lg:grid-cols-2">
-        {data?.appointments.map((a) => (
-          <Card key={a.id}>
-            <div className="flex items-start justify-between gap-3">
-              <div className="flex items-start gap-3">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-700"><UserRound size={20} /></span>
-                <div>
-                  <p className="font-display text-lg font-bold text-ink-900">{a.patient.name}</p>
-                  <p className="text-sm text-ink-500">{a.patient.id}{a.patient.gender ? ` · ${a.patient.gender}` : ""}</p>
-                </div>
-              </div>
-              {a.checked_in ? <StatusBadge variant="success">Checked in</StatusBadge> : <StatusBadge variant="neutral">Not checked in</StatusBadge>}
-            </div>
-            <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-ink-700">
-              <span className="inline-flex items-center gap-1.5"><Clock size={15} className="text-ink-400" /> {fmtTime(a.start_at)} – {fmtTime(a.end_at)}</span>
-              <span className="inline-flex items-center gap-1.5"><Stethoscope size={15} className="text-ink-400" /> {a.doctor.name}</span>
-            </p>
-            {(a.entries.length > 0 || a.vitals.length > 0) && (
-              <div className="mt-3 space-y-2">
-                <SymptomList entries={a.entries} />
-                {a.vitals.map((v) => <VitalsRow key={v.id} vitals={v} />)}
-              </div>
-            )}
-            {a.can_check_in && (
-              <div className="mt-4 flex justify-end border-t border-ink-100 pt-3">
-                <Button icon={ClipboardPlus} onClick={() => setOpen(a)}>{a.checked_in ? "Add more" : "Check in"}</Button>
-              </div>
-            )}
-          </Card>
-        ))}
-      </div>
+      {data && list.length === 0 && <Card><EmptyState title="No appointments today" icon={Clock} /></Card>}
+      {list.length > 0 && (
+        <div className="grid gap-4 lg:grid-cols-2">
+          {column("Waiting", waiting, "bg-amber-400", "Everyone is checked in.")}
+          {column("Checked in", done, "bg-green-500", "No one checked in yet.")}
+        </div>
+      )}
       {open && <CheckInForm appt={open} flags={data.red_flags} tz={tz} onClose={() => setOpen(null)} onSaved={() => { setOpen(null); reload(); }} />}
     </div>
   );
