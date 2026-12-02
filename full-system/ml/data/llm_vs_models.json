@@ -1,0 +1,102 @@
+{
+  "diabetes": {
+    "n_scored": 40,
+    "llm_model": "openai/gpt-oss-120b",
+    "llm": {
+      "auroc": 0.8777472527472527,
+      "accuracy": 0.85
+    },
+    "Logistic regression": {
+      "auroc": 0.9148351648351648,
+      "accuracy": 0.75
+    },
+    "XGBoost": {
+      "auroc": 0.8681318681318682,
+      "accuracy": 0.775
+    },
+    "Calibrated XGBoost": {
+      "auroc": 0.8598901098901099,
+      "accuracy": 0.775
+    }
+  },
+  "heart": {
+    "n_scored": 40,
+    "llm_model": "qwen/qwen3.8-27b",
+    "llm": {
+      "auroc": 0.5606060606060606,
+      "accuracy": 0.6
+    },
+    "Logistic regression": {
+      "auroc": 0.9393939393939394,
+      "accuracy": 0.9
+    },
+    "XGBoost": {
+      "auroc": 0.8813131313131313,
+      "accuracy": 0.8
+    },
+    "Calibrated XGBoost": {
+      "auroc": 0.9166666666666666,
+      "accuracy": 0.825
+    }
+  },
+  "kidney_all": {
+    "n_scored": 40,
+    "llm_model": "qwen/qwen3.8-27b",
+    "llm": {
+      "auroc": 0.9866666666666667,
+      "accuracy": 0.8
+    },
+    "Logistic regression": {
+      "auroc": 1.0,
+      "accuracy": 1.0
+    },
+    "XGBoost": {
+      "auroc": 1.0,
+      "accuracy": 0.975
+    },
+    "Calibrated XGBoost": {
+      "auroc": 1.0,
+      "accuracy": 0.975
+    }
+  },
+  "kidney_leak_controlled": {
+    "n_scored": 40,
+    "llm_model": "gemini-2.5-flash",
+    "llm": {
+      "auroc": 1.0,
+      "accuracy": 0.725
+    },
+    "Logistic regression": {
+      "auroc": 0.9946666666666667,
+      "accuracy": 0.95
+    },
+    "XGBoost": {
+      "auroc": 1.0,
+      "accuracy": 1.0
+    },
+    "Calibrated XGBoost": {
+      "auroc": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "liver": {
+    "n_scored": 40,
+    "llm_model": "openai/gpt-oss-120b",
+    "llm": {
+      "auroc": 0.6770833333333334,
+      "accuracy": 0.625
+    },
+    "Logistic regression": {
+      "auroc": 0.8125,
+      "accuracy": 0.725
+    },
+    "XGBoost": {
+      "auroc": 0.7767857142857143,
+      "accuracy": 0.725
+    },
+    "Calibrated XGBoost": {
+      "auroc": 0.7827380952380952,
+      "accuracy": 0.8
+    }
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "cardio70k": {
+    "label": "Cardiovascular disease, 70k exams (OpenML #45547; licence unknown)",
+    "n": 69976,
+    "positive_rate": 0.4997713501772036,
+    "inputs": [
+      "age",
+      "height",
+      "weight",
+      "ap_hi",
+      "ap_lo",
+      "cholesterol",
+      "gluc",
+      "smoke",
+      "alco",
+      "active",
+      "male",
+      "bmi"
+    ],
+    "results": {
+      "Majority baseline": {
+        "auroc": 0.5,
+        "accuracy": 0.5002286498227964,
+        "balanced_accuracy": 0.5,
+        "brier": 0.24999994817880786,
+        "ece": 6.387829154519409e-11,
+        "auroc_sd": 0.0
+      },
+      "Logistic regression": {
+        "auroc": 0.792412535738959,
+        "accuracy": 0.7290785412141305,
+        "balanced_accuracy": 0.7290535727797021,
+        "brier": 0.18649007068445034,
+        "ece": 0.032700956098547715,
+        "auroc_sd": 0.0
+      },
+      "Random forest": {
+        "auroc": 0.8017600949198884,
+        "accuracy": 0.7361809763347433,
+        "balanced_accuracy": 0.7361622111898507,
+        "brier": 0.18030636136282452,
+        "ece": 0.011565881993835233,
+        "auroc_sd": 0.0
+      },
+      "XGBoost": {
+        "auroc": 0.8026581328402422,
+        "accuracy": 0.7365811135246371,
+        "balanced_accuracy": 0.7365631588150845,
+        "brier": 0.17982295665956594,
+        "ece": 0.004105605710331574,
+        "auroc_sd": 0.0
+      },
+      "LightGBM": {
+        "auroc": 0.8014593070051647,
+        "accuracy": 0.735823710986624,
+        "balanced_accuracy": 0.7358070827427732,
+        "brier": 0.18049312171568388,
+        "ece": 0.007626573740053223,
+        "auroc_sd": 0.0
+      }
+    }
+  },
+  "cdc_diabetes": {
+    "label": "CDC Diabetes Health Indicators, BRFSS survey (UCI #891)",
+    "n": 229474,
+    "positive_rate": 0.1529454317264701,
+    "inputs": [
+      "HighBP",
+      "HighChol",
+      "CholCheck",
+      "BMI",
+      "Smoker",
+      "Stroke",
+      "HeartDiseaseorAttack",
+      "PhysActivity",
+      "Fruits",
+      "Veggies",
+      "HvyAlcoholConsump",
+      "AnyHealthcare",
+      "NoDocbcCost",
+      "GenHlth",
+      "MentHlth",
+      "PhysHlth",
+      "DiffWalk",
+      "Sex",
+      "Age",
+      "Education",
+      "Income"
+    ],
+    "results": {
+      "Majority baseline": {
+        "auroc": 0.5,
+        "accuracy": 0.8470545682735299,
+        "balanced_accuracy": 0.5,
+        "brier": 0.12955312669903069,
+        "ece": 8.238326687504127e-12,
+        "auroc_sd": 0.0
+      },
+      "Logistic regression": {
+        "auroc": 0.8069502426390243,
+        "accuracy": 0.8504144260351936,
+        "balanced_accuracy": 0.5635397924209953,
+        "brier": 0.1081625014140181,
+        "ece": 0.012009578588414404,
+        "auroc_sd": 0.0
+      },
+      "Random forest": {
+        "auroc": 0.8131599314680971,
+        "accuracy": 0.8530988260107899,
+        "balanced_accuracy": 0.5459090844081786,
+        "brier": 0.10622966775579452,
+        "ece": 0.011218400831154043,
+        "auroc_sd": 0.0
+      },
+      "XGBoost": {
+        "auroc": 0.8168456678066685,
+        "accuracy": 0.8539529532757524,
+        "balanced_accuracy": 0.5712553420468998,
+        "brier": 0.10540676933385246,
+        "ece": 0.0016098137669354816,
+        "auroc_sd": 0.0
+      },
+      "LightGBM": {
+        "auroc": 0.8166053590866249,
+        "accuracy": 0.853992173405266,
+        "balanced_accuracy": 0.5717454493769891,
+        "brier": 0.10546147845933765,
+        "ece": 0.0023183643711905933,
+        "auroc_sd": 0.0
+      }
+    }
+  },
+  "hcv": {
+    "label": "HCV data: liver disease vs blood donor (UCI #571, CC BY 4.0)",
+    "n": 608,
+    "positive_rate": 0.12335526315789473,
+    "inputs": [
+      "Age",
+      "ALB",
+      "ALP",
+      "AST",
+      "BIL",
+      "CHE",
+      "CHOL",
+      "CREA",
+      "CGT",
+      "PROT",
+      "ALT",
+      "male"
+    ],
+    "results": {
+      "Majority baseline": {
+        "auroc": 0.5,
+        "accuracy": 0.8766447368421053,
+        "balanced_accuracy": 0.5,
+        "brier": 0.10813888104613438,
+        "ece": 6.254227858076833e-07,
+        "auroc_sd": 0.0
+      },
+      "Logistic regression": {
+        "auroc": 0.9684102564102565,
+        "accuracy": 0.9608552631578947,
+        "balanced_accuracy": 0.8608105065666042,
+        "brier": 0.031677998784512426,
+        "ece": 0.015294786882874754,
+        "auroc_sd": 0.004891804661216018
+      },
+      "Random forest": {
+        "auroc": 0.9806504065040651,
+        "accuracy": 0.9677631578947368,
+        "balanced_accuracy": 0.8922476547842401,
+        "brier": 0.027592337507818643,
+        "ece": 0.038688190939177775,
+        "auroc_sd": 0.001102051574414646
+      },
+      "XGBoost": {
+        "auroc": 0.9832195121951219,
+        "accuracy": 0.9822368421052632,
+        "balanced_accuracy": 0.9406028767979986,
+        "brier": 0.014465953128876182,
+        "ece": 0.013029998220575805,
+        "auroc_sd": 0.0013065156187498873
+      },
+      "LightGBM": {
+        "auroc": 0.9895784865540962,
+        "accuracy": 0.9861842105263158,
+        "balanced_accuracy": 0.9497285803627268,
+        "brier": 0.013275180616519253,
+        "ece": 0.014893326557149303,
+        "auroc_sd": 0.0012748258081853017
+      }
+    }
+  },
+  "nhanes_diabetes": {
+    "label": "NHANES 2017-18: diabetes, screening WITHOUT glucose/HbA1c (adults 20+)",
+    "n": 5018,
+    "positive_rate": 0.21203666799521723,
+    "inputs": [
+      "age",
+      "male",
+      "race",
+      "bmi",
+      "waist",
+      "sbp",
+      "dbp",
+      "bp_meds",
+      "smoker_now",
+      "total_chol",
+      "hdl",
+      "triglycerides",
+      "alt",
+      "ast",
+      "ggt",
+      "albumin",
+      "uric_acid"
+    ],
+    "results": {
+      "Majority baseline": {
+        "auroc": 0.5,
+        "accuracy": 0.7879633320047827,
+        "balanced_accuracy": 0.5,
+        "brier": 0.16707718636845822,
+        "ece": 2.1441517478182348e-08,
+        "auroc_sd": 0.0
+      },
+      "Logistic regression": {
+        "auroc": 0.8183296823241717,
+        "accuracy": 0.8129135113591073,
+        "balanced_accuracy": 0.6376954335763536,
+        "brier": 0.12936653115394367,
+        "ece": 0.018371439400504556,
+        "auroc_sd": 0.0005557941210822459
+      },
+      "Random forest": {
+        "auroc": 0.8231178049448357,
+        "accuracy": 0.816141889198884,
+        "balanced_accuracy": 0.6145332508053137,
+        "brier": 0.128026869928515,
+        "ece": 0.02180001879007195,
+        "auroc_sd": 0.0010329514597642812
+      },
+      "XGBoost": {
+        "auroc": 0.8281506592733731,
+        "accuracy": 0.8180550019928259,
+        "balanced_accuracy": 0.6551089407889983,
+        "brier": 0.12601660193684178,
+        "ece": 0.0202970257290373,
+        "auroc_sd": 0.002083463205053248
+      },
+      "LightGBM": {
+        "auroc": 0.8222414438980608,
+        "accuracy": 0.8151056197688323,
+        "balanced_accuracy": 0.6552982418109006,
+        "brier": 0.13023476646226503,
+        "ece": 0.0444745904287976,
+        "auroc_sd": 0.002508748281969044
+      }
+    }
+  },
+  "nhanes_ckd": {
+    "label": "NHANES 2017-18: CKD, screening WITHOUT creatinine/urine albumin (adults 20+)",
+    "n": 4827,
+    "positive_rate": 0.19121607623782888,
+    "inputs": [
+      "age",
+      "male",
+      "race",
+      "bmi",
+      "waist",
+      "sbp",
+      "dbp",
+      "bp_meds",
+      "smoker_now",
+      "total_chol",
+      "hdl",
+      "hba1c",
+      "dm_told",
+      "alt",
+      "ast",
+      "albumin",
+      "uric_acid"
+    ],
+    "results": {
+      "Majority baseline": {
+        "auroc": 0.5,
+        "accuracy": 0.8087839237621711,
+        "balanced_accuracy": 0.5,
+        "brier": 0.15465260163192704,
+        "ece": 3.8262607826577975e-08,
+        "auroc_sd": 0.0
+      },
+      "Logistic regression": {
+        "auroc": 0.7964760425732199,
+        "accuracy": 0.8350942614460328,
+        "balanced_accuracy": 0.6337385718789408,
+        "brier": 0.11976242181025079,
+        "ece": 0.01233183892163818,
+        "auroc_sd": 0.001083488454851521
+      },
+      "Random forest": {
+        "auroc": 0.8044632945846579,
+        "accuracy": 0.8380774808369589,
+        "balanced_accuracy": 0.6244973347334956,
+        "brier": 0.1189961605143877,
+        "ece": 0.01977016601916506,
+        "auroc_sd": 0.0016658439189878634
+      },
+      "XGBoost": {
+        "auroc": 0.8001878785322274,
+        "accuracy": 0.8372073751812719,
+        "balanced_accuracy": 0.6518386287142781,
+        "brier": 0.11956070869752837,
+        "ece": 0.01635642075108147,
+        "auroc_sd": 0.0020472845423039313
+      },
+      "LightGBM": {
+        "auroc": 0.7930653117951085,
+        "accuracy": 0.8356743318831572,
+        "balanced_accuracy": 0.6516354312825249,
+        "brier": 0.12238288791745086,
+        "ece": 0.038317146949702285,
+        "auroc_sd": 0.0021380032611183117
+      }
+    }
+  },
+  "nhanes_cvd": {
+    "label": "NHANES 2017-18: ever told heart failure/CHD/angina/MI/stroke (cross-sectional)",
+    "n": 5459,
+    "positive_rate": 0.11961897783476827,
+    "inputs": [
+      "age",
+      "male",
+      "race",
+      "bmi",
+      "waist",
+      "sbp",
+      "dbp",
+      "bp_meds",
+      "smoker_now",
+      "total_chol",
+      "hdl",
+      "hba1c",
+      "dm_told",
+      "egfr",
+      "albumin",
+      "uric_acid"
+    ],
+    "results": {
+      "Majority baseline": {
+        "auroc": 0.5,
+        "accuracy": 0.8803810221652316,
+        "balanced_accuracy": 0.5,
+        "brier": 0.10531037876079978,
+        "ece": 2.643792068601769e-08,
+        "auroc_sd": 0.0
+      },
+      "Logistic regression": {
+        "auroc": 0.8413778336038604,
+        "accuracy": 0.8788789155522989,
+        "balanced_accuracy": 0.5624016113089879,
+        "brier": 0.08615999199539041,
+        "ece": 0.009705193708353498,
+        "auroc_sd": 0.0004437597707908369
+      },
+      "Random forest": {
+        "auroc": 0.8352458546265866,
+        "accuracy": 0.8793918300054955,
+        "balanced_accuracy": 0.5315948861778826,
+        "brier": 0.08693067551381424,
+        "ece": 0.008544082423025474,
+        "auroc_sd": 0.0026227027108188875
+      },
+      "XGBoost": {
+        "auroc": 0.8289553512422897,
+        "accuracy": 0.8789155522989558,
+        "balanced_accuracy": 0.5624224186331659,
+        "brier": 0.08890666824864535,
+        "ece": 0.016932611458673908,
+        "auroc_sd": 0.0013808010621602365
+      },
+      "LightGBM": {
+        "auroc": 0.8225505509639242,
+        "accuracy": 0.8767539842461989,
+        "balanced_accuracy": 0.5662234037468478,
+        "brier": 0.09179043881956403,
+        "ece": 0.03688871935251482,
+        "auroc_sd": 0.0016097505606225346
+      }
+    }
+  }
+}
