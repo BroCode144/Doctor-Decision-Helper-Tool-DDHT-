@@ -18,8 +18,6 @@ IT314 Software Engineering · Autumn 2026 · Group project led by **Sriram Abbar
 
 </div>
 
-> [!NOTE]
-> Academic project. Every patient, doctor and record in this repository is **fictional**. DDHT is not a medical device and must not be used for real clinical decisions.
 
 ---
 
