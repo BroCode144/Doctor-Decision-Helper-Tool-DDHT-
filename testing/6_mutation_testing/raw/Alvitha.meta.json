@@ -1,0 +1,1512 @@
+{
+    "exit_code_by_key": {
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_1": 1,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_2": 1,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_3": 1,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_4": 1,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_5": 1,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_6": 1,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_7": 1,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_8": 1,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_9": 1,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_10": 1,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_11": 0,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_12": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_1": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_2": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_3": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_4": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_5": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_6": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_7": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_8": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_9": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_10": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_11": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_12": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_13": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_14": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_15": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_16": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_17": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_18": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_19": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_20": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_21": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_22": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_23": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_24": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_25": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_26": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_27": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_28": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_29": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_30": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_31": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_32": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_33": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_34": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_35": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_36": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_37": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_38": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_39": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_40": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_41": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_42": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_43": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_44": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_45": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_46": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_47": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_48": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_49": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_50": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_51": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_52": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_53": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_54": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_55": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_56": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_57": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_58": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_59": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_60": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_61": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_62": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_63": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_64": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_65": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_66": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_67": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_68": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_69": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_70": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_71": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_72": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_73": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_74": 0,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_75": 1,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_76": 1,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_1": 0,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_2": 0,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_3": 1,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_4": 1,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_5": 1,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_6": 1,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_7": 1,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_8": 0,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_9": 0,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_10": 0,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_11": 0,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_12": 0,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_13": 0,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_14": 0,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_15": 0,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_1": 1,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_2": 1,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_3": 0,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_4": 1,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_5": 0,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_6": 1,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_7": 1,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_8": 1,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_9": 1,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_10": 1,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_11": 1,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_12": 1,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_13": 0,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_14": 0,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_15": 0,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_1": 0,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_2": 1,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_3": 1,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_4": 1,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_5": 1,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_6": 1,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_7": 1,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_8": 1,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_9": 1,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_10": 1,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_11": 0,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_12": 0,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_13": 0,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_1": 0,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_2": 0,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_3": 1,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_4": 1,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_5": 1,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_6": 1,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_7": 1,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_8": 0,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_9": 0,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_10": 0
+    },
+    "hash_by_function_name": {
+        "x__hello": "ae0687bd9329",
+        "x_send": "fa0160d00f14",
+        "x_received": "ce7ccf38b5cb",
+        "x_needs_info": "babea9eb4e7d",
+        "x_approved": "3cdf813c9749",
+        "x_rejected": "2ce8882dc044"
+    },
+    "type_check_error_by_key": {},
+    "durations_by_key": {
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_1": 0.067408,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_2": 0.068287,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_3": 0.068856,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_4": 0.078059,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_5": 0.077219,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_6": 0.071124,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_7": 0.062334,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_8": 0.062867,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_9": 0.07111,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_10": 0.072569,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_11": 0.086401,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_12": 0.067904,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_13": 0.06175,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_1": 0.062332,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_2": 0.064134,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_3": 0.07073,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_4": 0.064657,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_5": 0.067152,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_6": 0.064992,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_7": 0.064303,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_8": 0.064073,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_9": 0.064016,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_10": 0.062834,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_1": 0.069197,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_2": 0.069858,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_3": 0.069669,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_4": 0.068963,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_5": 0.073523,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_6": 0.069754,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_7": 0.064491,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_8": 0.069277,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_9": 0.068587,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_10": 0.072348,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_11": 0.076323,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_12": 0.069977,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_13": 0.070031,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_14": 0.067178,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_15": 0.068425,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_1": 0.065262,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_2": 0.063457,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_3": 0.063009,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_4": 0.067208,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_5": 0.061674,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_6": 0.063534,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_7": 0.06442,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_8": 0.065604,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_9": 0.062993,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_10": 0.070669,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_11": 0.068649,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_12": 0.069366,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_13": 0.067423,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_14": 0.066285,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_15": 0.069346,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_1": 0.068588,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_2": 0.116456,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_3": 0.077446,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_4": 0.074137,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_5": 0.073184,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_6": 0.069674,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_7": 0.073677,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_8": 0.08692,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_9": 0.07947,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_10": 0.07848,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_11": 0.085458,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_12": 0.094485,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_13": 0.087702,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_14": 0.075132,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_15": 0.077206,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_16": 0.075246,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_17": 0.068777,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_18": 0.076582,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_19": 0.070955,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_20": 0.071835,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_21": 0.076147,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_22": 0.072718,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_23": 0.071957,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_24": 0.080865,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_25": 0.080664,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_26": 0.079584,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_27": 0.084079,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_28": 0.078949,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_29": 0.086135,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_30": 0.082487,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_31": 0.083459,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_32": 0.081826,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_33": 0.099164,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_34": 0.10629,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_35": 0.134236,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_36": 0.106338,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_37": 0.114905,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_38": 0.101362,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_39": 0.101413,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_40": 0.098935,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_41": 0.106215,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_42": 0.122528,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_43": 0.132047,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_44": 0.118598,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_45": 0.108971,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_46": 0.09613,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_47": 0.118801,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_48": 0.094928,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_49": 0.131739,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_50": 0.11678,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_51": 0.128757,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_52": 0.095299,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_53": 0.13942,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_54": 0.100534,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_55": 0.090864,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_56": 0.088442,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_57": 0.089105,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_58": 0.078768,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_59": 0.086089,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_60": 0.087665,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_61": 0.095608,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_62": 0.082721,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_63": 0.074233,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_64": 0.075024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_65": 0.073698,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_66": 0.073193,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_67": 0.074025,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_68": 0.076978,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_69": 0.07316,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_70": 0.073434,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_71": 0.069455,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_72": 0.069875,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_73": 0.078404,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_74": 0.080381,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_75": 0.07359,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_76": 0.082262,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_1": 0.072349,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_2": 0.071196,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_3": 0.074979,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_4": 0.06799,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_5": 0.071929,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_6": 0.071474,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_7": 0.068958,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_8": 0.068664,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_9": 0.065283,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_10": 0.076411,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_11": 0.079716,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_12": 0.069573
+    },
+    "estimated_durations_by_key": {
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_1": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_2": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_3": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_4": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_5": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_6": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_7": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_8": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_9": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_10": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_11": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_12": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_13": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_1": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_2": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_3": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_4": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_5": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_6": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_7": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_8": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_9": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_10": 0.0006483750184997916,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_1": 0.0012659589992836118,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_2": 0.0012659589992836118,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_3": 0.0012659589992836118,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_4": 0.0012659589992836118,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_5": 0.0012659589992836118,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_6": 0.0012659589992836118,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_7": 0.0012659589992836118,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_8": 0.0012659589992836118,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_9": 0.0012659589992836118,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_10": 0.0012659589992836118,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_11": 0.0012659589992836118,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_12": 0.0012659589992836118,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_13": 0.0012659589992836118,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_14": 0.0012659589992836118,
+        "app.modules.doctors.doctor_mail.x_received__mutmut_15": 0.0012659589992836118,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_1": 0.004282000008970499,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_2": 0.004282000008970499,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_3": 0.004282000008970499,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_4": 0.004282000008970499,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_5": 0.004282000008970499,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_6": 0.004282000008970499,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_7": 0.004282000008970499,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_8": 0.004282000008970499,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_9": 0.004282000008970499,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_10": 0.004282000008970499,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_11": 0.004282000008970499,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_12": 0.004282000008970499,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_13": 0.004282000008970499,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_14": 0.004282000008970499,
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_15": 0.004282000008970499,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_1": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_2": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_3": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_4": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_5": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_6": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_7": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_8": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_9": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_10": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_11": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_12": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_13": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_14": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_15": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_16": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_17": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_18": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_19": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_20": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_21": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_22": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_23": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_24": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_25": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_26": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_27": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_28": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_29": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_30": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_31": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_32": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_33": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_34": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_35": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_36": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_37": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_38": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_39": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_40": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_41": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_42": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_43": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_44": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_45": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_46": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_47": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_48": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_49": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_50": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_51": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_52": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_53": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_54": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_55": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_56": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_57": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_58": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_59": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_60": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_61": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_62": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_63": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_64": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_65": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_66": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_67": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_68": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_69": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_70": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_71": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_72": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_73": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_74": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_75": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x_send__mutmut_76": 0.0061963340267539024,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_1": 0.0063700840109959245,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_2": 0.0063700840109959245,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_3": 0.0063700840109959245,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_4": 0.0063700840109959245,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_5": 0.0063700840109959245,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_6": 0.0063700840109959245,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_7": 0.0063700840109959245,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_8": 0.0063700840109959245,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_9": 0.0063700840109959245,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_10": 0.0063700840109959245,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_11": 0.0063700840109959245,
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_12": 0.0063700840109959245
+    },
+    "source_span_by_key": {
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_1": [
+            23,
+            4,
+            23,
+            56
+        ],
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_2": [
+            23,
+            11,
+            23,
+            56
+        ],
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_3": [
+            23,
+            11,
+            23,
+            56
+        ],
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_4": [
+            23,
+            11,
+            23,
+            56
+        ],
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_5": [
+            23,
+            11,
+            23,
+            56
+        ],
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_6": [
+            23,
+            11,
+            23,
+            56
+        ],
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_7": [
+            23,
+            11,
+            23,
+            56
+        ],
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_8": [
+            23,
+            11,
+            23,
+            56
+        ],
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_9": [
+            23,
+            11,
+            23,
+            56
+        ],
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_10": [
+            23,
+            18,
+            23,
+            33
+        ],
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_11": [
+            23,
+            18,
+            23,
+            33
+        ],
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_12": [
+            23,
+            35,
+            23,
+            37
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_1": [
+            29,
+            4,
+            29,
+            22
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_2": [
+            30,
+            7,
+            30,
+            29
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_3": [
+            32,
+            12,
+            32,
+            59
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_4": [
+            32,
+            12,
+            32,
+            59
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_5": [
+            32,
+            12,
+            32,
+            59
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_6": [
+            32,
+            12,
+            32,
+            59
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_7": [
+            32,
+            39,
+            32,
+            43
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_8": [
+            32,
+            54,
+            32,
+            58
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_9": [
+            33,
+            12,
+            33,
+            75
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_10": [
+            33,
+            20,
+            33,
+            75
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_11": [
+            33,
+            20,
+            33,
+            46
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_12": [
+            33,
+            56,
+            33,
+            74
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_13": [
+            33,
+            56,
+            33,
+            74
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_14": [
+            33,
+            56,
+            33,
+            74
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_15": [
+            34,
+            12,
+            34,
+            125
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_16": [
+            34,
+            12,
+            34,
+            125
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_17": [
+            34,
+            12,
+            34,
+            125
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_18": [
+            34,
+            12,
+            34,
+            125
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_19": [
+            34,
+            13,
+            34,
+            42
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_20": [
+            34,
+            117,
+            34,
+            124
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_21": [
+            34,
+            117,
+            34,
+            124
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_22": [
+            35,
+            19,
+            35,
+            27
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_23": [
+            35,
+            19,
+            35,
+            27
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_24": [
+            37,
+            12,
+            37,
+            62
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_25": [
+            37,
+            22,
+            37,
+            61
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_26": [
+            37,
+            22,
+            37,
+            61
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_27": [
+            37,
+            22,
+            37,
+            61
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_28": [
+            38,
+            19,
+            38,
+            27
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_29": [
+            38,
+            19,
+            38,
+            27
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_30": [
+            39,
+            4,
+            39,
+            24
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_31": [
+            40,
+            4,
+            40,
+            28
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_32": [
+            40,
+            8,
+            40,
+            17
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_33": [
+            40,
+            8,
+            40,
+            17
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_34": [
+            40,
+            8,
+            40,
+            17
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_35": [
+            41,
+            4,
+            41,
+            63
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_36": [
+            41,
+            8,
+            41,
+            14
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_37": [
+            41,
+            8,
+            41,
+            14
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_38": [
+            41,
+            8,
+            41,
+            14
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_39": [
+            42,
+            4,
+            42,
+            18
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_40": [
+            42,
+            8,
+            42,
+            12
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_41": [
+            42,
+            8,
+            42,
+            12
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_42": [
+            42,
+            8,
+            42,
+            12
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_43": [
+            43,
+            4,
+            43,
+            34
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_44": [
+            43,
+            20,
+            43,
+            33
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_45": [
+            45,
+            13,
+            45,
+            63
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_46": [
+            45,
+            13,
+            45,
+            63
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_47": [
+            45,
+            13,
+            45,
+            63
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_48": [
+            45,
+            13,
+            45,
+            63
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_49": [
+            45,
+            13,
+            45,
+            63
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_50": [
+            45,
+            13,
+            45,
+            63
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_51": [
+            45,
+            60,
+            45,
+            62
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_52": [
+            47,
+            12,
+            47,
+            85
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_53": [
+            47,
+            12,
+            47,
+            85
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_54": [
+            47,
+            12,
+            47,
+            85
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_55": [
+            47,
+            12,
+            47,
+            85
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_56": [
+            47,
+            44,
+            47,
+            84
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_57": [
+            47,
+            44,
+            47,
+            84
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_58": [
+            47,
+            44,
+            47,
+            84
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_59": [
+            47,
+            44,
+            47,
+            84
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_60": [
+            47,
+            76,
+            47,
+            79
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_61": [
+            47,
+            81,
+            47,
+            83
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_62": [
+            48,
+            12,
+            48,
+            34
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_63": [
+            49,
+            15,
+            49,
+            21
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_64": [
+            49,
+            15,
+            49,
+            21
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_65": [
+            51,
+            8,
+            51,
+            73
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_66": [
+            51,
+            8,
+            51,
+            73
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_67": [
+            51,
+            8,
+            51,
+            73
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_68": [
+            51,
+            8,
+            51,
+            73
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_69": [
+            51,
+            8,
+            51,
+            73
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_70": [
+            51,
+            8,
+            51,
+            73
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_71": [
+            51,
+            18,
+            51,
+            50
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_72": [
+            51,
+            18,
+            51,
+            50
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_73": [
+            51,
+            18,
+            51,
+            50
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_74": [
+            51,
+            56,
+            51,
+            63
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_75": [
+            52,
+            15,
+            52,
+            23
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_76": [
+            52,
+            15,
+            52,
+            23
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_1": [
+            56,
+            11,
+            60,
+            62
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_2": [
+            56,
+            11,
+            60,
+            62
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_3": [
+            56,
+            11,
+            60,
+            62
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_4": [
+            56,
+            11,
+            60,
+            62
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_5": [
+            56,
+            11,
+            60,
+            62
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_6": [
+            56,
+            11,
+            60,
+            62
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_7": [
+            57,
+            19,
+            57,
+            31
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_8": [
+            58,
+            16,
+            58,
+            121
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_9": [
+            58,
+            16,
+            58,
+            121
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_10": [
+            58,
+            16,
+            58,
+            121
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_11": [
+            59,
+            16,
+            59,
+            121
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_12": [
+            59,
+            16,
+            59,
+            121
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_13": [
+            59,
+            16,
+            59,
+            121
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_14": [
+            60,
+            16,
+            60,
+            61
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_15": [
+            60,
+            16,
+            60,
+            61
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_1": [
+            64,
+            4,
+            64,
+            48
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_2": [
+            64,
+            12,
+            64,
+            48
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_3": [
+            64,
+            12,
+            64,
+            16
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_4": [
+            65,
+            11,
+            68,
+            78
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_5": [
+            65,
+            11,
+            68,
+            78
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_6": [
+            65,
+            11,
+            68,
+            78
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_7": [
+            65,
+            11,
+            68,
+            78
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_8": [
+            65,
+            11,
+            68,
+            78
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_9": [
+            65,
+            11,
+            68,
+            78
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_10": [
+            66,
+            16,
+            68,
+            77
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_11": [
+            66,
+            16,
+            67,
+            75
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_12": [
+            66,
+            19,
+            66,
+            31
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_13": [
+            67,
+            19,
+            67,
+            74
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_14": [
+            67,
+            19,
+            67,
+            74
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_15": [
+            67,
+            72,
+            67,
+            74
+        ],
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_1": [
+            72,
+            11,
+            75,
+            79
+        ],
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_2": [
+            72,
+            11,
+            75,
+            79
+        ],
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_3": [
+            72,
+            11,
+            75,
+            79
+        ],
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_4": [
+            72,
+            11,
+            75,
+            79
+        ],
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_5": [
+            72,
+            11,
+            75,
+            79
+        ],
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_6": [
+            72,
+            11,
+            75,
+            79
+        ],
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_7": [
+            72,
+            20,
+            72,
+            62
+        ],
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_8": [
+            72,
+            20,
+            72,
+            62
+        ],
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_9": [
+            72,
+            20,
+            72,
+            62
+        ],
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_10": [
+            73,
+            19,
+            73,
+            31
+        ],
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_11": [
+            75,
+            16,
+            75,
+            78
+        ],
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_12": [
+            75,
+            16,
+            75,
+            78
+        ],
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_13": [
+            75,
+            16,
+            75,
+            78
+        ],
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_1": [
+            79,
+            11,
+            81,
+            98
+        ],
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_2": [
+            79,
+            11,
+            81,
+            98
+        ],
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_3": [
+            79,
+            11,
+            81,
+            98
+        ],
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_4": [
+            79,
+            11,
+            81,
+            98
+        ],
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_5": [
+            79,
+            11,
+            81,
+            98
+        ],
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_6": [
+            79,
+            11,
+            81,
+            98
+        ],
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_7": [
+            80,
+            19,
+            80,
+            31
+        ],
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_8": [
+            81,
+            16,
+            81,
+            97
+        ],
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_9": [
+            81,
+            16,
+            81,
+            97
+        ],
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_10": [
+            81,
+            16,
+            81,
+            97
+        ]
+    },
+    "removed_span_by_key": {
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_1": [
+            23,
+            11,
+            23,
+            56
+        ],
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_5": [
+            23,
+            45,
+            23,
+            55
+        ],
+        "app.modules.doctors.doctor_mail.x__hello__mutmut_9": [
+            23,
+            45,
+            23,
+            55
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_1": [
+            29,
+            8,
+            29,
+            22
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_9": [
+            33,
+            20,
+            33,
+            75
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_11": [
+            33,
+            33,
+            33,
+            45
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_15": [
+            34,
+            55,
+            34,
+            106
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_17": [
+            34,
+            55,
+            34,
+            106
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_30": [
+            39,
+            10,
+            39,
+            24
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_35": [
+            41,
+            18,
+            41,
+            63
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_43": [
+            43,
+            20,
+            43,
+            33
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_45": [
+            45,
+            26,
+            45,
+            37
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_46": [
+            45,
+            39,
+            45,
+            50
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_48": [
+            45,
+            26,
+            45,
+            37
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_49": [
+            45,
+            39,
+            45,
+            50
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_52": [
+            47,
+            23,
+            47,
+            42
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_53": [
+            47,
+            44,
+            47,
+            84
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_54": [
+            47,
+            23,
+            47,
+            42
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_55": [
+            47,
+            44,
+            47,
+            84
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_67": [
+            51,
+            56,
+            51,
+            72
+        ],
+        "app.modules.doctors.doctor_mail.x_send__mutmut_70": [
+            51,
+            56,
+            51,
+            72
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_2": [
+            56,
+            20,
+            56,
+            55
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_3": [
+            57,
+            16,
+            60,
+            61
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_5": [
+            56,
+            20,
+            56,
+            55
+        ],
+        "app.modules.doctors.doctor_mail.x_received__mutmut_6": [
+            57,
+            16,
+            60,
+            61
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_1": [
+            64,
+            12,
+            64,
+            48
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_2": [
+            64,
+            22,
+            64,
+            47
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_5": [
+            65,
+            20,
+            65,
+            69
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_6": [
+            66,
+            16,
+            68,
+            77
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_8": [
+            65,
+            20,
+            65,
+            69
+        ],
+        "app.modules.doctors.doctor_mail.x_needs_info__mutmut_9": [
+            66,
+            16,
+            68,
+            77
+        ],
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_3": [
+            73,
+            16,
+            75,
+            78
+        ],
+        "app.modules.doctors.doctor_mail.x_approved__mutmut_6": [
+            73,
+            16,
+            75,
+            78
+        ],
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_2": [
+            79,
+            20,
+            79,
+            63
+        ],
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_3": [
+            80,
+            16,
+            81,
+            97
+        ],
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_5": [
+            79,
+            20,
+            79,
+            63
+        ],
+        "app.modules.doctors.doctor_mail.x_rejected__mutmut_6": [
+            80,
+            16,
+            81,
+            97
+        ]
+    }
+}
