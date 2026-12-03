@@ -1,0 +1,72 @@
+........................................................................ [ 11%]
+........................................................................ [ 22%]
+........................................................................ [ 33%]
+........................................................................ [ 45%]
+........................................................................ [ 56%]
+........................................................................ [ 67%]
+............................................................ss.......... [ 78%]
+........................................................................ [ 90%]
+...............................................................          [100%]
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.12.14-final-0 _______________
+
+Name                                          Stmts   Miss  Cover   Missing
+---------------------------------------------------------------------------
+app/core/config.py                              114      0   100%
+app/core/deps.py                                 37      0   100%
+app/core/errors.py                               49      0   100%
+app/core/security.py                             19      0   100%
+app/db/init_db.py                               174      6    97%   300-305, 392
+app/db/session.py                                13      0   100%
+app/main.py                                      35      0   100%
+app/models/__init__.py                          411      0   100%
+app/models/doctor_onboarding.py                  67      0   100%
+app/modules/admin/router.py                     133      0   100%
+app/modules/ai/agent.py                          77      0   100%
+app/modules/ai/embeddings.py                     84      0   100%
+app/modules/ai/llm.py                           224      0   100%
+app/modules/ai/router.py                         46      0   100%
+app/modules/ai/tools.py                          95      0   100%
+app/modules/ai/vector_store.py                   88      0   100%
+app/modules/appointments/router.py              116      0   100%
+app/modules/appointments/service.py             271      3    99%   236-238
+app/modules/auth/email_verification.py           85      0   100%
+app/modules/auth/router.py                      170     14    92%   124-129, 137-141, 143-146, 154
+app/modules/booking/chat_router.py               22      0   100%
+app/modules/booking/cities.py                     5      0   100%
+app/modules/booking/intake.py                   130      1    99%   254
+app/modules/booking/intake_engine.py            783     70    91%   77, 84, 98, 103-104, 109, 113, 149, 151, 157, 172-174, 196, 206, 221-223, 280, 295, 301-302, 422, 426, 449, 462, 484, 489, 537, 539, 568, 665, 719, 743, 748, 753, 755, 793, 830-832, 836-837, 864, 870, 872-873, 875, 902, 909, 912, 914, 916, 918, 920-921, 923, 935, 995, 1072, 1074, 1078, 1080, 1086, 1098, 1139, 1197, 1203, 1210, 1227
+app/modules/booking/intake_schema.py             24      0   100%
+app/modules/booking/questionnaire.py            111      0   100%
+app/modules/booking/router.py                    94      0   100%
+app/modules/decision_support/conditions.py      128      3    98%   78, 129-130
+app/modules/decision_support/explain.py          72      0   100%
+app/modules/decision_support/heart_model.py      40      0   100%
+app/modules/decision_support/labs.py            158      1    99%   149
+app/modules/decision_support/medsafety.py        59      1    98%   141
+app/modules/decision_support/router.py           71      0   100%
+app/modules/decision_support/scores.py           81      0   100%
+app/modules/decision_support/service.py         353     24    93%   78, 99-100, 132, 134, 143, 146, 148, 214, 228-230, 246, 261-263, 291-293, 318, 325-327, 393
+app/modules/doctors/councils.py                   6      0   100%
+app/modules/doctors/doctor_documents.py         155      0   100%
+app/modules/doctors/doctor_mail.py               46      0   100%
+app/modules/doctors/doctor_onboarding.py        258      0   100%
+app/modules/doctors/router.py                   116      0   100%
+app/modules/records/consent.py                   74      0   100%
+app/modules/records/documents.py                208      0   100%
+app/modules/records/documents_router.py          87      0   100%
+app/modules/records/history.py                   49      0   100%
+app/modules/records/medical_check.py             62      0   100%
+app/modules/records/patient_data.py             112      0   100%
+app/modules/records/router.py                   175      0   100%
+app/schemas/__init__.py                         122      1    99%   53
+app/shared/access_control.py                     95      0   100%
+app/shared/audit.py                              58      0   100%
+app/shared/document_processing.py                80      0   100%
+app/shared/storage.py                            54      0   100%
+---------------------------------------------------------------------------
+TOTAL                                          6196    124    98%
+
+13 empty files skipped.
+Coverage HTML written to dir /Users/sriram_abbaraju/Documents/projects/DDHT/testing/1_unit_testing/coverage_html
+Coverage XML written to file /Users/sriram_abbaraju/Documents/projects/DDHT/testing/1_unit_testing/coverage.xml
