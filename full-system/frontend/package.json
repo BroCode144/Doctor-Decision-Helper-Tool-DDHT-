@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "oxlint --deny-warnings src",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:gui": "playwright test",
+    "test:gui:demo": "SLOWMO=500 playwright test --headed"
   },
   "dependencies": {
     "lucide-react": "^1.48.0",
@@ -16,6 +18,7 @@
     "react-router-dom": "^7.18.4"
   },
   "devDependencies": {
+    "@playwright/test": "1.65.2",
     "@tailwindcss/vite": "^4.3.3",
     "@vitejs/plugin-react": "^6.1.1",
     "oxlint": "^1.81.0",

@@ -1,0 +1,944 @@
+{
+    "exit_code_by_key": {
+        "app.modules.records.router.x__ctx__mutmut_1": 1,
+        "app.modules.records.router.x__ctx__mutmut_2": 1,
+        "app.modules.records.router.x__ctx__mutmut_3": 1,
+        "app.modules.records.router.x__ctx__mutmut_4": -24,
+        "app.modules.records.router.x__ctx__mutmut_5": -24,
+        "app.modules.records.router.x__ctx__mutmut_6": -24,
+        "app.modules.records.router.x__ctx__mutmut_7": -24,
+        "app.modules.records.router.x__ctx__mutmut_8": -24,
+        "app.modules.records.router.x__ctx__mutmut_9": -24,
+        "app.modules.records.router.x__ctx__mutmut_10": -24,
+        "app.modules.records.router.x__ctx__mutmut_11": -24,
+        "app.modules.records.router.x__consent_view__mutmut_1": 1,
+        "app.modules.records.router.x__consent_view__mutmut_2": 1,
+        "app.modules.records.router.x__consent_view__mutmut_3": 0,
+        "app.modules.records.router.x__consent_view__mutmut_4": 1,
+        "app.modules.records.router.x__consent_view__mutmut_5": 1,
+        "app.modules.records.router.x__consent_view__mutmut_6": 1,
+        "app.modules.records.router.x__consent_view__mutmut_7": 1,
+        "app.modules.records.router.x__consent_view__mutmut_8": 1,
+        "app.modules.records.router.x__consent_view__mutmut_9": 1,
+        "app.modules.records.router.x__consent_view__mutmut_10": 1,
+        "app.modules.records.router.x__consent_view__mutmut_11": 1,
+        "app.modules.records.router.x__consent_view__mutmut_12": 1,
+        "app.modules.records.router.x__consent_view__mutmut_13": 1,
+        "app.modules.records.router.x__consent_view__mutmut_14": 1,
+        "app.modules.records.router.x__consent_view__mutmut_15": 1,
+        "app.modules.records.router.x__consent_view__mutmut_16": 1,
+        "app.modules.records.router.x__consent_view__mutmut_17": 1,
+        "app.modules.records.router.x__consent_view__mutmut_18": 1,
+        "app.modules.records.router.x__consent_view__mutmut_19": 1,
+        "app.modules.records.router.x__consent_view__mutmut_20": 1,
+        "app.modules.records.router.x__consent_view__mutmut_21": 0,
+        "app.modules.records.router.x__consent_view__mutmut_22": 1,
+        "app.modules.records.router.x__consent_view__mutmut_23": 1,
+        "app.modules.records.router.x__consent_view__mutmut_24": 1,
+        "app.modules.records.router.x__consent_view__mutmut_25": 1,
+        "app.modules.records.router.x__consent_view__mutmut_26": 1,
+        "app.modules.records.router.x__consent_view__mutmut_27": 1,
+        "app.modules.records.router.x__consent_view__mutmut_28": 1,
+        "app.modules.records.router.x__consent_view__mutmut_29": 1,
+        "app.modules.records.router.x__consent_view__mutmut_30": 1,
+        "app.modules.records.router.x__consent_view__mutmut_31": 1,
+        "app.modules.records.router.x__consent_view__mutmut_32": 1,
+        "app.modules.records.router.x__consent_view__mutmut_33": 1,
+        "app.modules.records.router.x__consent_view__mutmut_34": 1,
+        "app.modules.records.router.x__consent_view__mutmut_35": 1,
+        "app.modules.records.router.x__consent_view__mutmut_36": 1,
+        "app.modules.records.router.x__consent_view__mutmut_37": 1,
+        "app.modules.records.router.x__consent_view__mutmut_38": 1,
+        "app.modules.records.router.x__consent_view__mutmut_39": 1,
+        "app.modules.records.router.x__consent_view__mutmut_40": 1,
+        "app.modules.records.router.x__consent_view__mutmut_41": 1,
+        "app.modules.records.router.x__consent_view__mutmut_42": 1,
+        "app.modules.records.router.x__consent_view__mutmut_43": 1,
+        "app.modules.records.router.x__consent_view__mutmut_44": 1,
+        "app.modules.records.router.x__consent_view__mutmut_45": 1,
+        "app.modules.records.router.x__consent_view__mutmut_46": 1,
+        "app.modules.records.router.x__consent_view__mutmut_47": 1,
+        "app.modules.records.router.x__consent_view__mutmut_48": 1,
+        "app.modules.records.router.x__consent_view__mutmut_49": 1,
+        "app.modules.records.router.x__consent_view__mutmut_50": 1,
+        "app.modules.records.router.x__consent_view__mutmut_51": 1,
+        "app.modules.records.router.x__consent_view__mutmut_52": 1,
+        "app.modules.records.router.x__consent_view__mutmut_53": 1,
+        "app.modules.records.router.x__consent_view__mutmut_54": 1,
+        "app.modules.records.router.x__consent_view__mutmut_55": 1,
+        "app.modules.records.router.x__consent_view__mutmut_56": 1,
+        "app.modules.records.router.x__consent_view__mutmut_57": 1,
+        "app.modules.records.router.x__consent_view__mutmut_58": 1,
+        "app.modules.records.router.x__consent_view__mutmut_59": 1,
+        "app.modules.records.router.x__consent_view__mutmut_60": 1,
+        "app.modules.records.router.x__consent_view__mutmut_61": 1,
+        "app.modules.records.router.x__consent_view__mutmut_62": 1,
+        "app.modules.records.router.x__consent_view__mutmut_63": 1,
+        "app.modules.records.router.x__consent_view__mutmut_64": 1,
+        "app.modules.records.router.x__consent_view__mutmut_65": 1,
+        "app.modules.records.router.x__consent_view__mutmut_66": 1,
+        "app.modules.records.router.x__consent_view__mutmut_67": 1,
+        "app.modules.records.router.x__consent_view__mutmut_68": 1,
+        "app.modules.records.router.x__consent_view__mutmut_69": 1,
+        "app.modules.records.router.x__consent_view__mutmut_70": 1,
+        "app.modules.records.router.x__consent_view__mutmut_71": 1,
+        "app.modules.records.router.x__consent_view__mutmut_72": 1,
+        "app.modules.records.router.x__consent_view__mutmut_73": 1,
+        "app.modules.records.router.x__consent_view__mutmut_74": 1,
+        "app.modules.records.router.x__consent_view__mutmut_75": 1,
+        "app.modules.records.router.x__consent_view__mutmut_76": 1,
+        "app.modules.records.router.x__consent_view__mutmut_77": 1,
+        "app.modules.records.router.x__consent_view__mutmut_78": 1,
+        "app.modules.records.router.x__consent_view__mutmut_79": 1,
+        "app.modules.records.router.x__consent_view__mutmut_80": 1
+    },
+    "hash_by_function_name": {
+        "x__ctx": "a2de7ec8f964",
+        "x__consent_view": "5fc3ad9de7a3"
+    },
+    "type_check_error_by_key": {},
+    "durations_by_key": {
+        "app.modules.records.router.x__consent_view__mutmut_1": 0.888878,
+        "app.modules.records.router.x__consent_view__mutmut_2": 0.869914,
+        "app.modules.records.router.x__consent_view__mutmut_3": 0.523086,
+        "app.modules.records.router.x__consent_view__mutmut_4": 0.5704,
+        "app.modules.records.router.x__consent_view__mutmut_5": 0.548419,
+        "app.modules.records.router.x__consent_view__mutmut_6": 0.619307,
+        "app.modules.records.router.x__consent_view__mutmut_7": 0.560692,
+        "app.modules.records.router.x__consent_view__mutmut_8": 0.596753,
+        "app.modules.records.router.x__consent_view__mutmut_9": 0.570291,
+        "app.modules.records.router.x__consent_view__mutmut_10": 0.521841,
+        "app.modules.records.router.x__consent_view__mutmut_11": 0.507347,
+        "app.modules.records.router.x__consent_view__mutmut_12": 0.544407,
+        "app.modules.records.router.x__consent_view__mutmut_13": 0.565385,
+        "app.modules.records.router.x__consent_view__mutmut_14": 0.532217,
+        "app.modules.records.router.x__consent_view__mutmut_15": 0.589462,
+        "app.modules.records.router.x__consent_view__mutmut_16": 0.555734,
+        "app.modules.records.router.x__consent_view__mutmut_17": 0.565988,
+        "app.modules.records.router.x__consent_view__mutmut_18": 0.680753,
+        "app.modules.records.router.x__consent_view__mutmut_19": 0.612158,
+        "app.modules.records.router.x__consent_view__mutmut_20": 0.794382,
+        "app.modules.records.router.x__consent_view__mutmut_21": 0.655579,
+        "app.modules.records.router.x__consent_view__mutmut_22": 0.656203,
+        "app.modules.records.router.x__consent_view__mutmut_23": 0.731701,
+        "app.modules.records.router.x__consent_view__mutmut_24": 0.855212,
+        "app.modules.records.router.x__consent_view__mutmut_25": 0.669264,
+        "app.modules.records.router.x__consent_view__mutmut_26": 0.669202,
+        "app.modules.records.router.x__consent_view__mutmut_27": 0.610423,
+        "app.modules.records.router.x__consent_view__mutmut_28": 0.646455,
+        "app.modules.records.router.x__consent_view__mutmut_29": 0.626464,
+        "app.modules.records.router.x__consent_view__mutmut_30": 0.672636,
+        "app.modules.records.router.x__consent_view__mutmut_31": 0.66909,
+        "app.modules.records.router.x__consent_view__mutmut_32": 0.682812,
+        "app.modules.records.router.x__consent_view__mutmut_33": 0.678358,
+        "app.modules.records.router.x__consent_view__mutmut_34": 0.630976,
+        "app.modules.records.router.x__consent_view__mutmut_35": 0.595294,
+        "app.modules.records.router.x__consent_view__mutmut_36": 0.609703,
+        "app.modules.records.router.x__consent_view__mutmut_37": 0.62862,
+        "app.modules.records.router.x__consent_view__mutmut_38": 0.621518,
+        "app.modules.records.router.x__consent_view__mutmut_39": 0.627731,
+        "app.modules.records.router.x__consent_view__mutmut_40": 0.645611,
+        "app.modules.records.router.x__consent_view__mutmut_41": 0.707109,
+        "app.modules.records.router.x__consent_view__mutmut_42": 0.641389,
+        "app.modules.records.router.x__consent_view__mutmut_43": 0.75641,
+        "app.modules.records.router.x__consent_view__mutmut_44": 0.679751,
+        "app.modules.records.router.x__consent_view__mutmut_45": 0.677102,
+        "app.modules.records.router.x__consent_view__mutmut_46": 0.856404,
+        "app.modules.records.router.x__consent_view__mutmut_47": 0.875839,
+        "app.modules.records.router.x__consent_view__mutmut_48": 0.818869,
+        "app.modules.records.router.x__consent_view__mutmut_49": 0.851205,
+        "app.modules.records.router.x__consent_view__mutmut_50": 0.827061,
+        "app.modules.records.router.x__consent_view__mutmut_51": 0.781707,
+        "app.modules.records.router.x__consent_view__mutmut_52": 0.671006,
+        "app.modules.records.router.x__consent_view__mutmut_53": 0.699961,
+        "app.modules.records.router.x__consent_view__mutmut_54": 0.621839,
+        "app.modules.records.router.x__consent_view__mutmut_55": 0.6945,
+        "app.modules.records.router.x__consent_view__mutmut_56": 0.664307,
+        "app.modules.records.router.x__consent_view__mutmut_57": 0.682134,
+        "app.modules.records.router.x__consent_view__mutmut_58": 0.650594,
+        "app.modules.records.router.x__consent_view__mutmut_59": 0.633503,
+        "app.modules.records.router.x__consent_view__mutmut_60": 0.6306,
+        "app.modules.records.router.x__consent_view__mutmut_61": 0.694776,
+        "app.modules.records.router.x__consent_view__mutmut_62": 0.691292,
+        "app.modules.records.router.x__consent_view__mutmut_63": 0.822809,
+        "app.modules.records.router.x__consent_view__mutmut_64": 0.703842,
+        "app.modules.records.router.x__consent_view__mutmut_65": 0.656124,
+        "app.modules.records.router.x__consent_view__mutmut_66": 0.642459,
+        "app.modules.records.router.x__consent_view__mutmut_67": 0.637155,
+        "app.modules.records.router.x__consent_view__mutmut_68": 0.690491,
+        "app.modules.records.router.x__consent_view__mutmut_69": 0.666472,
+        "app.modules.records.router.x__consent_view__mutmut_70": 0.625308,
+        "app.modules.records.router.x__consent_view__mutmut_71": 0.646513,
+        "app.modules.records.router.x__consent_view__mutmut_72": 0.643952,
+        "app.modules.records.router.x__consent_view__mutmut_73": 0.667965,
+        "app.modules.records.router.x__consent_view__mutmut_74": 0.662018,
+        "app.modules.records.router.x__consent_view__mutmut_75": 0.681058,
+        "app.modules.records.router.x__consent_view__mutmut_76": 0.843904,
+        "app.modules.records.router.x__consent_view__mutmut_77": 1.0489,
+        "app.modules.records.router.x__consent_view__mutmut_78": 0.946803,
+        "app.modules.records.router.x__consent_view__mutmut_79": 0.81141,
+        "app.modules.records.router.x__consent_view__mutmut_80": 0.732966,
+        "app.modules.records.router.x__ctx__mutmut_1": 0.884246,
+        "app.modules.records.router.x__ctx__mutmut_2": 0.945924,
+        "app.modules.records.router.x__ctx__mutmut_3": 0.71908,
+        "app.modules.records.router.x__ctx__mutmut_4": 0.679789,
+        "app.modules.records.router.x__ctx__mutmut_5": 0.75045,
+        "app.modules.records.router.x__ctx__mutmut_6": 0.660592,
+        "app.modules.records.router.x__ctx__mutmut_7": 0.722208,
+        "app.modules.records.router.x__ctx__mutmut_8": 0.793736,
+        "app.modules.records.router.x__ctx__mutmut_9": 1.0068,
+        "app.modules.records.router.x__ctx__mutmut_10": 0.921952,
+        "app.modules.records.router.x__ctx__mutmut_11": 1.072867
+    },
+    "estimated_durations_by_key": {
+        "app.modules.records.router.x__consent_view__mutmut_1": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_2": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_3": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_4": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_5": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_6": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_7": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_8": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_9": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_10": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_11": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_12": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_13": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_14": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_15": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_16": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_17": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_18": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_19": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_20": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_21": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_22": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_23": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_24": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_25": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_26": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_27": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_28": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_29": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_30": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_31": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_32": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_33": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_34": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_35": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_36": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_37": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_38": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_39": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_40": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_41": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_42": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_43": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_44": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_45": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_46": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_47": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_48": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_49": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_50": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_51": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_52": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_53": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_54": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_55": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_56": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_57": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_58": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_59": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_60": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_61": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_62": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_63": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_64": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_65": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_66": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_67": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_68": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_69": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_70": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_71": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_72": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_73": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_74": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_75": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_76": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_77": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_78": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_79": 0.12217096006497741,
+        "app.modules.records.router.x__consent_view__mutmut_80": 0.12217096006497741,
+        "app.modules.records.router.x__ctx__mutmut_1": 1.2130666645243764,
+        "app.modules.records.router.x__ctx__mutmut_2": 1.2130666645243764,
+        "app.modules.records.router.x__ctx__mutmut_3": 1.2130666645243764,
+        "app.modules.records.router.x__ctx__mutmut_4": 1.2130666645243764,
+        "app.modules.records.router.x__ctx__mutmut_5": 1.2130666645243764,
+        "app.modules.records.router.x__ctx__mutmut_6": 1.2130666645243764,
+        "app.modules.records.router.x__ctx__mutmut_7": 1.2130666645243764,
+        "app.modules.records.router.x__ctx__mutmut_8": 1.2130666645243764,
+        "app.modules.records.router.x__ctx__mutmut_9": 1.2130666645243764,
+        "app.modules.records.router.x__ctx__mutmut_10": 1.2130666645243764,
+        "app.modules.records.router.x__ctx__mutmut_11": 1.2130666645243764
+    },
+    "source_span_by_key": {
+        "app.modules.records.router.x__ctx__mutmut_1": [
+            29,
+            11,
+            29,
+            80
+        ],
+        "app.modules.records.router.x__ctx__mutmut_2": [
+            29,
+            11,
+            29,
+            80
+        ],
+        "app.modules.records.router.x__ctx__mutmut_3": [
+            29,
+            11,
+            29,
+            80
+        ],
+        "app.modules.records.router.x__ctx__mutmut_4": [
+            29,
+            11,
+            29,
+            80
+        ],
+        "app.modules.records.router.x__ctx__mutmut_5": [
+            29,
+            11,
+            29,
+            80
+        ],
+        "app.modules.records.router.x__ctx__mutmut_6": [
+            29,
+            11,
+            29,
+            80
+        ],
+        "app.modules.records.router.x__ctx__mutmut_7": [
+            29,
+            11,
+            29,
+            80
+        ],
+        "app.modules.records.router.x__ctx__mutmut_8": [
+            29,
+            11,
+            29,
+            80
+        ],
+        "app.modules.records.router.x__ctx__mutmut_9": [
+            29,
+            11,
+            29,
+            80
+        ],
+        "app.modules.records.router.x__ctx__mutmut_10": [
+            29,
+            11,
+            29,
+            80
+        ],
+        "app.modules.records.router.x__ctx__mutmut_11": [
+            29,
+            11,
+            29,
+            80
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_1": [
+            232,
+            4,
+            232,
+            75
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_2": [
+            232,
+            14,
+            232,
+            60
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_3": [
+            232,
+            25,
+            232,
+            59
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_4": [
+            232,
+            25,
+            232,
+            39
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_5": [
+            233,
+            4,
+            234,
+            101
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_6": [
+            233,
+            36,
+            234,
+            100
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_7": [
+            234,
+            8,
+            234,
+            99
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_8": [
+            234,
+            8,
+            234,
+            41
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_9": [
+            234,
+            84,
+            234,
+            98
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_10": [
+            235,
+            4,
+            236,
+            91
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_11": [
+            235,
+            40,
+            236,
+            90
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_12": [
+            236,
+            8,
+            236,
+            89
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_13": [
+            236,
+            8,
+            236,
+            36
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_14": [
+            236,
+            74,
+            236,
+            88
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_15": [
+            237,
+            4,
+            237,
+            12
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_16": [
+            239,
+            11,
+            239,
+            109
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_17": [
+            239,
+            11,
+            239,
+            84
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_18": [
+            239,
+            32,
+            239,
+            63
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_19": [
+            239,
+            73,
+            239,
+            79
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_20": [
+            239,
+            94,
+            239,
+            100
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_21": [
+            240,
+            12,
+            240,
+            20
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_22": [
+            241,
+            8,
+            241,
+            51
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_23": [
+            241,
+            17,
+            241,
+            31
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_24": [
+            241,
+            33,
+            241,
+            51
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_25": [
+            242,
+            8,
+            242,
+            68
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_26": [
+            242,
+            19,
+            242,
+            68
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_27": [
+            242,
+            19,
+            242,
+            68
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_28": [
+            242,
+            19,
+            242,
+            68
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_29": [
+            242,
+            19,
+            242,
+            68
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_30": [
+            242,
+            19,
+            242,
+            68
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_31": [
+            242,
+            19,
+            242,
+            68
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_32": [
+            243,
+            8,
+            257,
+            10
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_33": [
+            244,
+            12,
+            244,
+            20
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_34": [
+            244,
+            12,
+            244,
+            20
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_35": [
+            245,
+            16,
+            245,
+            20
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_36": [
+            245,
+            16,
+            245,
+            20
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_37": [
+            245,
+            28,
+            245,
+            34
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_38": [
+            245,
+            28,
+            245,
+            34
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_39": [
+            245,
+            49,
+            245,
+            65
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_40": [
+            245,
+            49,
+            245,
+            65
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_41": [
+            246,
+            16,
+            246,
+            26
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_42": [
+            246,
+            16,
+            246,
+            26
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_43": [
+            246,
+            28,
+            246,
+            67
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_44": [
+            246,
+            28,
+            246,
+            67
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_45": [
+            247,
+            16,
+            247,
+            37
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_46": [
+            247,
+            16,
+            247,
+            37
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_47": [
+            249,
+            12,
+            249,
+            28
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_48": [
+            249,
+            12,
+            249,
+            28
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_49": [
+            249,
+            30,
+            249,
+            66
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_50": [
+            249,
+            35,
+            249,
+            65
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_51": [
+            250,
+            12,
+            250,
+            30
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_52": [
+            250,
+            12,
+            250,
+            30
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_53": [
+            250,
+            32,
+            250,
+            106
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_54": [
+            250,
+            32,
+            250,
+            106
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_55": [
+            250,
+            68,
+            250,
+            96
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_56": [
+            251,
+            12,
+            251,
+            29
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_57": [
+            251,
+            12,
+            251,
+            29
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_58": [
+            251,
+            31,
+            251,
+            103
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_59": [
+            251,
+            31,
+            251,
+            103
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_60": [
+            251,
+            66,
+            251,
+            93
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_61": [
+            252,
+            12,
+            252,
+            28
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_62": [
+            252,
+            12,
+            252,
+            28
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_63": [
+            252,
+            30,
+            252,
+            68
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_64": [
+            252,
+            30,
+            252,
+            68
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_65": [
+            252,
+            55,
+            252,
+            68
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_66": [
+            252,
+            55,
+            252,
+            68
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_67": [
+            253,
+            12,
+            253,
+            24
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_68": [
+            253,
+            12,
+            253,
+            24
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_69": [
+            253,
+            26,
+            253,
+            82
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_70": [
+            253,
+            26,
+            253,
+            82
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_71": [
+            253,
+            54,
+            253,
+            72
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_72": [
+            254,
+            12,
+            254,
+            24
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_73": [
+            254,
+            12,
+            254,
+            24
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_74": [
+            254,
+            26,
+            254,
+            82
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_75": [
+            254,
+            26,
+            254,
+            82
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_76": [
+            254,
+            54,
+            254,
+            72
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_77": [
+            255,
+            12,
+            255,
+            24
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_78": [
+            255,
+            12,
+            255,
+            24
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_79": [
+            256,
+            12,
+            256,
+            27
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_80": [
+            256,
+            12,
+            256,
+            27
+        ]
+    },
+    "removed_span_by_key": {
+        "app.modules.records.router.x__consent_view__mutmut_1": [
+            232,
+            14,
+            232,
+            75
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_2": [
+            232,
+            25,
+            232,
+            59
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_3": [
+            232,
+            49,
+            232,
+            58
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_5": [
+            233,
+            11,
+            234,
+            101
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_6": [
+            234,
+            8,
+            234,
+            99
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_7": [
+            234,
+            48,
+            234,
+            98
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_10": [
+            235,
+            15,
+            236,
+            91
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_11": [
+            236,
+            8,
+            236,
+            89
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_12": [
+            236,
+            43,
+            236,
+            88
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_15": [
+            237,
+            10,
+            237,
+            12
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_22": [
+            241,
+            17,
+            241,
+            51
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_23": [
+            241,
+            26,
+            241,
+            30
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_24": [
+            241,
+            46,
+            241,
+            50
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_25": [
+            242,
+            19,
+            242,
+            68
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_27": [
+            242,
+            51,
+            242,
+            55
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_30": [
+            242,
+            51,
+            242,
+            55
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_32": [
+            243,
+            19,
+            257,
+            9
+        ],
+        "app.modules.records.router.x__consent_view__mutmut_49": [
+            249,
+            35,
+            249,
+            65
+        ]
+    }
+}
