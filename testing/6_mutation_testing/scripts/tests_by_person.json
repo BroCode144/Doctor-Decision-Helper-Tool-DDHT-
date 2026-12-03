@@ -1,0 +1,62 @@
+{
+ "Alvitha": [
+  "test_doctor_mail.py"
+ ],
+ "Nena": [
+  "test_auth_and_roles.py",
+  "test_email_verification_more.py",
+  "test_password_reset.py"
+ ],
+ "Yash": [
+  "test_booking_questions.py"
+ ],
+ "Sriram": [
+  "test_decision_support.py",
+  "test_decision_support_more.py"
+ ],
+ "Sahil": [
+  "test_consent_requests.py",
+  "test_access_control.py"
+ ],
+ "Ram": [
+  "test_access_control.py",
+  "test_patient_data_history.py"
+ ],
+ "Anmol": [
+  "test_records_router_more.py",
+  "test_patient_data_history.py",
+  "test_access_control.py"
+ ],
+ "Harsh": [
+  "test_appointments.py",
+  "test_appointment_completion.py",
+  "test_reschedule_cutoff.py"
+ ],
+ "Parth": [
+  "test_intake_chat.py",
+  "test_booking_chat_flow.py",
+  "test_intake.py"
+ ],
+ "Anmol_v2": [
+  "test_records_router_more.py",
+  "test_patient_data_history.py",
+  "test_access_control.py",
+  "test_mutation_anmol.py"
+ ],
+ "Yash_v2": [
+  "test_booking_questions.py",
+  "test_mutation_yash.py"
+ ],
+ "Alvitha_v2": [
+  "test_doctor_mail.py",
+  "test_mutation_alvitha.py"
+ ],
+ "Harsh_v2": [
+  "test_appointments.py",
+  "test_appointment_completion.py",
+  "test_reschedule_cutoff.py",
+  "test_mutation_harsh_1.py",
+  "test_mutation_harsh_2.py",
+  "test_mutation_harsh_3.py"
+ ]
+}

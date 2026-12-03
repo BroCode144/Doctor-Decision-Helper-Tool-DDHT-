@@ -1,0 +1,736 @@
+{
+    "exit_code_by_key": {
+        "app.core.security.x_hash_password__mutmut_1": 1,
+        "app.core.security.x_hash_password__mutmut_2": 1,
+        "app.core.security.x_hash_password__mutmut_3": 1,
+        "app.core.security.x_hash_password__mutmut_4": 1,
+        "app.core.security.x_hash_password__mutmut_5": 1,
+        "app.core.security.x_hash_password__mutmut_6": 1,
+        "app.core.security.x_hash_password__mutmut_7": 1,
+        "app.core.security.x_hash_password__mutmut_8": 1,
+        "app.core.security.x_hash_password__mutmut_9": 1,
+        "app.core.security.x_hash_password__mutmut_10": 1,
+        "app.core.security.x_hash_password__mutmut_11": 1,
+        "app.core.security.x_verify_password__mutmut_1": 1,
+        "app.core.security.x_verify_password__mutmut_2": 1,
+        "app.core.security.x_verify_password__mutmut_3": 1,
+        "app.core.security.x_verify_password__mutmut_4": 1,
+        "app.core.security.x_verify_password__mutmut_5": 1,
+        "app.core.security.x_verify_password__mutmut_6": 1,
+        "app.core.security.x_verify_password__mutmut_7": 1,
+        "app.core.security.x_verify_password__mutmut_8": 1,
+        "app.core.security.x_verify_password__mutmut_9": 1,
+        "app.core.security.x_verify_password__mutmut_10": 1,
+        "app.core.security.x_verify_password__mutmut_11": 1,
+        "app.core.security.x_create_access_token__mutmut_1": 1,
+        "app.core.security.x_create_access_token__mutmut_2": 1,
+        "app.core.security.x_create_access_token__mutmut_3": 1,
+        "app.core.security.x_create_access_token__mutmut_4": 1,
+        "app.core.security.x_create_access_token__mutmut_5": 1,
+        "app.core.security.x_create_access_token__mutmut_6": 1,
+        "app.core.security.x_create_access_token__mutmut_7": 1,
+        "app.core.security.x_create_access_token__mutmut_8": 1,
+        "app.core.security.x_create_access_token__mutmut_9": 1,
+        "app.core.security.x_create_access_token__mutmut_10": 1,
+        "app.core.security.x_create_access_token__mutmut_11": 1,
+        "app.core.security.x_create_access_token__mutmut_12": 1,
+        "app.core.security.x_create_access_token__mutmut_13": 1,
+        "app.core.security.x_create_access_token__mutmut_14": 1,
+        "app.core.security.x_create_access_token__mutmut_15": 1,
+        "app.core.security.x_create_access_token__mutmut_16": 1,
+        "app.core.security.x_create_access_token__mutmut_17": 1,
+        "app.core.security.x_create_access_token__mutmut_18": 1,
+        "app.core.security.x_create_access_token__mutmut_19": 1,
+        "app.core.security.x_create_access_token__mutmut_20": 1,
+        "app.core.security.x_create_access_token__mutmut_21": 1,
+        "app.core.security.x_create_access_token__mutmut_22": 1,
+        "app.core.security.x_decode_access_token__mutmut_1": 1,
+        "app.core.security.x_decode_access_token__mutmut_2": 1,
+        "app.core.security.x_decode_access_token__mutmut_3": 1,
+        "app.core.security.x_decode_access_token__mutmut_4": 1,
+        "app.core.security.x_decode_access_token__mutmut_5": 1,
+        "app.core.security.x_decode_access_token__mutmut_6": 1,
+        "app.core.security.x_decode_access_token__mutmut_7": 1,
+        "app.core.security.x_decode_access_token__mutmut_8": 1,
+        "app.core.security.x_decode_access_token__mutmut_9": 1,
+        "app.core.security.x_decode_access_token__mutmut_10": 1,
+        "app.core.security.x_decode_access_token__mutmut_11": 1,
+        "app.core.security.x_decode_access_token__mutmut_12": 1,
+        "app.core.security.x_decode_access_token__mutmut_13": 1,
+        "app.core.security.x_decode_access_token__mutmut_14": 1,
+        "app.core.security.x_decode_access_token__mutmut_15": 1,
+        "app.core.security.x_decode_access_token__mutmut_16": 1,
+        "app.core.security.x_decode_access_token__mutmut_17": 1,
+        "app.core.security.x_decode_access_token__mutmut_18": 1,
+        "app.core.security.x_decode_access_token__mutmut_19": 1
+    },
+    "hash_by_function_name": {
+        "x_hash_password": "88a265de8daf",
+        "x_verify_password": "90bf56bbeaf1",
+        "x_create_access_token": "27ecc09771de",
+        "x_decode_access_token": "616b5309f899"
+    },
+    "type_check_error_by_key": {},
+    "durations_by_key": {
+        "app.core.security.x_decode_access_token__mutmut_1": 0.52907,
+        "app.core.security.x_decode_access_token__mutmut_2": 0.425925,
+        "app.core.security.x_decode_access_token__mutmut_3": 0.229669,
+        "app.core.security.x_decode_access_token__mutmut_4": 0.232613,
+        "app.core.security.x_decode_access_token__mutmut_5": 0.221586,
+        "app.core.security.x_decode_access_token__mutmut_6": 0.209847,
+        "app.core.security.x_decode_access_token__mutmut_7": 0.207826,
+        "app.core.security.x_decode_access_token__mutmut_8": 0.220716,
+        "app.core.security.x_decode_access_token__mutmut_9": 0.21393,
+        "app.core.security.x_decode_access_token__mutmut_10": 0.237076,
+        "app.core.security.x_decode_access_token__mutmut_11": 0.21606,
+        "app.core.security.x_decode_access_token__mutmut_12": 0.212795,
+        "app.core.security.x_decode_access_token__mutmut_13": 0.215264,
+        "app.core.security.x_decode_access_token__mutmut_14": 0.210449,
+        "app.core.security.x_decode_access_token__mutmut_15": 0.205478,
+        "app.core.security.x_decode_access_token__mutmut_16": 0.202883,
+        "app.core.security.x_decode_access_token__mutmut_17": 0.219465,
+        "app.core.security.x_decode_access_token__mutmut_18": 0.218814,
+        "app.core.security.x_decode_access_token__mutmut_19": 0.220754,
+        "app.core.security.x_create_access_token__mutmut_1": 0.209832,
+        "app.core.security.x_create_access_token__mutmut_2": 0.211318,
+        "app.core.security.x_create_access_token__mutmut_3": 0.209678,
+        "app.core.security.x_create_access_token__mutmut_4": 0.205827,
+        "app.core.security.x_create_access_token__mutmut_5": 0.207852,
+        "app.core.security.x_create_access_token__mutmut_6": 0.206928,
+        "app.core.security.x_create_access_token__mutmut_7": 0.218193,
+        "app.core.security.x_create_access_token__mutmut_8": 0.25807,
+        "app.core.security.x_create_access_token__mutmut_9": 0.21273,
+        "app.core.security.x_create_access_token__mutmut_10": 0.210831,
+        "app.core.security.x_create_access_token__mutmut_11": 0.210889,
+        "app.core.security.x_create_access_token__mutmut_12": 0.213379,
+        "app.core.security.x_create_access_token__mutmut_13": 0.218564,
+        "app.core.security.x_create_access_token__mutmut_14": 0.210775,
+        "app.core.security.x_create_access_token__mutmut_15": 0.226496,
+        "app.core.security.x_create_access_token__mutmut_16": 0.21783,
+        "app.core.security.x_create_access_token__mutmut_17": 0.20543,
+        "app.core.security.x_create_access_token__mutmut_18": 0.208368,
+        "app.core.security.x_create_access_token__mutmut_19": 0.210611,
+        "app.core.security.x_create_access_token__mutmut_20": 0.213625,
+        "app.core.security.x_create_access_token__mutmut_21": 0.213116,
+        "app.core.security.x_create_access_token__mutmut_22": 0.224512,
+        "app.core.security.x_verify_password__mutmut_1": 0.069752,
+        "app.core.security.x_verify_password__mutmut_2": 0.069203,
+        "app.core.security.x_verify_password__mutmut_3": 0.068402,
+        "app.core.security.x_verify_password__mutmut_4": 0.069172,
+        "app.core.security.x_verify_password__mutmut_5": 0.070159,
+        "app.core.security.x_verify_password__mutmut_6": 0.069901,
+        "app.core.security.x_verify_password__mutmut_7": 0.213692,
+        "app.core.security.x_verify_password__mutmut_8": 0.071327,
+        "app.core.security.x_verify_password__mutmut_9": 0.071071,
+        "app.core.security.x_verify_password__mutmut_10": 0.230333,
+        "app.core.security.x_verify_password__mutmut_11": 0.070941,
+        "app.core.security.x_hash_password__mutmut_1": 0.207733,
+        "app.core.security.x_hash_password__mutmut_2": 0.235288,
+        "app.core.security.x_hash_password__mutmut_3": 0.208822,
+        "app.core.security.x_hash_password__mutmut_4": 0.208786,
+        "app.core.security.x_hash_password__mutmut_5": 0.206725,
+        "app.core.security.x_hash_password__mutmut_6": 0.205517,
+        "app.core.security.x_hash_password__mutmut_7": 0.20938,
+        "app.core.security.x_hash_password__mutmut_8": 0.219576,
+        "app.core.security.x_hash_password__mutmut_9": 0.20695,
+        "app.core.security.x_hash_password__mutmut_10": 0.207158,
+        "app.core.security.x_hash_password__mutmut_11": 0.212191
+    },
+    "estimated_durations_by_key": {
+        "app.core.security.x_decode_access_token__mutmut_1": 0.37997779122088104,
+        "app.core.security.x_decode_access_token__mutmut_2": 0.37997779122088104,
+        "app.core.security.x_decode_access_token__mutmut_3": 0.37997779122088104,
+        "app.core.security.x_decode_access_token__mutmut_4": 0.37997779122088104,
+        "app.core.security.x_decode_access_token__mutmut_5": 0.37997779122088104,
+        "app.core.security.x_decode_access_token__mutmut_6": 0.37997779122088104,
+        "app.core.security.x_decode_access_token__mutmut_7": 0.37997779122088104,
+        "app.core.security.x_decode_access_token__mutmut_8": 0.37997779122088104,
+        "app.core.security.x_decode_access_token__mutmut_9": 0.37997779122088104,
+        "app.core.security.x_decode_access_token__mutmut_10": 0.37997779122088104,
+        "app.core.security.x_decode_access_token__mutmut_11": 0.37997779122088104,
+        "app.core.security.x_decode_access_token__mutmut_12": 0.37997779122088104,
+        "app.core.security.x_decode_access_token__mutmut_13": 0.37997779122088104,
+        "app.core.security.x_decode_access_token__mutmut_14": 0.37997779122088104,
+        "app.core.security.x_decode_access_token__mutmut_15": 0.37997779122088104,
+        "app.core.security.x_decode_access_token__mutmut_16": 0.37997779122088104,
+        "app.core.security.x_decode_access_token__mutmut_17": 0.37997779122088104,
+        "app.core.security.x_decode_access_token__mutmut_18": 0.37997779122088104,
+        "app.core.security.x_decode_access_token__mutmut_19": 0.37997779122088104,
+        "app.core.security.x_create_access_token__mutmut_1": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_2": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_3": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_4": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_5": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_6": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_7": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_8": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_9": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_10": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_11": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_12": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_13": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_14": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_15": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_16": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_17": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_18": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_19": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_20": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_21": 0.6747434580465779,
+        "app.core.security.x_create_access_token__mutmut_22": 0.6747434580465779,
+        "app.core.security.x_verify_password__mutmut_1": 0.7121941240038723,
+        "app.core.security.x_verify_password__mutmut_2": 0.7121941240038723,
+        "app.core.security.x_verify_password__mutmut_3": 0.7121941240038723,
+        "app.core.security.x_verify_password__mutmut_4": 0.7121941240038723,
+        "app.core.security.x_verify_password__mutmut_5": 0.7121941240038723,
+        "app.core.security.x_verify_password__mutmut_6": 0.7121941240038723,
+        "app.core.security.x_verify_password__mutmut_7": 0.7121941240038723,
+        "app.core.security.x_verify_password__mutmut_8": 0.7121941240038723,
+        "app.core.security.x_verify_password__mutmut_9": 0.7121941240038723,
+        "app.core.security.x_verify_password__mutmut_10": 0.7121941240038723,
+        "app.core.security.x_verify_password__mutmut_11": 0.7121941240038723,
+        "app.core.security.x_hash_password__mutmut_1": 0.7911535409511998,
+        "app.core.security.x_hash_password__mutmut_2": 0.7911535409511998,
+        "app.core.security.x_hash_password__mutmut_3": 0.7911535409511998,
+        "app.core.security.x_hash_password__mutmut_4": 0.7911535409511998,
+        "app.core.security.x_hash_password__mutmut_5": 0.7911535409511998,
+        "app.core.security.x_hash_password__mutmut_6": 0.7911535409511998,
+        "app.core.security.x_hash_password__mutmut_7": 0.7911535409511998,
+        "app.core.security.x_hash_password__mutmut_8": 0.7911535409511998,
+        "app.core.security.x_hash_password__mutmut_9": 0.7911535409511998,
+        "app.core.security.x_hash_password__mutmut_10": 0.7911535409511998,
+        "app.core.security.x_hash_password__mutmut_11": 0.7911535409511998
+    },
+    "source_span_by_key": {
+        "app.core.security.x_hash_password__mutmut_1": [
+            12,
+            11,
+            12,
+            119
+        ],
+        "app.core.security.x_hash_password__mutmut_2": [
+            12,
+            11,
+            12,
+            103
+        ],
+        "app.core.security.x_hash_password__mutmut_3": [
+            12,
+            11,
+            12,
+            103
+        ],
+        "app.core.security.x_hash_password__mutmut_4": [
+            12,
+            11,
+            12,
+            103
+        ],
+        "app.core.security.x_hash_password__mutmut_5": [
+            12,
+            11,
+            12,
+            103
+        ],
+        "app.core.security.x_hash_password__mutmut_6": [
+            12,
+            25,
+            12,
+            49
+        ],
+        "app.core.security.x_hash_password__mutmut_7": [
+            12,
+            41,
+            12,
+            48
+        ],
+        "app.core.security.x_hash_password__mutmut_8": [
+            12,
+            41,
+            12,
+            48
+        ],
+        "app.core.security.x_hash_password__mutmut_9": [
+            12,
+            51,
+            12,
+            102
+        ],
+        "app.core.security.x_hash_password__mutmut_10": [
+            12,
+            111,
+            12,
+            118
+        ],
+        "app.core.security.x_hash_password__mutmut_11": [
+            12,
+            111,
+            12,
+            118
+        ],
+        "app.core.security.x_verify_password__mutmut_1": [
+            17,
+            15,
+            17,
+            86
+        ],
+        "app.core.security.x_verify_password__mutmut_2": [
+            17,
+            15,
+            17,
+            86
+        ],
+        "app.core.security.x_verify_password__mutmut_3": [
+            17,
+            15,
+            17,
+            86
+        ],
+        "app.core.security.x_verify_password__mutmut_4": [
+            17,
+            15,
+            17,
+            86
+        ],
+        "app.core.security.x_verify_password__mutmut_5": [
+            17,
+            30,
+            17,
+            54
+        ],
+        "app.core.security.x_verify_password__mutmut_6": [
+            17,
+            46,
+            17,
+            53
+        ],
+        "app.core.security.x_verify_password__mutmut_7": [
+            17,
+            46,
+            17,
+            53
+        ],
+        "app.core.security.x_verify_password__mutmut_8": [
+            17,
+            56,
+            17,
+            85
+        ],
+        "app.core.security.x_verify_password__mutmut_9": [
+            17,
+            77,
+            17,
+            84
+        ],
+        "app.core.security.x_verify_password__mutmut_10": [
+            17,
+            77,
+            17,
+            84
+        ],
+        "app.core.security.x_verify_password__mutmut_11": [
+            19,
+            15,
+            19,
+            20
+        ],
+        "app.core.security.x_create_access_token__mutmut_1": [
+            23,
+            4,
+            23,
+            29
+        ],
+        "app.core.security.x_create_access_token__mutmut_2": [
+            24,
+            4,
+            24,
+            36
+        ],
+        "app.core.security.x_create_access_token__mutmut_3": [
+            24,
+            10,
+            24,
+            36
+        ],
+        "app.core.security.x_create_access_token__mutmut_4": [
+            25,
+            4,
+            31,
+            5
+        ],
+        "app.core.security.x_create_access_token__mutmut_5": [
+            26,
+            8,
+            26,
+            13
+        ],
+        "app.core.security.x_create_access_token__mutmut_6": [
+            26,
+            8,
+            26,
+            13
+        ],
+        "app.core.security.x_create_access_token__mutmut_7": [
+            27,
+            8,
+            27,
+            14
+        ],
+        "app.core.security.x_create_access_token__mutmut_8": [
+            27,
+            8,
+            27,
+            14
+        ],
+        "app.core.security.x_create_access_token__mutmut_9": [
+            28,
+            8,
+            28,
+            12
+        ],
+        "app.core.security.x_create_access_token__mutmut_10": [
+            28,
+            8,
+            28,
+            12
+        ],
+        "app.core.security.x_create_access_token__mutmut_11": [
+            29,
+            8,
+            29,
+            13
+        ],
+        "app.core.security.x_create_access_token__mutmut_12": [
+            29,
+            8,
+            29,
+            13
+        ],
+        "app.core.security.x_create_access_token__mutmut_13": [
+            30,
+            8,
+            30,
+            13
+        ],
+        "app.core.security.x_create_access_token__mutmut_14": [
+            30,
+            8,
+            30,
+            13
+        ],
+        "app.core.security.x_create_access_token__mutmut_15": [
+            30,
+            15,
+            30,
+            67
+        ],
+        "app.core.security.x_create_access_token__mutmut_16": [
+            30,
+            21,
+            30,
+            67
+        ],
+        "app.core.security.x_create_access_token__mutmut_17": [
+            32,
+            11,
+            32,
+            85
+        ],
+        "app.core.security.x_create_access_token__mutmut_18": [
+            32,
+            11,
+            32,
+            85
+        ],
+        "app.core.security.x_create_access_token__mutmut_19": [
+            32,
+            11,
+            32,
+            85
+        ],
+        "app.core.security.x_create_access_token__mutmut_20": [
+            32,
+            11,
+            32,
+            85
+        ],
+        "app.core.security.x_create_access_token__mutmut_21": [
+            32,
+            11,
+            32,
+            85
+        ],
+        "app.core.security.x_create_access_token__mutmut_22": [
+            32,
+            11,
+            32,
+            85
+        ],
+        "app.core.security.x_decode_access_token__mutmut_1": [
+            36,
+            4,
+            36,
+            29
+        ],
+        "app.core.security.x_decode_access_token__mutmut_2": [
+            37,
+            11,
+            42,
+            5
+        ],
+        "app.core.security.x_decode_access_token__mutmut_3": [
+            37,
+            11,
+            42,
+            5
+        ],
+        "app.core.security.x_decode_access_token__mutmut_4": [
+            37,
+            11,
+            42,
+            5
+        ],
+        "app.core.security.x_decode_access_token__mutmut_5": [
+            37,
+            11,
+            42,
+            5
+        ],
+        "app.core.security.x_decode_access_token__mutmut_6": [
+            37,
+            11,
+            42,
+            5
+        ],
+        "app.core.security.x_decode_access_token__mutmut_7": [
+            37,
+            11,
+            42,
+            5
+        ],
+        "app.core.security.x_decode_access_token__mutmut_8": [
+            37,
+            11,
+            42,
+            5
+        ],
+        "app.core.security.x_decode_access_token__mutmut_9": [
+            37,
+            11,
+            42,
+            5
+        ],
+        "app.core.security.x_decode_access_token__mutmut_10": [
+            41,
+            17,
+            41,
+            26
+        ],
+        "app.core.security.x_decode_access_token__mutmut_11": [
+            41,
+            17,
+            41,
+            26
+        ],
+        "app.core.security.x_decode_access_token__mutmut_12": [
+            41,
+            29,
+            41,
+            34
+        ],
+        "app.core.security.x_decode_access_token__mutmut_13": [
+            41,
+            29,
+            41,
+            34
+        ],
+        "app.core.security.x_decode_access_token__mutmut_14": [
+            41,
+            36,
+            41,
+            41
+        ],
+        "app.core.security.x_decode_access_token__mutmut_15": [
+            41,
+            36,
+            41,
+            41
+        ],
+        "app.core.security.x_decode_access_token__mutmut_16": [
+            41,
+            43,
+            41,
+            49
+        ],
+        "app.core.security.x_decode_access_token__mutmut_17": [
+            41,
+            43,
+            41,
+            49
+        ],
+        "app.core.security.x_decode_access_token__mutmut_18": [
+            41,
+            51,
+            41,
+            55
+        ],
+        "app.core.security.x_decode_access_token__mutmut_19": [
+            41,
+            51,
+            41,
+            55
+        ]
+    },
+    "removed_span_by_key": {
+        "app.core.security.x_hash_password__mutmut_2": [
+            12,
+            25,
+            12,
+            49
+        ],
+        "app.core.security.x_hash_password__mutmut_3": [
+            12,
+            51,
+            12,
+            102
+        ],
+        "app.core.security.x_hash_password__mutmut_4": [
+            12,
+            25,
+            12,
+            49
+        ],
+        "app.core.security.x_hash_password__mutmut_5": [
+            12,
+            51,
+            12,
+            102
+        ],
+        "app.core.security.x_hash_password__mutmut_9": [
+            12,
+            66,
+            12,
+            101
+        ],
+        "app.core.security.x_verify_password__mutmut_1": [
+            17,
+            30,
+            17,
+            54
+        ],
+        "app.core.security.x_verify_password__mutmut_2": [
+            17,
+            56,
+            17,
+            85
+        ],
+        "app.core.security.x_verify_password__mutmut_3": [
+            17,
+            30,
+            17,
+            54
+        ],
+        "app.core.security.x_verify_password__mutmut_4": [
+            17,
+            56,
+            17,
+            85
+        ],
+        "app.core.security.x_create_access_token__mutmut_1": [
+            23,
+            15,
+            23,
+            29
+        ],
+        "app.core.security.x_create_access_token__mutmut_2": [
+            24,
+            10,
+            24,
+            36
+        ],
+        "app.core.security.x_create_access_token__mutmut_3": [
+            24,
+            23,
+            24,
+            35
+        ],
+        "app.core.security.x_create_access_token__mutmut_4": [
+            25,
+            14,
+            31,
+            5
+        ],
+        "app.core.security.x_create_access_token__mutmut_16": [
+            30,
+            31,
+            30,
+            66
+        ],
+        "app.core.security.x_create_access_token__mutmut_18": [
+            32,
+            31,
+            32,
+            50
+        ],
+        "app.core.security.x_create_access_token__mutmut_19": [
+            32,
+            52,
+            32,
+            84
+        ],
+        "app.core.security.x_create_access_token__mutmut_21": [
+            32,
+            31,
+            32,
+            50
+        ],
+        "app.core.security.x_create_access_token__mutmut_22": [
+            32,
+            52,
+            32,
+            84
+        ],
+        "app.core.security.x_decode_access_token__mutmut_1": [
+            36,
+            15,
+            36,
+            29
+        ],
+        "app.core.security.x_decode_access_token__mutmut_3": [
+            39,
+            8,
+            39,
+            27
+        ],
+        "app.core.security.x_decode_access_token__mutmut_4": [
+            40,
+            8,
+            40,
+            43
+        ],
+        "app.core.security.x_decode_access_token__mutmut_5": [
+            41,
+            8,
+            41,
+            57
+        ],
+        "app.core.security.x_decode_access_token__mutmut_7": [
+            39,
+            8,
+            39,
+            27
+        ],
+        "app.core.security.x_decode_access_token__mutmut_8": [
+            40,
+            8,
+            40,
+            43
+        ],
+        "app.core.security.x_decode_access_token__mutmut_9": [
+            41,
+            8,
+            41,
+            57
+        ]
+    }
+}
