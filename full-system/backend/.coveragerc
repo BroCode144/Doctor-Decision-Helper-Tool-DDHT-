@@ -1,0 +1,15 @@
+# Coverage settings for `pytest --cov=app` (unit testing report).
+[run]
+source = app
+omit =
+    # Command-line helper scripts run by hand, not part of the running app:
+    # check.py tests the AI provider keys, reindex.py rebuilds the search index.
+    app/modules/ai/check.py
+    app/modules/ai/reindex.py
+
+[report]
+show_missing = True
+skip_empty = True
+exclude_lines =
+    pragma: no cover
+    if __name__ == .__main__.:

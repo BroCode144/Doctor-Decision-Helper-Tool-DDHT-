@@ -1,0 +1,274 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796309917369,404,POST /auth/login,200,OK,Patients 1-1,text,true,,562,267,2,3,http://127.0.0.1:8020/auth/login,401,0,17
+1796309917947,342,POST /auth/login,200,OK,Doctors 2-1,text,true,,738,265,1,3,http://127.0.0.1:8020/auth/login,342,0,0
+1796309919474,6,GET /users/me,200,OK,Patients 1-1,text,true,,325,339,3,4,http://127.0.0.1:8020/users/me,6,0,0
+1796309920335,362,POST /auth/login,200,OK,Patients 1-2,text,true,,562,267,4,6,http://127.0.0.1:8020/auth/login,362,0,0
+1796309921204,89,GET patient records,200,OK,Doctors 2-1,text,true,,4677,351,2,6,http://127.0.0.1:8020/patients/P001/records,88,0,0
+1796309921314,363,POST /auth/login,200,OK,Patients 1-3,text,true,,562,267,4,6,http://127.0.0.1:8020/auth/login,363,0,0
+1796309921828,18,GET appointments,200,OK,Patients 1-1,text,true,,140,358,4,6,http://127.0.0.1:8020/appointments?scope=upcoming,18,0,0
+1796309922208,344,POST /auth/login,200,OK,Doctors 2-2,text,true,,738,265,2,7,http://127.0.0.1:8020/auth/login,344,0,1
+1796309922654,25,GET patient timeline,200,OK,Patients 1-2,text,true,,5087,353,5,7,http://127.0.0.1:8020/patients/P001/timeline,25,0,0
+1796309923067,8,GET appointments,200,OK,Patients 1-3,text,true,,140,358,5,8,http://127.0.0.1:8020/appointments?scope=upcoming,8,0,0
+1796309923287,349,POST /auth/login,200,OK,Patients 1-4,text,true,,562,267,6,9,http://127.0.0.1:8020/auth/login,349,0,1
+1796309923953,12,GET patient search,200,OK,Doctors 2-1,text,true,,467,346,3,9,http://127.0.0.1:8020/patients?q=Rahul,12,0,0
+1796309923976,8,GET patient search,200,OK,Doctors 2-2,text,true,,467,346,3,9,http://127.0.0.1:8020/patients?q=Rahul,8,0,0
+1796309924118,6,GET /users/me,200,OK,Patients 1-3,text,true,,325,339,6,9,http://127.0.0.1:8020/users/me,6,0,0
+1796309923992,343,POST /auth/login,200,OK,Doctors 2-3,text,true,,738,265,3,9,http://127.0.0.1:8020/auth/login,342,0,0
+1796309924292,346,POST /auth/login,200,OK,Patients 1-5,text,true,,562,267,6,9,http://127.0.0.1:8020/auth/login,346,0,1
+1796309924692,10,GET patient records,200,OK,Patients 1-1,text,true,,4677,352,6,9,http://127.0.0.1:8020/patients/P001/records,10,0,0
+1796309924841,8,GET appointments,200,OK,Patients 1-2,text,true,,140,358,6,9,http://127.0.0.1:8020/appointments?scope=upcoming,8,0,0
+1796309925133,21,GET patient timeline,200,OK,Patients 1-3,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,21,0,0
+1796309925925,6,GET /users/me,200,OK,Patients 1-4,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309926084,12,GET patient records,200,OK,Patients 1-2,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,12,0,0
+1796309925953,345,POST /auth/login,200,OK,Patients 1-6,text,true,,562,267,7,10,http://127.0.0.1:8020/auth/login,345,0,1
+1796309926539,8,GET /users/me,200,OK,Patients 1-1,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,8,0,0
+1796309926616,9,GET appointments,200,OK,Doctors 2-2,text,true,,140,357,3,10,http://127.0.0.1:8020/appointments?scope=upcoming,9,0,0
+1796309926737,23,GET patient timeline,200,OK,Doctors 2-1,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,23,0,0
+1796309926539,343,POST /auth/login,200,OK,Patients 1-7,text,true,,562,267,7,10,http://127.0.0.1:8020/auth/login,343,0,1
+1796309926916,10,GET patient records,200,OK,Patients 1-3,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,10,0,0
+1796309927042,21,GET patient timeline,200,OK,Doctors 2-3,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,21,0,0
+1796309927334,14,GET patient timeline,200,OK,Patients 1-5,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,14,0,0
+1796309927850,14,GET patient records,200,OK,Doctors 2-1,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,14,0,0
+1796309928042,11,GET patient records,200,OK,Patients 1-7,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,11,0,0
+1796309928091,7,GET appointments,200,OK,Patients 1-6,text,true,,140,358,7,10,http://127.0.0.1:8020/appointments?scope=upcoming,7,0,0
+1796309928250,6,GET /users/me,200,OK,Patients 1-2,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309928444,7,GET appointments,200,OK,Patients 1-1,text,true,,140,358,7,10,http://127.0.0.1:8020/appointments?scope=upcoming,7,0,0
+1796309928491,16,GET patient records,200,OK,Patients 1-4,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,15,0,0
+1796309928941,10,GET patient search,200,OK,Doctors 2-2,text,true,,467,346,3,10,http://127.0.0.1:8020/patients?q=Rahul,10,0,0
+1796309929130,9,GET /users/me,200,OK,Patients 1-5,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,9,0,0
+1796309929271,11,GET patient search,200,OK,Doctors 2-3,text,true,,467,346,3,10,http://127.0.0.1:8020/patients?q=Rahul,11,0,0
+1796309929443,14,GET patient records,200,OK,Patients 1-3,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,14,0,0
+1796309929525,15,GET patient timeline,200,OK,Patients 1-4,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,15,0,0
+1796309929538,13,GET patient records,200,OK,Doctors 2-1,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,13,0,0
+1796309929909,9,GET patient records,200,OK,Patients 1-6,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,9,0,0
+1796309930083,6,GET patient documents,200,OK,Patients 1-1,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,6,0,0
+1796309930587,8,GET appointments,200,OK,Doctors 2-3,text,true,,140,357,3,10,http://127.0.0.1:8020/appointments?scope=upcoming,8,0,0
+1796309930625,6,GET /users/me,200,OK,Patients 1-7,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309930678,18,GET patient timeline,200,OK,Doctors 2-2,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,18,0,0
+1796309930758,14,GET patient timeline,200,OK,Patients 1-2,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,14,0,0
+1796309930895,18,GET patient timeline,200,OK,Doctors 2-1,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,18,0,0
+1796309931274,9,GET appointments,200,OK,Patients 1-5,text,true,,140,358,7,10,http://127.0.0.1:8020/appointments?scope=upcoming,9,0,0
+1796309931917,17,GET patient timeline,200,OK,Patients 1-1,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,17,0,0
+1796309932015,7,GET appointments,200,OK,Doctors 2-3,text,true,,140,357,3,10,http://127.0.0.1:8020/appointments?scope=upcoming,7,0,0
+1796309932038,7,GET /users/me,200,OK,Patients 1-4,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,7,0,0
+1796309932099,12,GET patient timeline,200,OK,Patients 1-7,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,12,0,0
+1796309932128,13,GET patient records,200,OK,Patients 1-3,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,13,0,0
+1796309932223,5,GET /users/me,200,OK,Patients 1-6,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,5,0,0
+1796309932259,15,GET patient records,200,OK,Doctors 2-2,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,15,0,0
+1796309932455,15,GET patient timeline,200,OK,Patients 1-5,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,15,0,0
+1796309932967,16,GET patient timeline,200,OK,Patients 1-2,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,16,0,0
+1796309933105,8,GET appointments,200,OK,Doctors 2-3,text,true,,140,357,3,10,http://127.0.0.1:8020/appointments?scope=upcoming,8,0,0
+1796309933447,12,GET patient records,200,OK,Patients 1-3,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,12,0,0
+1796309933469,6,GET /users/me,200,OK,Patients 1-1,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309933816,10,GET patient search,200,OK,Doctors 2-1,text,true,,467,346,3,10,http://127.0.0.1:8020/patients?q=Rahul,10,0,0
+1796309933992,11,GET patient records,200,OK,Patients 1-7,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,11,0,0
+1796309934414,11,GET patient records,200,OK,Patients 1-4,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,11,0,0
+1796309934550,7,GET appointments,200,OK,Doctors 2-2,text,true,,140,357,3,10,http://127.0.0.1:8020/appointments?scope=upcoming,7,0,0
+1796309934822,6,GET patient documents,200,OK,Patients 1-6,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,6,0,0
+1796309935100,8,GET patient documents,200,OK,Patients 1-2,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,8,0,0
+1796309935117,6,GET /users/me,200,OK,Patients 1-3,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309935118,5,GET /users/me,200,OK,Patients 1-1,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,5,0,0
+1796309935217,9,GET patient search,200,OK,Doctors 2-1,text,true,,467,346,3,10,http://127.0.0.1:8020/patients?q=Rahul,9,0,0
+1796309935373,13,GET patient records,200,OK,Patients 1-5,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,13,0,0
+1796309935717,14,GET patient records,200,OK,Doctors 2-3,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,14,0,0
+1796309936238,6,GET /users/me,200,OK,Patients 1-1,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309936800,9,GET appointments,200,OK,Doctors 2-1,text,true,,140,357,3,10,http://127.0.0.1:8020/appointments?scope=upcoming,9,0,0
+1796309936859,9,GET appointments,200,OK,Patients 1-7,text,true,,140,358,7,10,http://127.0.0.1:8020/appointments?scope=upcoming,9,0,0
+1796309936892,7,GET /users/me,200,OK,Patients 1-4,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,7,0,0
+1796309936954,7,GET patient search,200,OK,Doctors 2-2,text,true,,467,346,3,10,http://127.0.0.1:8020/patients?q=Rahul,7,0,0
+1796309937000,6,GET appointments,200,OK,Patients 1-5,text,true,,140,358,7,10,http://127.0.0.1:8020/appointments?scope=upcoming,6,0,0
+1796309937212,14,GET patient timeline,200,OK,Patients 1-6,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,14,0,0
+1796309937250,6,GET /users/me,200,OK,Patients 1-1,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,5,0,0
+1796309937914,17,GET patient records,200,OK,Doctors 2-3,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,17,0,0
+1796309937984,10,GET patient records,200,OK,Patients 1-3,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,10,0,0
+1796309938005,6,GET patient documents,200,OK,Patients 1-2,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,6,0,0
+1796309938068,11,GET patient records,200,OK,Patients 1-5,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,11,0,0
+1796309938105,16,GET patient timeline,200,OK,Doctors 2-2,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,16,0,0
+1796309938262,6,GET patient documents,200,OK,Patients 1-7,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,6,0,0
+1796309938481,12,GET patient records,200,OK,Patients 1-6,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,12,0,0
+1796309939099,20,GET appointments,200,OK,Patients 1-1,text,true,,140,358,7,10,http://127.0.0.1:8020/appointments?scope=upcoming,20,0,0
+1796309939406,18,GET patient records,200,OK,Doctors 2-3,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,18,0,0
+1796309939453,12,GET patient timeline,200,OK,Patients 1-4,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,12,0,0
+1796309939679,7,GET patient documents,200,OK,Patients 1-7,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,7,0,0
+1796309939804,9,GET appointments,200,OK,Doctors 2-1,text,true,,140,357,3,10,http://127.0.0.1:8020/appointments?scope=upcoming,9,0,0
+1796309939968,8,GET appointments,200,OK,Patients 1-6,text,true,,140,358,7,10,http://127.0.0.1:8020/appointments?scope=upcoming,8,0,0
+1796309940492,19,GET patient timeline,200,OK,Patients 1-5,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,19,0,0
+1796309940658,8,GET appointments,200,OK,Doctors 2-3,text,true,,140,357,3,10,http://127.0.0.1:8020/appointments?scope=upcoming,8,0,0
+1796309940733,11,GET patient records,200,OK,Patients 1-2,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,11,0,0
+1796309940774,5,GET appointments,200,OK,Patients 1-3,text,true,,140,358,7,10,http://127.0.0.1:8020/appointments?scope=upcoming,5,0,0
+1796309940882,8,GET patient search,200,OK,Doctors 2-2,text,true,,467,346,3,10,http://127.0.0.1:8020/patients?q=Rahul,8,0,0
+1796309940991,21,GET patient timeline,200,OK,Doctors 2-1,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,21,0,0
+1796309941009,6,GET appointments,200,OK,Patients 1-1,text,true,,140,358,7,10,http://127.0.0.1:8020/appointments?scope=upcoming,6,0,0
+1796309941169,6,GET patient documents,200,OK,Patients 1-6,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,6,0,0
+1796309941962,16,GET patient records,200,OK,Patients 1-4,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,16,0,0
+1796309942192,10,GET appointments,200,OK,Doctors 2-2,text,true,,140,357,3,10,http://127.0.0.1:8020/appointments?scope=upcoming,10,0,0
+1796309942210,8,GET /users/me,200,OK,Patients 1-5,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,8,0,0
+1796309942225,5,GET patient documents,200,OK,Patients 1-7,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,5,0,0
+1796309942490,7,GET /users/me,200,OK,Patients 1-6,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,7,0,0
+1796309942730,7,GET patient documents,200,OK,Patients 1-1,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,7,0,0
+1796309943238,16,GET patient records,200,OK,Doctors 2-3,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,16,0,0
+1796309943388,13,GET patient records,200,OK,Patients 1-3,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,13,0,0
+1796309943595,20,GET patient timeline,200,OK,Doctors 2-1,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,20,0,0
+1796309943709,8,GET appointments,200,OK,Patients 1-2,text,true,,140,358,7,10,http://127.0.0.1:8020/appointments?scope=upcoming,8,0,0
+1796309943933,10,GET appointments,200,OK,Patients 1-7,text,true,,140,358,7,10,http://127.0.0.1:8020/appointments?scope=upcoming,9,0,0
+1796309944440,16,GET patient records,200,OK,Doctors 2-3,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,16,0,0
+1796309944480,13,GET patient timeline,200,OK,Patients 1-4,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,13,0,0
+1796309945067,20,GET patient timeline,200,OK,Doctors 2-2,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,20,0,0
+1796309945113,13,GET patient timeline,200,OK,Patients 1-5,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,13,0,0
+1796309945207,6,GET patient documents,200,OK,Patients 1-7,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,5,0,0
+1796309945365,8,GET patient documents,200,OK,Patients 1-6,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,7,0,0
+1796309945518,6,GET /users/me,200,OK,Patients 1-1,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309945517,7,GET /users/me,200,OK,Patients 1-2,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,7,0,0
+1796309945796,7,GET /users/me,200,OK,Patients 1-4,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,7,0,0
+1796309946175,13,GET patient records,200,OK,Patients 1-3,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,13,0,0
+1796309946392,20,GET patient timeline,200,OK,Doctors 2-1,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,20,0,0
+1796309946533,12,GET patient records,200,OK,Patients 1-6,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,12,0,0
+1796309946565,23,GET patient timeline,200,OK,Doctors 2-2,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,23,0,0
+1796309946622,6,GET /users/me,200,OK,Patients 1-1,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309946724,12,GET patient records,200,OK,Patients 1-2,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,12,0,0
+1796309946892,13,GET patient search,200,OK,Doctors 2-3,text,true,,467,346,3,10,http://127.0.0.1:8020/patients?q=Rahul,13,0,0
+1796309947157,5,GET /users/me,200,OK,Patients 1-4,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,5,0,0
+1796309947608,11,GET patient timeline,200,OK,Patients 1-5,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,11,0,0
+1796309947653,7,GET /users/me,200,OK,Patients 1-3,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,7,0,0
+1796309948043,12,GET patient records,200,OK,Patients 1-7,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,12,0,0
+1796309948207,17,GET patient records,200,OK,Doctors 2-2,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,17,0,0
+1796309948360,16,GET patient records,200,OK,Doctors 2-1,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,16,0,0
+1796309948683,5,GET patient documents,200,OK,Patients 1-6,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,5,0,0
+1796309948838,15,GET patient timeline,200,OK,Patients 1-2,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,15,0,0
+1796309949222,8,GET patient search,200,OK,Doctors 2-3,text,true,,467,346,3,10,http://127.0.0.1:8020/patients?q=Rahul,8,0,0
+1796309949233,11,GET patient records,200,OK,Patients 1-1,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,11,0,0
+1796309949308,13,GET patient records,200,OK,Patients 1-4,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,13,0,0
+1796309949502,15,GET patient records,200,OK,Doctors 2-1,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,15,0,0
+1796309949642,9,GET patient records,200,OK,Patients 1-7,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,9,0,0
+1796309950158,6,GET /users/me,200,OK,Patients 1-3,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309950239,6,GET /users/me,200,OK,Patients 1-5,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309950357,7,GET patient documents,200,OK,Patients 1-4,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,7,0,0
+1796309950567,16,GET patient records,200,OK,Patients 1-6,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,16,0,0
+1796309950627,9,GET patient records,200,OK,Patients 1-2,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,9,0,0
+1796309950875,21,GET patient timeline,200,OK,Doctors 2-2,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,21,0,0
+1796309951558,16,GET patient records,200,OK,Doctors 2-3,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,16,0,0
+1796309951820,15,GET patient records,200,OK,Patients 1-3,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,14,0,0
+1796309951850,7,GET /users/me,200,OK,Patients 1-1,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,7,0,0
+1796309951898,10,GET patient records,200,OK,Patients 1-7,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,10,0,0
+1796309952225,20,GET patient timeline,200,OK,Doctors 2-1,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,20,0,0
+1796309952317,6,GET /users/me,200,OK,Patients 1-5,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309952391,6,GET /users/me,200,OK,Patients 1-2,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309952483,15,GET patient timeline,200,OK,Doctors 2-2,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,15,0,0
+1796309952541,14,GET patient timeline,200,OK,Patients 1-6,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,14,0,0
+1796309953063,6,GET patient documents,200,OK,Patients 1-1,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,6,0,0
+1796309953140,12,GET patient records,200,OK,Patients 1-4,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,12,0,0
+1796309953652,11,GET patient records,200,OK,Patients 1-7,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,11,0,0
+1796309953852,13,GET patient timeline,200,OK,Patients 1-5,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,13,0,0
+1796309953886,13,GET patient timeline,200,OK,Patients 1-6,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,13,0,0
+1796309953958,14,GET patient records,200,OK,Doctors 2-3,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,14,0,0
+1796309954199,6,GET patient documents,200,OK,Patients 1-3,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,6,0,0
+1796309954654,12,GET patient search,200,OK,Doctors 2-1,text,true,,467,346,3,10,http://127.0.0.1:8020/patients?q=Rahul,12,0,0
+1796309955192,27,GET patient timeline,200,OK,Doctors 2-2,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,27,0,0
+1796309955220,7,GET patient documents,200,OK,Patients 1-2,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,7,0,0
+1796309955375,7,GET patient documents,200,OK,Patients 1-1,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,7,0,0
+1796309955406,15,GET patient timeline,200,OK,Patients 1-3,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,15,0,0
+1796309955567,6,GET patient documents,200,OK,Patients 1-6,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,6,0,0
+1796309955608,14,GET patient timeline,200,OK,Patients 1-4,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,14,0,0
+1796309956032,8,GET patient documents,200,OK,Patients 1-5,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,8,0,0
+1796309956118,19,GET patient timeline,200,OK,Doctors 2-3,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,19,0,0
+1796309956480,12,GET patient records,200,OK,Patients 1-7,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,12,0,0
+1796309957329,7,GET /users/me,200,OK,Patients 1-3,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309957514,18,GET patient timeline,200,OK,Doctors 2-1,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,18,0,0
+1796309957574,7,GET patient documents,200,OK,Patients 1-4,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,7,0,0
+1796309957851,8,GET patient search,200,OK,Doctors 2-3,text,true,,467,346,3,10,http://127.0.0.1:8020/patients?q=Rahul,8,0,0
+1796309957864,10,GET patient records,200,OK,Patients 1-5,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,10,0,0
+1796309957925,10,GET patient records,200,OK,Patients 1-6,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,10,0,0
+1796309957960,17,GET patient timeline,200,OK,Doctors 2-2,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,17,0,0
+1796309958009,5,GET patient documents,200,OK,Patients 1-2,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,5,0,0
+1796309958250,18,GET patient timeline,200,OK,Patients 1-1,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,18,0,0
+1796309958492,7,GET /users/me,200,OK,Patients 1-7,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,7,0,0
+1796309958980,7,GET appointments,200,OK,Doctors 2-3,text,true,,140,357,3,10,http://127.0.0.1:8020/appointments?scope=upcoming,7,0,0
+1796309958995,6,GET patient documents,200,OK,Patients 1-4,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,6,0,0
+1796309959017,20,GET patient timeline,200,OK,Doctors 2-2,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,20,0,0
+1796309959125,4,GET patient documents,200,OK,Patients 1-6,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,4,0,0
+1796309959333,8,GET /users/me,200,OK,Patients 1-3,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,8,0,0
+1796309959387,6,GET appointments,200,OK,Doctors 2-1,text,true,,140,357,3,10,http://127.0.0.1:8020/appointments?scope=upcoming,6,0,0
+1796309959567,6,GET /users/me,200,OK,Patients 1-5,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309959688,11,GET patient records,200,OK,Patients 1-1,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,11,0,0
+1796309959914,6,GET /users/me,200,OK,Patients 1-7,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309960281,9,GET patient search,200,OK,Doctors 2-3,text,true,,467,346,3,10,http://127.0.0.1:8020/patients?q=Rahul,9,0,0
+1796309960425,21,GET patient timeline,200,OK,Doctors 2-1,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,21,0,0
+1796309960462,7,GET appointments,200,OK,Patients 1-2,text,true,,140,358,7,10,http://127.0.0.1:8020/appointments?scope=upcoming,7,0,0
+1796309960994,11,GET appointments,200,OK,Doctors 2-2,text,true,,140,357,3,10,http://127.0.0.1:8020/appointments?scope=upcoming,11,0,0
+1796309961132,14,GET patient timeline,200,OK,Patients 1-1,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,14,0,0
+1796309961642,6,GET patient documents,200,OK,Patients 1-6,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,6,0,0
+1796309961702,15,GET patient timeline,200,OK,Patients 1-3,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,15,0,0
+1796309961941,7,GET patient documents,200,OK,Patients 1-4,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,7,0,0
+1796309962392,7,GET /users/me,200,OK,Patients 1-5,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,7,0,0
+1796309962487,10,GET patient search,200,OK,Doctors 2-1,text,true,,467,346,3,10,http://127.0.0.1:8020/patients?q=Rahul,9,0,0
+1796309962536,6,GET /users/me,200,OK,Patients 1-2,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309962600,14,GET appointments,200,OK,Patients 1-7,text,true,,140,358,7,10,http://127.0.0.1:8020/appointments?scope=upcoming,14,0,0
+1796309962888,8,GET appointments,200,OK,Doctors 2-3,text,true,,140,357,3,10,http://127.0.0.1:8020/appointments?scope=upcoming,8,0,0
+1796309962986,10,GET patient search,200,OK,Doctors 2-2,text,true,,467,346,3,10,http://127.0.0.1:8020/patients?q=Rahul,10,0,0
+1796309963500,5,GET /users/me,200,OK,Patients 1-5,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,5,0,0
+1796309963748,14,GET patient timeline,200,OK,Patients 1-6,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,14,0,0
+1796309963899,12,GET patient records,200,OK,Patients 1-4,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,12,0,0
+1796309963974,6,GET /users/me,200,OK,Patients 1-1,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309964358,13,GET patient records,200,OK,Patients 1-3,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,13,0,0
+1796309964397,19,GET patient records,200,OK,Doctors 2-1,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,19,0,0
+1796309964487,11,GET patient records,200,OK,Doctors 2-2,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,11,0,0
+1796309965050,5,GET /users/me,200,OK,Patients 1-2,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,4,0,0
+1796309965150,6,GET patient documents,200,OK,Patients 1-7,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,6,0,0
+1796309965246,17,GET patient records,200,OK,Doctors 2-3,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,17,0,0
+1796309965456,7,GET appointments,200,OK,Patients 1-5,text,true,,140,358,7,10,http://127.0.0.1:8020/appointments?scope=upcoming,7,0,0
+1796309965533,20,GET patient records,200,OK,Doctors 2-1,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,20,0,0
+1796309966074,13,GET patient records,200,OK,Patients 1-4,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,13,0,0
+1796309966092,17,GET patient timeline,200,OK,Doctors 2-2,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,17,0,0
+1796309966176,4,GET /users/me,200,OK,Patients 1-6,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,4,0,0
+1796309966363,11,GET patient records,200,OK,Patients 1-3,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,11,0,0
+1796309966675,7,GET /users/me,200,OK,Patients 1-1,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,7,0,0
+1796309967042,20,GET patient timeline,200,OK,Doctors 2-1,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,20,0,0
+1796309967233,12,GET patient timeline,200,OK,Patients 1-7,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,12,0,0
+1796309967379,12,GET patient records,200,OK,Patients 1-2,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,12,0,0
+1796309967382,11,GET patient records,200,OK,Patients 1-4,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,11,0,0
+1796309967662,15,GET patient records,200,OK,Doctors 2-3,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,15,0,0
+1796309967707,9,GET patient documents,200,OK,Patients 1-5,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,9,0,0
+1796309967900,14,GET patient records,200,OK,Doctors 2-2,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,14,0,0
+1796309968104,18,GET patient timeline,200,OK,Patients 1-3,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,18,0,0
+1796309968451,14,GET patient timeline,200,OK,Patients 1-6,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,14,0,0
+1796309969184,6,GET /users/me,200,OK,Patients 1-5,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309969247,7,GET patient documents,200,OK,Patients 1-3,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,7,0,0
+1796309969244,10,GET patient search,200,OK,Doctors 2-1,text,true,,467,346,3,10,http://127.0.0.1:8020/patients?q=Rahul,10,0,0
+1796309969325,7,GET patient search,200,OK,Doctors 2-3,text,true,,467,346,3,10,http://127.0.0.1:8020/patients?q=Rahul,7,0,0
+1796309969568,16,GET patient records,200,OK,Patients 1-1,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,16,0,0
+1796309969873,8,GET patient documents,200,OK,Patients 1-2,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,8,0,0
+1796309970042,11,GET patient records,200,OK,Patients 1-7,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,11,0,0
+1796309970123,5,GET /users/me,200,OK,Patients 1-6,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,5,0,0
+1796309970175,11,GET patient records,200,OK,Patients 1-4,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,11,0,0
+1796309970274,17,GET patient records,200,OK,Doctors 2-2,text,true,,4677,351,3,10,http://127.0.0.1:8020/patients/P001/records,17,0,0
+1796309970326,10,GET patient timeline,200,OK,Patients 1-5,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,10,0,0
+1796309971109,9,GET /users/me,200,OK,Patients 1-7,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,9,0,0
+1796309971158,15,GET patient records,200,OK,Patients 1-1,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,15,0,0
+1796309971315,21,GET patient timeline,200,OK,Doctors 2-2,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,21,0,0
+1796309971438,6,GET appointments,200,OK,Doctors 2-3,text,true,,140,357,3,10,http://127.0.0.1:8020/appointments?scope=upcoming,6,0,0
+1796309971533,23,GET patient timeline,200,OK,Doctors 2-1,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,23,0,0
+1796309971650,5,GET /users/me,200,OK,Patients 1-5,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,5,0,0
+1796309971700,7,GET appointments,200,OK,Patients 1-3,text,true,,140,358,7,10,http://127.0.0.1:8020/appointments?scope=upcoming,7,0,0
+1796309971940,6,GET patient documents,200,OK,Patients 1-6,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,6,0,0
+1796309972285,13,GET patient timeline,200,OK,Patients 1-2,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,13,0,0
+1796309972493,6,GET appointments,200,OK,Doctors 2-2,text,true,,140,357,3,10,http://127.0.0.1:8020/appointments?scope=upcoming,6,0,0
+1796309972605,18,GET patient timeline,200,OK,Doctors 2-1,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,18,0,0
+1796309972633,5,GET /users/me,200,OK,Patients 1-1,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,5,0,0
+1796309972716,5,GET patient documents,200,OK,Patients 1-4,text,true,,4473,354,7,10,http://127.0.0.1:8020/patients/P001/documents,5,0,0
+1796309972970,6,GET /users/me,200,OK,Patients 1-5,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,6,0,0
+1796309973025,16,GET patient timeline,200,OK,Patients 1-7,text,true,,5087,353,7,10,http://127.0.0.1:8020/patients/P001/timeline,16,0,0
+1796309973467,18,GET patient records,200,OK,Patients 1-3,text,true,,4677,352,7,10,http://127.0.0.1:8020/patients/P001/records,18,0,0
+1796309973600,8,GET /users/me,200,OK,Patients 1-6,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,8,0,0
+1796309973664,21,GET patient timeline,200,OK,Doctors 2-2,text,true,,5087,352,3,10,http://127.0.0.1:8020/patients/P001/timeline,21,0,0
+1796309974058,5,GET /users/me,200,OK,Patients 1-4,text,true,,325,339,7,10,http://127.0.0.1:8020/users/me,5,0,0
+1796309974215,11,GET appointments,200,OK,Doctors 2-1,text,true,,140,357,3,9,http://127.0.0.1:8020/appointments?scope=upcoming,11,0,0
+1796309974225,13,GET patient search,200,OK,Doctors 2-3,text,true,,467,346,3,9,http://127.0.0.1:8020/patients?q=Rahul,12,0,0
+1796309974302,4,GET /users/me,200,OK,Patients 1-7,text,true,,325,339,6,8,http://127.0.0.1:8020/users/me,4,0,0
+1796309974487,4,GET /users/me,200,OK,Patients 1-1,text,true,,325,339,6,8,http://127.0.0.1:8020/users/me,4,0,0
+1796309974539,14,GET patient timeline,200,OK,Patients 1-5,text,true,,5087,353,5,7,http://127.0.0.1:8020/patients/P001/timeline,14,0,0
+1796309974984,6,GET /users/me,200,OK,Patients 1-2,text,true,,325,339,4,6,http://127.0.0.1:8020/users/me,6,0,0
+1796309975016,20,GET patient records,200,OK,Doctors 2-2,text,true,,4677,351,2,5,http://127.0.0.1:8020/patients/P001/records,20,0,0
+1796309975075,10,GET patient records,200,OK,Patients 1-6,text,true,,4677,352,3,4,http://127.0.0.1:8020/patients/P001/records,10,0,0
+1796309975247,10,GET appointments,200,OK,Doctors 2-1,text,true,,140,357,1,3,http://127.0.0.1:8020/appointments?scope=upcoming,10,0,0
+1796309975380,6,GET /users/me,200,OK,Patients 1-3,text,true,,325,339,2,2,http://127.0.0.1:8020/users/me,6,0,0
+1796309975544,6,GET /users/me,200,OK,Patients 1-7,text,true,,325,339,1,1,http://127.0.0.1:8020/users/me,6,0,0

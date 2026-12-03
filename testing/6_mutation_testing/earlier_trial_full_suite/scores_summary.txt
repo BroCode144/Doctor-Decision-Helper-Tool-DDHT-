@@ -1,0 +1,7 @@
+Tests:    tests/test_decision_support.py tests/test_decision_support_more.py  (-k "pce or egfr or fib4 or anaemia or hba1c or glucose")
+Mutants:  396
+Killed:   365
+Timeout:  3 (counted as killed)
+Survived: 28
+Score:    92.9 %
+Time:     388s

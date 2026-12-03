@@ -1,0 +1,3759 @@
+{
+ "about": "Fictional black-box test cases for the Decision Support pipeline. Expected values from build_dataset.py (published formulas).",
+ "cases": [
+  {
+   "id": "GLY-01",
+   "area": "Blood sugar (HbA1c)",
+   "technique": "Boundary value",
+   "requirement": "Decision support (doctor)",
+   "description": "HbA1c 5.6% is put in the right ADA range",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.6
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "glycaemia",
+     "status": "ok",
+     "category_contains": "HbA1c 5.6: normal"
+    }
+   ]
+  },
+  {
+   "id": "GLY-02",
+   "area": "Blood sugar (HbA1c)",
+   "technique": "Boundary value",
+   "requirement": "Decision support (doctor)",
+   "description": "HbA1c 5.7% is put in the right ADA range",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.7
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "glycaemia",
+     "status": "ok",
+     "category_contains": "HbA1c 5.7: prediabetes"
+    }
+   ]
+  },
+  {
+   "id": "GLY-03",
+   "area": "Blood sugar (HbA1c)",
+   "technique": "Boundary value",
+   "requirement": "Decision support (doctor)",
+   "description": "HbA1c 6.4% is put in the right ADA range",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 6.4
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "glycaemia",
+     "status": "ok",
+     "category_contains": "HbA1c 6.4: prediabetes"
+    }
+   ]
+  },
+  {
+   "id": "GLY-04",
+   "area": "Blood sugar (HbA1c)",
+   "technique": "Boundary value",
+   "requirement": "Decision support (doctor)",
+   "description": "HbA1c 6.5% is put in the right ADA range",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 6.5
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "glycaemia",
+     "status": "ok",
+     "category_contains": "HbA1c 6.5: diabetes"
+    }
+   ]
+  },
+  {
+   "id": "GLY-05",
+   "area": "Blood sugar (fasting glucose)",
+   "technique": "Boundary value",
+   "requirement": "Decision support (doctor)",
+   "description": "Fasting glucose 99 mg/dL is put in the right ADA range",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "fasting_glucose": 99
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "glycaemia",
+     "status": "ok",
+     "category_contains": "Fasting plasma glucose 99: normal"
+    }
+   ]
+  },
+  {
+   "id": "GLY-06",
+   "area": "Blood sugar (fasting glucose)",
+   "technique": "Boundary value",
+   "requirement": "Decision support (doctor)",
+   "description": "Fasting glucose 100 mg/dL is put in the right ADA range",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "fasting_glucose": 100
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "glycaemia",
+     "status": "ok",
+     "category_contains": "Fasting plasma glucose 100: prediabetes"
+    }
+   ]
+  },
+  {
+   "id": "GLY-07",
+   "area": "Blood sugar (fasting glucose)",
+   "technique": "Boundary value",
+   "requirement": "Decision support (doctor)",
+   "description": "Fasting glucose 125 mg/dL is put in the right ADA range",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "fasting_glucose": 125
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "glycaemia",
+     "status": "ok",
+     "category_contains": "Fasting plasma glucose 125: prediabetes"
+    }
+   ]
+  },
+  {
+   "id": "GLY-08",
+   "area": "Blood sugar (fasting glucose)",
+   "technique": "Boundary value",
+   "requirement": "Decision support (doctor)",
+   "description": "Fasting glucose 126 mg/dL is put in the right ADA range",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "fasting_glucose": 126
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "glycaemia",
+     "status": "ok",
+     "category_contains": "Fasting plasma glucose 126: diabetes"
+    }
+   ]
+  },
+  {
+   "id": "GLY-09",
+   "area": "Blood sugar",
+   "technique": "Missing input",
+   "requirement": "Decision support (doctor)",
+   "description": "No HbA1c or glucose in any report: asks, does not guess",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "glycaemia",
+     "status": "needs_input",
+     "missing_includes": "hba1c"
+    }
+   ]
+  },
+  {
+   "id": "ANA-01",
+   "area": "Anaemia (WHO)",
+   "technique": "Boundary value",
+   "requirement": "Decision support (doctor)",
+   "description": "Male, Hb 13.0 g/dL: no anaemia",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 13.0,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "anaemia",
+     "status": "ok",
+     "category_contains": "no anaemia"
+    }
+   ]
+  },
+  {
+   "id": "ANA-02",
+   "area": "Anaemia (WHO)",
+   "technique": "Boundary value",
+   "requirement": "Decision support (doctor)",
+   "description": "Male, Hb 12.9 g/dL: mild",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 12.9,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "anaemia",
+     "status": "ok",
+     "category_contains": "mild"
+    }
+   ]
+  },
+  {
+   "id": "ANA-03",
+   "area": "Anaemia (WHO)",
+   "technique": "Boundary value",
+   "requirement": "Decision support (doctor)",
+   "description": "Female, Hb 12.0 g/dL: no anaemia",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "female",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 12.0,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "anaemia",
+     "status": "ok",
+     "category_contains": "no anaemia"
+    }
+   ]
+  },
+  {
+   "id": "ANA-04",
+   "area": "Anaemia (WHO)",
+   "technique": "Boundary value",
+   "requirement": "Decision support (doctor)",
+   "description": "Female, Hb 11.9 g/dL: mild",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "female",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 11.9,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "anaemia",
+     "status": "ok",
+     "category_contains": "mild"
+    }
+   ]
+  },
+  {
+   "id": "ANA-05",
+   "area": "Anaemia (WHO)",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Female, Hb 10.9 g/dL: moderate",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "female",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 10.9,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "anaemia",
+     "status": "ok",
+     "category_contains": "moderate"
+    }
+   ]
+  },
+  {
+   "id": "ANA-06",
+   "area": "Anaemia (WHO)",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Female, Hb 7.9 g/dL: severe",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "female",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 7.9,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "anaemia",
+     "status": "ok",
+     "category_contains": "severe"
+    }
+   ]
+  },
+  {
+   "id": "ANA-07",
+   "area": "Anaemia (WHO)",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Female, pregnant, Hb 10.5 g/dL: mild",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "female",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 10.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false,
+    "pregnant": true
+   },
+   "expect": [
+    {
+     "card": "anaemia",
+     "status": "ok",
+     "category_contains": "mild"
+    }
+   ]
+  },
+  {
+   "id": "ANA-08",
+   "area": "Anaemia (WHO)",
+   "technique": "Invalid input",
+   "requirement": "Decision support (doctor)",
+   "description": "Hb 2.5 g/dL is impossible: refuses instead of scoring",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 2.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "anaemia",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "id": "KID-01",
+   "area": "Kidney (eGFR)",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Male 50, creatinine 1.0 mg/dL: eGFR 91.7 (G1)",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 50,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "egfr",
+     "status": "ok",
+     "value": 91.7,
+     "tolerance": 0.15,
+     "category_contains": "G1"
+    }
+   ]
+  },
+  {
+   "id": "KID-02",
+   "area": "Kidney (eGFR)",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Female 50, creatinine 1.0 mg/dL: eGFR 68.6 (G2)",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 50,
+    "sex": "female",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "egfr",
+     "status": "ok",
+     "value": 68.6,
+     "tolerance": 0.15,
+     "category_contains": "G2"
+    }
+   ]
+  },
+  {
+   "id": "KID-03",
+   "area": "Kidney (eGFR)",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Male 70, creatinine 2.0 mg/dL: eGFR 35.2 (G3b)",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 70,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 2.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "egfr",
+     "status": "ok",
+     "value": 35.2,
+     "tolerance": 0.15,
+     "category_contains": "G3b"
+    }
+   ]
+  },
+  {
+   "id": "KID-04",
+   "area": "Kidney (eGFR)",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Female 30, creatinine 0.6 mg/dL: eGFR 123.8 (G1)",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 30,
+    "sex": "female",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 0.6,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "egfr",
+     "status": "ok",
+     "value": 123.8,
+     "tolerance": 0.15,
+     "category_contains": "G1"
+    }
+   ]
+  },
+  {
+   "id": "KID-05",
+   "area": "Kidney (eGFR)",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Creatinine typed by the doctor (1.5) overrides the report (1.0)",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false,
+    "creatinine_mg_dl": 1.5
+   },
+   "expect": [
+    {
+     "card": "egfr",
+     "status": "ok",
+     "value": 54.6,
+     "tolerance": 0.15,
+     "category_contains": "G3a"
+    }
+   ]
+  },
+  {
+   "id": "LIV-01",
+   "area": "Liver (FIB-4)",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Age 50, AST 40, ALT 30, platelets 200: FIB-4 1.83 = indeterminate",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 50,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 40,
+     "alt": 30,
+     "platelets": 200,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "fib4",
+     "status": "ok",
+     "value": 1.83,
+     "tolerance": 0.011,
+     "category_contains": "indeterminate"
+    }
+   ]
+  },
+  {
+   "id": "LIV-02",
+   "area": "Liver (FIB-4)",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Age 45, AST 20, ALT 25, platelets 300: FIB-4 0.6 = low probability",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 45,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 20,
+     "alt": 25,
+     "platelets": 300,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "fib4",
+     "status": "ok",
+     "value": 0.6,
+     "tolerance": 0.011,
+     "category_contains": "low probability"
+    }
+   ]
+  },
+  {
+   "id": "LIV-03",
+   "area": "Liver (FIB-4)",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Age 60, AST 90, ALT 45, platelets 110: FIB-4 7.32 = high probability",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 60,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 90,
+     "alt": 45,
+     "platelets": 110,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "fib4",
+     "status": "ok",
+     "value": 7.32,
+     "tolerance": 0.011,
+     "category_contains": "high probability"
+    }
+   ]
+  },
+  {
+   "id": "LIV-04",
+   "area": "Liver (FIB-4)",
+   "technique": "Boundary value",
+   "requirement": "Decision support (doctor)",
+   "description": "Age 70, AST 30, ALT 36, platelets 200: FIB-4 1.75 = low probability (age 65+ uses the 2.0 cut-off)",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 70,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 36,
+     "platelets": 200,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "fib4",
+     "status": "ok",
+     "value": 1.75,
+     "tolerance": 0.011,
+     "category_contains": "low probability"
+    }
+   ]
+  },
+  {
+   "id": "LIV-05",
+   "area": "Liver (FIB-4)",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Platelets printed in lakh/uL (Indian labs) are converted: same answer as LIV-01",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 50,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 40,
+     "alt": 30,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": [],
+    "extra_report_lines": [
+     "Platelet count: 2.0 lakh/uL"
+    ]
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "fib4",
+     "status": "ok",
+     "value": 1.83,
+     "tolerance": 0.011
+    }
+   ]
+  },
+  {
+   "id": "ASC-01",
+   "area": "Heart risk (ASCVD)",
+   "technique": "Published example",
+   "requirement": "Decision support (doctor)",
+   "description": "Guideline worked example, female, White: 2.1%",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "female",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "ascvd_10y",
+     "status": "ok",
+     "value": 2.1,
+     "tolerance": 0.1
+    }
+   ]
+  },
+  {
+   "id": "ASC-02",
+   "area": "Heart risk (ASCVD)",
+   "technique": "Published example",
+   "requirement": "Decision support (doctor)",
+   "description": "Guideline worked example, female, African American: 3.0%",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "female",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "aa",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "ascvd_10y",
+     "status": "ok",
+     "value": 3.0,
+     "tolerance": 0.1
+    }
+   ]
+  },
+  {
+   "id": "ASC-03",
+   "area": "Heart risk (ASCVD)",
+   "technique": "Published example",
+   "requirement": "Decision support (doctor)",
+   "description": "Guideline worked example, male, White: 5.3%",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "ascvd_10y",
+     "status": "ok",
+     "value": 5.3,
+     "tolerance": 0.1
+    }
+   ]
+  },
+  {
+   "id": "ASC-04",
+   "area": "Heart risk (ASCVD)",
+   "technique": "Published example",
+   "requirement": "Decision support (doctor)",
+   "description": "Guideline worked example, male, African American: 6.1%",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "aa",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "ascvd_10y",
+     "status": "ok",
+     "value": 6.1,
+     "tolerance": 0.1
+    }
+   ]
+  },
+  {
+   "id": "ASC-05",
+   "area": "Heart risk (ASCVD)",
+   "technique": "Boundary value",
+   "requirement": "Decision support (doctor)",
+   "description": "Age 40 (lowest allowed): scored, 1.1% (low)",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 40,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "ascvd_10y",
+     "status": "ok",
+     "value": 1.1,
+     "tolerance": 0.15,
+     "category_contains": "low"
+    }
+   ]
+  },
+  {
+   "id": "ASC-06",
+   "area": "Heart risk (ASCVD)",
+   "technique": "Boundary value",
+   "requirement": "Decision support (doctor)",
+   "description": "Age 39 (below the allowed 40-79): not scored, explains why",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 39,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "ascvd_10y",
+     "status": "not_applicable",
+     "warning_contains": "40-79"
+    }
+   ]
+  },
+  {
+   "id": "ASC-07",
+   "area": "Heart risk (ASCVD)",
+   "technique": "Boundary value",
+   "requirement": "Decision support (doctor)",
+   "description": "Age 80 (above the allowed 40-79): not scored",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 80,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "ascvd_10y",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "id": "ASC-08",
+   "area": "Heart risk (ASCVD)",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "High-risk man (smoker, diabetic, treated BP 150): 50.2% (high)",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 62,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 240,
+     "hdl": 38,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": true,
+    "diabetes": true,
+    "bp_treated": true,
+    "systolic_bp": 150,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "ascvd_10y",
+     "status": "ok",
+     "value": 50.2,
+     "tolerance": 0.15,
+     "category_contains": "high"
+    }
+   ]
+  },
+  {
+   "id": "ASC-09",
+   "area": "Heart risk (ASCVD)",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Past heart attack on record: equation is for first events only, so not scored",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": [
+     "Old myocardial infarction"
+    ]
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "ascvd_10y",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "id": "ASC-10",
+   "area": "Heart risk (ASCVD)",
+   "technique": "Missing input",
+   "requirement": "Decision support (doctor)",
+   "description": "Smoking status not recorded anywhere: asks the doctor",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "ascvd_10y",
+     "status": "needs_input",
+     "missing_includes": "smoker"
+    }
+   ]
+  },
+  {
+   "id": "ASC-11",
+   "area": "Heart risk (ASCVD)",
+   "technique": "Invalid input",
+   "requirement": "Decision support (doctor)",
+   "description": "Total cholesterol 330 (outside 130-320): not scored",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 330,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "ascvd_10y",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "id": "ASC-12",
+   "area": "Heart risk (ASCVD)",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Patient on a statin: still scored, with a warning the risk may be low",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [
+     "Atorvastatin 10 mg"
+    ],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "ascvd_10y",
+     "status": "ok",
+     "warning_contains": "statin"
+    }
+   ]
+  },
+  {
+   "id": "CAD-01",
+   "area": "Heart model (CAD)",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Clinic details only: gives a probability from the clinic model",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "cad_cleveland",
+     "status": "ok",
+     "value_between": [
+      0,
+      100
+     ],
+     "variant": "clinic"
+    }
+   ]
+  },
+  {
+   "id": "CAD-02",
+   "area": "Heart model (CAD)",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "All six exercise-test results given: uses the fuller model",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false,
+    "max_heart_rate": 150,
+    "exercise_angina": false,
+    "st_depression": 1.0,
+    "st_slope": 1,
+    "fluoroscopy_vessels": 0,
+    "thallium": 3
+   },
+   "expect": [
+    {
+     "card": "cad_cleveland",
+     "status": "ok",
+     "value_between": [
+      0,
+      100
+     ],
+     "variant": "full"
+    }
+   ]
+  },
+  {
+   "id": "CAD-03",
+   "area": "Heart model (CAD)",
+   "technique": "Missing input",
+   "requirement": "Decision support (doctor)",
+   "description": "Only 5 of 6 exercise results: falls back to the clinic model and says so",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false,
+    "max_heart_rate": 150,
+    "exercise_angina": false,
+    "st_depression": 1.0,
+    "st_slope": 1,
+    "fluoroscopy_vessels": 0
+   },
+   "expect": [
+    {
+     "card": "cad_cleveland",
+     "status": "ok",
+     "variant": "clinic",
+     "warning_contains": "5 of 6"
+    }
+   ]
+  },
+  {
+   "id": "CAD-04",
+   "area": "Heart model (CAD)",
+   "technique": "Boundary value",
+   "requirement": "Decision support (doctor)",
+   "description": "Age 80 (model trained on ages 29-77): not scored",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 80,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "cad_cleveland",
+     "status": "not_applicable"
+    }
+   ]
+  },
+  {
+   "id": "CAD-05",
+   "area": "Heart model (CAD)",
+   "technique": "Missing input",
+   "requirement": "Decision support (doctor)",
+   "description": "Chest-pain type not given: asks the doctor",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "card": "cad_cleveland",
+     "status": "needs_input",
+     "missing_includes": "chest_pain_type"
+    }
+   ]
+  },
+  {
+   "id": "MED-01",
+   "area": "Medicine safety",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Warfarin + ibuprofen: bleeding risk flagged",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [
+     "Warfarin 5 mg",
+     "Ibuprofen 400 mg"
+    ],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false,
+    "proposed_medications": []
+   },
+   "expect": [
+    {
+     "meds": {
+      "interaction": [
+       "warfarin",
+       "ibuprofen"
+      ],
+      "severity": "caution"
+     }
+    }
+   ]
+  },
+  {
+   "id": "MED-02",
+   "area": "Medicine safety",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Proposed sildenafil with a nitrate: 'avoid' (dangerous low BP)",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [
+     "Isosorbide mononitrate 30 mg"
+    ],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false,
+    "proposed_medications": [
+     "Sildenafil 50 mg"
+    ]
+   },
+   "expect": [
+    {
+     "meds": {
+      "interaction": [
+       "isosorbide",
+       "sildenafil"
+      ],
+      "severity": "avoid",
+      "involves_proposed": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "MED-03",
+   "area": "Medicine safety",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Simvastatin + clarithromycin: 'avoid' (muscle damage)",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [
+     "Simvastatin 20 mg",
+     "Clarithromycin 500 mg"
+    ],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false,
+    "proposed_medications": []
+   },
+   "expect": [
+    {
+     "meds": {
+      "interaction": [
+       "simvastatin",
+       "clarithromycin"
+      ],
+      "severity": "avoid"
+     }
+    }
+   ]
+  },
+  {
+   "id": "MED-04",
+   "area": "Medicine safety",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "ACE inhibitor + spironolactone: high potassium flagged",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [
+     "Lisinopril 10 mg",
+     "Spironolactone 25 mg"
+    ],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false,
+    "proposed_medications": []
+   },
+   "expect": [
+    {
+     "meds": {
+      "interaction": [
+       "lisinopril",
+       "spironolactone"
+      ],
+      "severity": "caution"
+     }
+    }
+   ]
+  },
+  {
+   "id": "MED-05",
+   "area": "Medicine safety",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Two statins: flagged as a duplicate",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [
+     "Atorvastatin 10 mg",
+     "Rosuvastatin 10 mg"
+    ],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false,
+    "proposed_medications": []
+   },
+   "expect": [
+    {
+     "meds": {
+      "duplicate_class": "statins"
+     }
+    }
+   ]
+  },
+  {
+   "id": "MED-06",
+   "area": "Medicine safety",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Paracetamol + cetirizine: nothing flagged (no false alarm)",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [
+     "Paracetamol 500 mg",
+     "Cetirizine 10 mg"
+    ],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false,
+    "proposed_medications": []
+   },
+   "expect": [
+    {
+     "meds": {
+      "no_interactions": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "MED-07",
+   "area": "Medicine safety",
+   "technique": "Equivalence class",
+   "requirement": "Decision support (doctor)",
+   "description": "Unknown medicine: listed as 'not recognised', not called safe",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [
+     "Zorvex 10 mg"
+    ],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false,
+    "proposed_medications": []
+   },
+   "expect": [
+    {
+     "meds": {
+      "not_recognised_includes": "Zorvex 10 mg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "API-01",
+   "area": "Input checks",
+   "technique": "Invalid input",
+   "requirement": "Decision support (doctor)",
+   "description": "Systolic BP 300 typed by the doctor: rejected (422)",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 300,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "http_status": 422
+    }
+   ]
+  },
+  {
+   "id": "API-02",
+   "area": "Input checks",
+   "technique": "Invalid input",
+   "requirement": "Decision support (doctor)",
+   "description": "Chest-pain type 5 (only 1-4 exist): rejected (422)",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 5,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "http_status": 422
+    }
+   ]
+  },
+  {
+   "id": "API-03",
+   "area": "Input checks",
+   "technique": "Invalid input",
+   "requirement": "Decision support (doctor)",
+   "description": "Creatinine 0.1 mg/dL typed by the doctor: rejected (422)",
+   "role": "doctor",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false,
+    "creatinine_mg_dl": 0.1
+   },
+   "expect": [
+    {
+     "http_status": 422
+    }
+   ]
+  },
+  {
+   "id": "API-04",
+   "area": "Access",
+   "technique": "Security",
+   "requirement": "Only doctors can use decision support",
+   "description": "A patient calls the endpoint: refused (403)",
+   "role": "patient",
+   "patient_id": "P001",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "http_status": 403
+    }
+   ]
+  },
+  {
+   "id": "API-05",
+   "area": "Access",
+   "technique": "Invalid input",
+   "requirement": "Decision support (doctor)",
+   "description": "Patient ID that does not exist: refused (404)",
+   "role": "doctor",
+   "patient_id": "P999",
+   "patient": {
+    "age": 55,
+    "sex": "male",
+    "name": "Test Patient Arjun",
+    "labs": {
+     "total_cholesterol": 213,
+     "hdl": 50,
+     "creatinine": 1.0,
+     "ast": 30,
+     "alt": 30,
+     "platelets": 250,
+     "hemoglobin": 14.5,
+     "hba1c": 5.4,
+     "fasting_glucose": 92
+    },
+    "medications": [],
+    "diagnoses": []
+   },
+   "inputs": {
+    "group": "white",
+    "smoker": false,
+    "diabetes": false,
+    "bp_treated": false,
+    "systolic_bp": 120,
+    "chest_pain_type": 3,
+    "resting_ecg": 0,
+    "fasting_sugar_over_120": false
+   },
+   "expect": [
+    {
+     "http_status": 404
+    }
+   ]
+  },
+  {
+   "id": "MET-01",
+   "area": "Heart risk (ASCVD)",
+   "technique": "Metamorphic",
+   "requirement": "Decision support (doctor)",
+   "description": "Non-smoker becomes a smoker: result goes UP",
+   "base": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "follow": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": true,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "expect": [
+    {
+     "card": "ascvd_10y",
+     "op": ">"
+    }
+   ]
+  },
+  {
+   "id": "MET-02",
+   "area": "Heart risk (ASCVD)",
+   "technique": "Metamorphic",
+   "requirement": "Decision support (doctor)",
+   "description": "No diabetes becomes diabetes: result goes UP",
+   "base": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "follow": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": true,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "expect": [
+    {
+     "card": "ascvd_10y",
+     "op": ">"
+    }
+   ]
+  },
+  {
+   "id": "MET-03",
+   "area": "Heart risk (ASCVD)",
+   "technique": "Metamorphic",
+   "requirement": "Decision support (doctor)",
+   "description": "HDL ('good' cholesterol) 50 becomes 70: result goes DOWN",
+   "base": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "follow": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 70,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "expect": [
+    {
+     "card": "ascvd_10y",
+     "op": "<"
+    }
+   ]
+  },
+  {
+   "id": "MET-04",
+   "area": "Heart risk (ASCVD)",
+   "technique": "Metamorphic",
+   "requirement": "Decision support (doctor)",
+   "description": "Systolic BP 120 becomes 160: result goes UP",
+   "base": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "follow": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 160,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "expect": [
+    {
+     "card": "ascvd_10y",
+     "op": ">"
+    }
+   ]
+  },
+  {
+   "id": "MET-05",
+   "area": "Kidney (eGFR)",
+   "technique": "Metamorphic",
+   "requirement": "Decision support (doctor)",
+   "description": "Creatinine 1.0 becomes 2.0: result goes DOWN",
+   "base": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "follow": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 2.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "expect": [
+    {
+     "card": "egfr",
+     "op": "<"
+    }
+   ]
+  },
+  {
+   "id": "MET-06",
+   "area": "Kidney (eGFR)",
+   "technique": "Metamorphic",
+   "requirement": "Decision support (doctor)",
+   "description": "Age 45 becomes 70 (same creatinine): result goes DOWN",
+   "base": {
+    "patient": {
+     "age": 45,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "follow": {
+    "patient": {
+     "age": 70,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "expect": [
+    {
+     "card": "egfr",
+     "op": "<"
+    }
+   ]
+  },
+  {
+   "id": "MET-07",
+   "area": "Liver (FIB-4)",
+   "technique": "Metamorphic",
+   "requirement": "Decision support (doctor)",
+   "description": "Platelets 250 become 120: result goes UP",
+   "base": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "follow": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 120,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "expect": [
+    {
+     "card": "fib4",
+     "op": ">"
+    }
+   ]
+  },
+  {
+   "id": "MET-08",
+   "area": "Heart model (CAD)",
+   "technique": "Metamorphic",
+   "requirement": "Decision support (doctor)",
+   "description": "Clinic model: age 45 becomes 70: result goes UP",
+   "base": {
+    "patient": {
+     "age": 45,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "follow": {
+    "patient": {
+     "age": 70,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "expect": [
+    {
+     "card": "cad_cleveland",
+     "op": ">"
+    }
+   ]
+  },
+  {
+   "id": "MET-09",
+   "area": "Heart model (CAD)",
+   "technique": "Metamorphic",
+   "requirement": "Decision support (doctor)",
+   "description": "Clinic model: female becomes male: result goes UP",
+   "base": {
+    "patient": {
+     "age": 55,
+     "sex": "female",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "follow": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "expect": [
+    {
+     "card": "cad_cleveland",
+     "op": ">"
+    }
+   ]
+  },
+  {
+   "id": "MET-10",
+   "area": "Heart model (CAD)",
+   "technique": "Metamorphic",
+   "requirement": "Decision support (doctor)",
+   "description": "Clinic model: systolic BP 120 becomes 160: result goes UP",
+   "base": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "follow": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 160,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "expect": [
+    {
+     "card": "cad_cleveland",
+     "op": ">"
+    }
+   ]
+  },
+  {
+   "id": "MET-11",
+   "area": "Heart model (CAD)",
+   "technique": "Metamorphic",
+   "requirement": "Decision support (doctor)",
+   "description": "Full model: blocked vessels 0 become 3: result goes UP",
+   "base": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false,
+     "max_heart_rate": 150,
+     "exercise_angina": false,
+     "st_depression": 1.0,
+     "st_slope": 1,
+     "fluoroscopy_vessels": 0,
+     "thallium": 3
+    }
+   },
+   "follow": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false,
+     "max_heart_rate": 150,
+     "exercise_angina": false,
+     "st_depression": 1.0,
+     "st_slope": 1,
+     "fluoroscopy_vessels": 3,
+     "thallium": 3
+    }
+   },
+   "expect": [
+    {
+     "card": "cad_cleveland",
+     "op": ">"
+    }
+   ]
+  },
+  {
+   "id": "MET-12",
+   "area": "Heart model (CAD)",
+   "technique": "Metamorphic",
+   "requirement": "Decision support (doctor)",
+   "description": "Full model: angina on exercise no becomes yes: result goes UP",
+   "base": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false,
+     "max_heart_rate": 150,
+     "exercise_angina": false,
+     "st_depression": 1.0,
+     "st_slope": 1,
+     "fluoroscopy_vessels": 0,
+     "thallium": 3
+    }
+   },
+   "follow": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false,
+     "max_heart_rate": 150,
+     "exercise_angina": true,
+     "st_depression": 1.0,
+     "st_slope": 1,
+     "fluoroscopy_vessels": 0,
+     "thallium": 3
+    }
+   },
+   "expect": [
+    {
+     "card": "cad_cleveland",
+     "op": ">"
+    }
+   ]
+  },
+  {
+   "id": "MET-13",
+   "area": "Heart model (CAD)",
+   "technique": "Metamorphic",
+   "requirement": "Decision support (doctor)",
+   "description": "Full model: max heart rate 170 becomes 110: result goes UP",
+   "base": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false,
+     "max_heart_rate": 170,
+     "exercise_angina": false,
+     "st_depression": 1.0,
+     "st_slope": 1,
+     "fluoroscopy_vessels": 0,
+     "thallium": 3
+    }
+   },
+   "follow": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false,
+     "max_heart_rate": 110,
+     "exercise_angina": false,
+     "st_depression": 1.0,
+     "st_slope": 1,
+     "fluoroscopy_vessels": 0,
+     "thallium": 3
+    }
+   },
+   "expect": [
+    {
+     "card": "cad_cleveland",
+     "op": ">"
+    }
+   ]
+  },
+  {
+   "id": "MET-14",
+   "area": "Heart model (CAD)",
+   "technique": "Metamorphic",
+   "requirement": "Decision support (doctor)",
+   "description": "Full model: age 45 becomes 70: result goes UP",
+   "base": {
+    "patient": {
+     "age": 45,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false,
+     "max_heart_rate": 150,
+     "exercise_angina": false,
+     "st_depression": 1.0,
+     "st_slope": 1,
+     "fluoroscopy_vessels": 0,
+     "thallium": 3
+    }
+   },
+   "follow": {
+    "patient": {
+     "age": 70,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false,
+     "max_heart_rate": 150,
+     "exercise_angina": false,
+     "st_depression": 1.0,
+     "st_slope": 1,
+     "fluoroscopy_vessels": 0,
+     "thallium": 3
+    }
+   },
+   "expect": [
+    {
+     "card": "cad_cleveland",
+     "op": ">"
+    }
+   ]
+  },
+  {
+   "id": "MET-15",
+   "area": "Whole pipeline",
+   "technique": "Metamorphic (invariance)",
+   "requirement": "Decision support (doctor)",
+   "description": "Patient's name changed, nothing else: every score stays the same",
+   "base": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "follow": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Kavya",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "expect": [
+    {
+     "card": "*",
+     "op": "=="
+    }
+   ]
+  },
+  {
+   "id": "MET-16",
+   "area": "Whole pipeline",
+   "technique": "Metamorphic (repeatability)",
+   "requirement": "Decision support (doctor)",
+   "description": "Exactly the same request twice: every score is identical",
+   "base": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "follow": {
+    "patient": {
+     "age": 55,
+     "sex": "male",
+     "name": "Test Patient Arjun",
+     "labs": {
+      "total_cholesterol": 213,
+      "hdl": 50,
+      "creatinine": 1.0,
+      "ast": 30,
+      "alt": 30,
+      "platelets": 250,
+      "hemoglobin": 14.5,
+      "hba1c": 5.4,
+      "fasting_glucose": 92
+     },
+     "medications": [],
+     "diagnoses": []
+    },
+    "inputs": {
+     "group": "white",
+     "smoker": false,
+     "diabetes": false,
+     "bp_treated": false,
+     "systolic_bp": 120,
+     "chest_pain_type": 3,
+     "resting_ecg": 0,
+     "fasting_sugar_over_120": false
+    }
+   },
+   "expect": [
+    {
+     "card": "*",
+     "op": "=="
+    }
+   ]
+  }
+ ]
+}

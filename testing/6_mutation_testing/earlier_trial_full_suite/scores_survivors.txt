@@ -1,0 +1,372 @@
+===== app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_12
+# app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_12: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -7,7 +7,7 @@
+     in adults without known ASCVD and not on statins (the cohorts the equations were built on).
+     """
+     if sex not in ("male", "female") or group not in ("white", "aa"):
+-        raise NotApplicable("The equations are defined for male/female and White-or-other/African American groups.")
++        raise NotApplicable(None)
+     for name, value in (("age", age), ("total_cholesterol", total_cholesterol), ("hdl", hdl), ("systolic_bp", systolic_bp)):
+         lo, hi = PCE_RANGES[name]
+         if not lo <= value <= hi:
+
+===== app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_13
+# app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_13: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -7,7 +7,7 @@
+     in adults without known ASCVD and not on statins (the cohorts the equations were built on).
+     """
+     if sex not in ("male", "female") or group not in ("white", "aa"):
+-        raise NotApplicable("The equations are defined for male/female and White-or-other/African American groups.")
++        raise NotApplicable("XXThe equations are defined for male/female and White-or-other/African American groups.XX")
+     for name, value in (("age", age), ("total_cholesterol", total_cholesterol), ("hdl", hdl), ("systolic_bp", systolic_bp)):
+         lo, hi = PCE_RANGES[name]
+         if not lo <= value <= hi:
+
+===== app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_26
+# app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_26: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -10,7 +10,7 @@
+         raise NotApplicable("The equations are defined for male/female and White-or-other/African American groups.")
+     for name, value in (("age", age), ("total_cholesterol", total_cholesterol), ("hdl", hdl), ("systolic_bp", systolic_bp)):
+         lo, hi = PCE_RANGES[name]
+-        if not lo <= value <= hi:
++        if not lo < value <= hi:
+             raise NotApplicable(f"{name.replace('_', ' ')} {value:g} is outside the validated range {lo}-{hi}.")
+     coefs, mean, s0 = _PCE[(sex, group)]
+     la, lt, lh = math.log(age), math.log(total_cholesterol), math.log(hdl)
+
+===== app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_33
+# app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_33: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -11,7 +11,7 @@
+     for name, value in (("age", age), ("total_cholesterol", total_cholesterol), ("hdl", hdl), ("systolic_bp", systolic_bp)):
+         lo, hi = PCE_RANGES[name]
+         if not lo <= value <= hi:
+-            raise NotApplicable(f"{name.replace('_', ' ')} {value:g} is outside the validated range {lo}-{hi}.")
++            raise NotApplicable(f"{name.replace('XX_XX', ' ')} {value:g} is outside the validated range {lo}-{hi}.")
+     coefs, mean, s0 = _PCE[(sex, group)]
+     la, lt, lh = math.log(age), math.log(total_cholesterol), math.log(hdl)
+     ls = math.log(systolic_bp)
+
+===== app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_45
+# app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_45: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -15,7 +15,7 @@
+     coefs, mean, s0 = _PCE[(sex, group)]
+     la, lt, lh = math.log(age), math.log(total_cholesterol), math.log(hdl)
+     ls = math.log(systolic_bp)
+-    sm, dm = 1.0 if smoker else 0.0, 1.0 if diabetes else 0.0
++    sm, dm = 1.0 if smoker else 0.0, 2.0 if diabetes else 0.0
+     x = {
+         "ln_age": la, "ln_age_sq": la * la, "ln_tc": lt, "ln_age_ln_tc": la * lt, "ln_hdl": lh, "ln_age_ln_hdl": la * lh,
+         "ln_trt_sbp": ls if bp_treated else 0.0, "ln_age_ln_trt_sbp": la * ls if bp_treated else 0.0,
+
+===== app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_68
+# app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_68: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -18,7 +18,7 @@
+     sm, dm = 1.0 if smoker else 0.0, 1.0 if diabetes else 0.0
+     x = {
+         "ln_age": la, "ln_age_sq": la * la, "ln_tc": lt, "ln_age_ln_tc": la * lt, "ln_hdl": lh, "ln_age_ln_hdl": la * lh,
+-        "ln_trt_sbp": ls if bp_treated else 0.0, "ln_age_ln_trt_sbp": la * ls if bp_treated else 0.0,
++        "ln_trt_sbp": ls if bp_treated else 0.0, "ln_age_ln_trt_sbp": la / ls if bp_treated else 0.0,
+         "ln_untrt_sbp": 0.0 if bp_treated else ls, "ln_age_ln_untrt_sbp": 0.0 if bp_treated else la * ls,
+         "smoker": sm, "ln_age_smoker": la * sm, "diabetes": dm,
+     }
+
+===== app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_75
+# app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_75: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -19,7 +19,7 @@
+     x = {
+         "ln_age": la, "ln_age_sq": la * la, "ln_tc": lt, "ln_age_ln_tc": la * lt, "ln_hdl": lh, "ln_age_ln_hdl": la * lh,
+         "ln_trt_sbp": ls if bp_treated else 0.0, "ln_age_ln_trt_sbp": la * ls if bp_treated else 0.0,
+-        "ln_untrt_sbp": 0.0 if bp_treated else ls, "ln_age_ln_untrt_sbp": 0.0 if bp_treated else la * ls,
++        "ln_untrt_sbp": 0.0 if bp_treated else ls, "ln_age_ln_untrt_sbp": 1.0 if bp_treated else la * ls,
+         "smoker": sm, "ln_age_smoker": la * sm, "diabetes": dm,
+     }
+     total = sum(c * x[t] for c, t in zip(coefs, _PCE_TERMS))
+
+===== app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_103
+# app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_103: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -24,7 +24,7 @@
+     }
+     total = sum(c * x[t] for c, t in zip(coefs, _PCE_TERMS))
+     risk = 1.0 - s0 ** math.exp(total - mean)
+-    pct = round(risk * 100, 1)
++    pct = round(risk * 101, 1)
+     # 2013 ACC/AHA risk groups
+     category = "low (<5%)" if pct < 5 else "borderline (5% to <7.5%)" if pct < 7.5 else "intermediate (7.5% to <20%)" if pct < 20 else "high (20% or more)"
+     return ScoreResult(pct, category, f"Pooled Cohort Equations, {sex}, {'African American' if group == 'aa' else 'White or other'} group")
+
+===== app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_122
+# app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_122: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -27,4 +27,4 @@
+     pct = round(risk * 100, 1)
+     # 2013 ACC/AHA risk groups
+     category = "low (<5%)" if pct < 5 else "borderline (5% to <7.5%)" if pct < 7.5 else "intermediate (7.5% to <20%)" if pct < 20 else "high (20% or more)"
+-    return ScoreResult(pct, category, f"Pooled Cohort Equations, {sex}, {'African American' if group == 'aa' else 'White or other'} group")
++    return ScoreResult(pct, category, None)
+
+===== app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_126
+# app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_126: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -27,4 +27,4 @@
+     pct = round(risk * 100, 1)
+     # 2013 ACC/AHA risk groups
+     category = "low (<5%)" if pct < 5 else "borderline (5% to <7.5%)" if pct < 7.5 else "intermediate (7.5% to <20%)" if pct < 20 else "high (20% or more)"
+-    return ScoreResult(pct, category, f"Pooled Cohort Equations, {sex}, {'African American' if group == 'aa' else 'White or other'} group")
++    return ScoreResult(pct, category, f"Pooled Cohort Equations, {sex}, {'XXAfrican AmericanXX' if group == 'aa' else 'White or other'} group")
+
+===== app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_134
+# app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_134: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -27,4 +27,4 @@
+     pct = round(risk * 100, 1)
+     # 2013 ACC/AHA risk groups
+     category = "low (<5%)" if pct < 5 else "borderline (5% to <7.5%)" if pct < 7.5 else "intermediate (7.5% to <20%)" if pct < 20 else "high (20% or more)"
+-    return ScoreResult(pct, category, f"Pooled Cohort Equations, {sex}, {'African American' if group == 'aa' else 'White or other'} group")
++    return ScoreResult(pct, category, f"Pooled Cohort Equations, {sex}, {'African American' if group == 'aa' else 'WHITE OR OTHER'} group")
+
+===== app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_12
+# app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_12: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -3,7 +3,7 @@
+     if sex not in ("male", "female"):
+         raise NotApplicable("The equation needs the recorded sex (male or female).")
+     if age < 18:
+-        raise NotApplicable("CKD-EPI 2021 is for adults (18 years and over).")
++        raise NotApplicable(None)
+     if not 0.2 <= creatinine_mg_dl <= 20:
+         raise NotApplicable("Creatinine is outside a plausible range (0.2-20 mg/dL); check the value and unit.")
+     kappa, alpha = (0.7, -0.241) if sex == "female" else (0.9, -0.302)
+
+===== app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_22
+# app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_22: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -5,7 +5,7 @@
+     if age < 18:
+         raise NotApplicable("CKD-EPI 2021 is for adults (18 years and over).")
+     if not 0.2 <= creatinine_mg_dl <= 20:
+-        raise NotApplicable("Creatinine is outside a plausible range (0.2-20 mg/dL); check the value and unit.")
++        raise NotApplicable("XXCreatinine is outside a plausible range (0.2-20 mg/dL); check the value and unit.XX")
+     kappa, alpha = (0.7, -0.241) if sex == "female" else (0.9, -0.302)
+     r = creatinine_mg_dl / kappa
+     egfr = 142 * min(r, 1) ** alpha * max(r, 1) ** -1.200 * 0.9938 ** age * (1.012 if sex == "female" else 1.0)
+
+===== app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_72
+# app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_72: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -10,5 +10,5 @@
+     r = creatinine_mg_dl / kappa
+     egfr = 142 * min(r, 1) ** alpha * max(r, 1) ** -1.200 * 0.9938 ** age * (1.012 if sex == "female" else 1.0)
+     val = round(egfr, 1)
+-    stage = next(label for floor, label in _EGFR_STAGES if val >= floor)
++    stage = next(label for floor, label in _EGFR_STAGES if val > floor)
+     return ScoreResult(val, stage, "CKD-EPI 2021 creatinine equation; KDIGO GFR categories")
+
+===== app.modules.decision_support.scores.x_fib4__mutmut_5
+# app.modules.decision_support.scores.x_fib4__mutmut_5: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -6,7 +6,7 @@
+ def fib4(*, age: float, ast_u_l: float, alt_u_l: float, platelets_10e9_l: float) -> ScoreResult:
+     """FIB-4 = (age x AST) / (platelets [10^9/L] x sqrt(ALT)). Screening index for advanced liver fibrosis."""
+     if age < 18:
+-        raise NotApplicable("FIB-4 is for adults.")
++        raise NotApplicable("fib-4 is for adults.")
+     if min(ast_u_l, alt_u_l, platelets_10e9_l) <= 0:
+         raise NotApplicable("AST, ALT and platelet count must be positive.")
+     value = round((age * ast_u_l) / (platelets_10e9_l * math.sqrt(alt_u_l)), 2)
+
+===== app.modules.decision_support.scores.x_fib4__mutmut_10
+# app.modules.decision_support.scores.x_fib4__mutmut_10: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -7,7 +7,7 @@
+     """FIB-4 = (age x AST) / (platelets [10^9/L] x sqrt(ALT)). Screening index for advanced liver fibrosis."""
+     if age < 18:
+         raise NotApplicable("FIB-4 is for adults.")
+-    if min(ast_u_l, alt_u_l, platelets_10e9_l) <= 0:
++    if min(alt_u_l, platelets_10e9_l) <= 0:
+         raise NotApplicable("AST, ALT and platelet count must be positive.")
+     value = round((age * ast_u_l) / (platelets_10e9_l * math.sqrt(alt_u_l)), 2)
+     low = 2.0 if age >= 65 else 1.30
+
+===== app.modules.decision_support.scores.x_fib4__mutmut_16
+# app.modules.decision_support.scores.x_fib4__mutmut_16: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -8,7 +8,7 @@
+     if age < 18:
+         raise NotApplicable("FIB-4 is for adults.")
+     if min(ast_u_l, alt_u_l, platelets_10e9_l) <= 0:
+-        raise NotApplicable("AST, ALT and platelet count must be positive.")
++        raise NotApplicable("XXAST, ALT and platelet count must be positive.XX")
+     value = round((age * ast_u_l) / (platelets_10e9_l * math.sqrt(alt_u_l)), 2)
+     low = 2.0 if age >= 65 else 1.30
+     if value < low:
+
+===== app.modules.decision_support.scores.x_fib4__mutmut_34
+# app.modules.decision_support.scores.x_fib4__mutmut_34: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -11,7 +11,7 @@
+         raise NotApplicable("AST, ALT and platelet count must be positive.")
+     value = round((age * ast_u_l) / (platelets_10e9_l * math.sqrt(alt_u_l)), 2)
+     low = 2.0 if age >= 65 else 1.30
+-    if value < low:
++    if value <= low:
+         cat = f"low probability of advanced fibrosis (below {low:g})"
+     elif value <= 2.67:
+         cat = f"indeterminate ({low:g} to 2.67)"
+
+===== app.modules.decision_support.scores.x_fib4__mutmut_44
+# app.modules.decision_support.scores.x_fib4__mutmut_44: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -17,4 +17,4 @@
+         cat = f"indeterminate ({low:g} to 2.67)"
+     else:
+         cat = "high probability of advanced fibrosis (above 2.67)"
+-    return ScoreResult(value, cat, "FIB-4 index" + ("; age 65+ uses a lower cut-off of 2.0" if age >= 65 else ""))
++    return ScoreResult(value, cat, None)
+
+===== app.modules.decision_support.scores.x_who_anaemia__mutmut_1
+# app.modules.decision_support.scores.x_who_anaemia__mutmut_1: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -2,7 +2,7 @@
+ # 4. Anaemia: WHO haemoglobin thresholds (2011), adults 15 years and over, at sea level
+ #    WHO. Haemoglobin concentrations for the diagnosis of anaemia and assessment of severity. WHO/NMH/NHD/MNM/11.1
+ # ---------------------------------------------------------------------------
+-def who_anaemia(*, hemoglobin_g_dl: float, age: float, sex: str, pregnant: bool = False) -> ScoreResult:
++def who_anaemia(*, hemoglobin_g_dl: float, age: float, sex: str, pregnant: bool = True) -> ScoreResult:
+     if age < 15:
+         raise NotApplicable("These thresholds are for people 15 years and over.")
+     if sex not in ("male", "female"):
+
+===== app.modules.decision_support.scores.x_who_anaemia__mutmut_6
+# app.modules.decision_support.scores.x_who_anaemia__mutmut_6: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -4,7 +4,7 @@
+ # ---------------------------------------------------------------------------
+ def who_anaemia(*, hemoglobin_g_dl: float, age: float, sex: str, pregnant: bool = False) -> ScoreResult:
+     if age < 15:
+-        raise NotApplicable("These thresholds are for people 15 years and over.")
++        raise NotApplicable("these thresholds are for people 15 years and over.")
+     if sex not in ("male", "female"):
+         raise NotApplicable("The thresholds depend on sex.")
+     if not 3 <= hemoglobin_g_dl <= 25:
+
+===== app.modules.decision_support.scores.x_who_anaemia__mutmut_7
+# app.modules.decision_support.scores.x_who_anaemia__mutmut_7: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -4,7 +4,7 @@
+ # ---------------------------------------------------------------------------
+ def who_anaemia(*, hemoglobin_g_dl: float, age: float, sex: str, pregnant: bool = False) -> ScoreResult:
+     if age < 15:
+-        raise NotApplicable("These thresholds are for people 15 years and over.")
++        raise NotApplicable("THESE THRESHOLDS ARE FOR PEOPLE 15 YEARS AND OVER.")
+     if sex not in ("male", "female"):
+         raise NotApplicable("The thresholds depend on sex.")
+     if not 3 <= hemoglobin_g_dl <= 25:
+
+===== app.modules.decision_support.scores.x_who_anaemia__mutmut_24
+# app.modules.decision_support.scores.x_who_anaemia__mutmut_24: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -8,7 +8,7 @@
+     if sex not in ("male", "female"):
+         raise NotApplicable("The thresholds depend on sex.")
+     if not 3 <= hemoglobin_g_dl <= 25:
+-        raise NotApplicable("Haemoglobin is outside a plausible range (3-25 g/dL); check the value and unit.")
++        raise NotApplicable("haemoglobin is outside a plausible range (3-25 g/dl); check the value and unit.")
+     cutoff = 13.0 if sex == "male" else 11.0 if pregnant else 12.0
+     if hemoglobin_g_dl >= cutoff:
+         return ScoreResult(hemoglobin_g_dl, "no anaemia by WHO threshold", f"Haemoglobin at or above {cutoff:g} g/dL")
+
+===== app.modules.decision_support.scores.x_who_anaemia__mutmut_41
+# app.modules.decision_support.scores.x_who_anaemia__mutmut_41: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -11,7 +11,7 @@
+         raise NotApplicable("Haemoglobin is outside a plausible range (3-25 g/dL); check the value and unit.")
+     cutoff = 13.0 if sex == "male" else 11.0 if pregnant else 12.0
+     if hemoglobin_g_dl >= cutoff:
+-        return ScoreResult(hemoglobin_g_dl, "no anaemia by WHO threshold", f"Haemoglobin at or above {cutoff:g} g/dL")
++        return ScoreResult(hemoglobin_g_dl, "no anaemia by who threshold", f"Haemoglobin at or above {cutoff:g} g/dL")
+     mild_floor = 11.0
+     sev = "mild" if hemoglobin_g_dl >= mild_floor else "moderate" if hemoglobin_g_dl >= 8.0 else "severe"
+     if sex == "female" and pregnant:  # pregnancy: mild 10.0-10.9, moderate 7.0-9.9, severe <7.0
+
+===== app.modules.decision_support.scores.x_who_anaemia__mutmut_72
+# app.modules.decision_support.scores.x_who_anaemia__mutmut_72: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -16,4 +16,4 @@
+     sev = "mild" if hemoglobin_g_dl >= mild_floor else "moderate" if hemoglobin_g_dl >= 8.0 else "severe"
+     if sex == "female" and pregnant:  # pregnancy: mild 10.0-10.9, moderate 7.0-9.9, severe <7.0
+         sev = "mild" if hemoglobin_g_dl >= 10.0 else "moderate" if hemoglobin_g_dl >= 7.0 else "severe"
+-    return ScoreResult(hemoglobin_g_dl, f"{sev} anaemia by WHO threshold", f"Haemoglobin below {cutoff:g} g/dL")
++    return ScoreResult(hemoglobin_g_dl, f"{sev} anaemia by WHO threshold", None)
+
+===== app.modules.decision_support.scores.x_glycaemic_status__mutmut_23
+# app.modules.decision_support.scores.x_glycaemic_status__mutmut_23: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -9,7 +9,7 @@
+     if hba1c_percent is not None:
+         v = hba1c_percent
+         cat = "normal range (<5.7%)" if v < 5.7 else "prediabetes range (5.7%-6.4%)" if v < 6.5 else "diabetes range (6.5% or above)"
+-        out.append(ScoreResult(v, cat, "HbA1c, ADA criteria"))
++        out.append(ScoreResult(v, cat, "hba1c, ada criteria"))
+     if fasting_glucose_mg_dl is not None:
+         v = fasting_glucose_mg_dl
+         cat = "normal range (<100 mg/dL)" if v < 100 else "prediabetes range (100-125 mg/dL)" if v < 126 else "diabetes range (126 mg/dL or above)"
+
+===== app.modules.decision_support.scores.x_glycaemic_status__mutmut_34
+# app.modules.decision_support.scores.x_glycaemic_status__mutmut_34: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -12,6 +12,6 @@
+         out.append(ScoreResult(v, cat, "HbA1c, ADA criteria"))
+     if fasting_glucose_mg_dl is not None:
+         v = fasting_glucose_mg_dl
+-        cat = "normal range (<100 mg/dL)" if v < 100 else "prediabetes range (100-125 mg/dL)" if v < 126 else "diabetes range (126 mg/dL or above)"
++        cat = "normal range (<100 mg/dL)" if v < 100 else "prediabetes range (100-125 mg/dl)" if v < 126 else "diabetes range (126 mg/dL or above)"
+         out.append(ScoreResult(v, cat, "Fasting plasma glucose, ADA criteria"))
+     return out
+
+===== app.modules.decision_support.scores.x_glycaemic_status__mutmut_50
+# app.modules.decision_support.scores.x_glycaemic_status__mutmut_50: not checked
+--- app/modules/decision_support/scores.py
++++ app/modules/decision_support/scores.py
+@@ -13,5 +13,5 @@
+     if fasting_glucose_mg_dl is not None:
+         v = fasting_glucose_mg_dl
+         cat = "normal range (<100 mg/dL)" if v < 100 else "prediabetes range (100-125 mg/dL)" if v < 126 else "diabetes range (126 mg/dL or above)"
+-        out.append(ScoreResult(v, cat, "Fasting plasma glucose, ADA criteria"))
++        out.append(ScoreResult(v, cat, "FASTING PLASMA GLUCOSE, ADA CRITERIA"))
+     return out
+

@@ -1,0 +1,4286 @@
+{
+    "exit_code_by_key": {
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_1": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_2": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_3": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_4": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_5": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_6": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_7": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_8": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_9": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_10": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_11": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_12": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_13": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_14": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_15": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_16": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_17": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_18": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_19": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_20": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_21": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_22": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_23": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_24": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_25": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_26": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_27": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_28": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_29": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_30": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_31": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_32": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_33": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_34": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_35": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_36": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_37": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_38": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_39": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_40": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_41": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_42": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_43": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_44": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_45": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_46": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_47": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_48": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_49": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_50": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_51": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_52": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_53": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_54": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_55": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_56": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_57": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_58": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_59": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_60": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_61": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_62": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_63": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_64": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_65": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_66": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_67": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_68": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_69": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_70": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_71": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_72": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_73": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_74": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_75": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_76": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_77": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_78": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_79": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_80": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_81": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_82": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_83": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_84": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_85": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_86": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_87": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_88": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_89": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_90": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_91": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_92": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_93": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_94": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_95": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_96": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_97": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_98": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_99": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_100": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_101": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_102": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_103": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_104": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_105": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_106": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_107": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_108": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_109": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_110": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_111": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_112": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_113": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_114": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_115": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_116": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_117": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_118": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_119": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_120": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_121": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_122": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_123": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_124": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_125": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_126": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_127": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_128": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_129": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_130": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_131": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_132": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_133": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_134": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_135": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_136": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_137": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_138": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_139": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_140": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_141": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_142": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_143": 1,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_144": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_145": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_146": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_147": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_148": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_149": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_150": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_151": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_152": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_153": 0,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_154": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_1": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_2": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_3": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_4": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_5": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_6": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_7": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_8": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_9": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_10": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_11": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_12": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_13": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_14": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_15": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_16": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_17": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_18": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_19": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_20": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_21": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_22": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_23": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_24": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_25": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_26": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_27": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_28": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_29": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_30": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_31": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_32": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_33": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_34": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_35": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_36": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_37": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_38": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_39": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_40": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_41": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_42": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_43": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_44": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_45": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_46": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_47": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_48": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_49": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_50": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_51": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_52": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_53": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_54": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_55": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_56": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_57": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_58": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_59": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_60": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_61": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_62": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_63": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_64": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_65": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_66": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_67": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_68": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_69": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_70": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_71": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_72": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_73": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_74": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_75": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_76": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_77": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_78": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_79": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_80": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_81": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_82": 1,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_83": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_84": 0,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_85": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_1": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_2": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_3": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_4": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_5": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_6": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_7": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_8": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_9": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_10": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_11": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_12": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_13": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_14": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_15": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_16": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_17": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_18": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_19": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_20": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_21": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_22": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_23": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_24": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_25": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_26": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_27": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_28": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_29": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_30": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_31": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_32": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_33": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_34": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_35": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_36": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_37": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_38": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_39": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_40": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_41": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_42": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_43": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_44": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_45": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_46": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_47": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_48": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_49": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_50": 1,
+        "app.modules.decision_support.scores.x_fib4__mutmut_51": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_52": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_53": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_54": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_55": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_56": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_57": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_58": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_59": 0,
+        "app.modules.decision_support.scores.x_fib4__mutmut_60": 0,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_1": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_2": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_3": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_4": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_5": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_6": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_7": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_8": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_9": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_10": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_11": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_12": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_13": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_14": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_15": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_16": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_17": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_18": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_19": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_20": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_21": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_22": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_23": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_24": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_25": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_26": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_27": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_28": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_29": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_30": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_31": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_32": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_33": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_34": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_35": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_36": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_37": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_38": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_39": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_40": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_41": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_42": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_43": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_44": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_45": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_46": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_47": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_48": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_49": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_50": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_51": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_52": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_53": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_54": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_55": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_56": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_57": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_58": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_59": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_60": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_61": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_62": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_63": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_64": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_65": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_66": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_67": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_68": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_69": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_70": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_71": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_72": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_73": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_74": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_75": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_76": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_77": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_78": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_79": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_80": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_81": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_82": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_83": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_84": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_85": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_86": 1,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_87": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_1": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_2": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_3": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_4": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_5": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_6": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_7": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_8": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_9": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_10": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_11": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_12": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_13": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_14": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_15": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_16": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_17": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_18": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_19": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_20": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_21": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_22": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_23": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_24": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_25": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_26": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_27": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_28": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_29": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_30": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_31": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_32": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_33": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_34": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_35": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_36": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_37": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_38": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_39": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_40": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_41": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_42": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_43": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_44": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_45": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_46": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_47": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_48": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_49": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_50": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_51": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_52": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_53": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_54": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_55": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_56": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_57": 1,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_58": 1
+    },
+    "hash_by_function_name": {
+        "x_pce_10y_ascvd": "ae07973b599f",
+        "x_egfr_ckd_epi_2021": "b9ff041a31aa",
+        "x_fib4": "dd202055c13a",
+        "x_who_anaemia": "c37ea9bad64c",
+        "x_glycaemic_status": "0b0b870cdac0"
+    },
+    "type_check_error_by_key": {},
+    "durations_by_key": {
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_1": 0.078213,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_2": 0.082989,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_3": 0.084243,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_4": 0.089164,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_5": 0.089273,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_6": 0.642493,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_7": 0.746652,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_8": 0.713332,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_9": 0.65788,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_10": 0.658369,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_11": 0.666221,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_12": 0.630087,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_13": 0.722619,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_14": 0.666744,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_15": 0.68136,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_16": 0.090344,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_17": 0.091493,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_18": 0.633322,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_19": 0.64971,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_20": 0.63712,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_21": 0.725887,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_22": 0.673705,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_23": 0.675013,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_24": 0.671322,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_25": 0.090995,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_26": 0.087234,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_27": 0.081069,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_28": 0.08394,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_29": 0.085885,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_30": 0.085544,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_31": 0.08752,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_32": 0.094683,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_33": 0.119297,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_34": 0.120072,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_35": 0.139021,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_36": 0.099245,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_37": 0.082331,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_38": 0.080362,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_39": 0.100688,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_40": 0.089866,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_41": 0.076801,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_42": 0.076634,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_43": 0.08207,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_44": 0.087948,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_45": 0.079327,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_46": 0.080132,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_47": 0.114038,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_48": 0.083997,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_49": 0.082368,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_50": 0.083349,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_51": 0.090172,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_52": 0.079949,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_53": 0.08464,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_54": 0.081524,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_55": 0.088143,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_56": 0.08053,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_57": 0.07874,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_58": 0.081414,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_59": 0.084215,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_60": 0.081738,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_61": 0.081121,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_62": 0.087672,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_63": 0.083324,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_64": 0.083729,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_65": 0.086105,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_66": 0.084455,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_67": 0.07622,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_68": 0.077225,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_69": 0.079799,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_70": 0.08368,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_71": 0.07915,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_72": 0.082705,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_73": 0.722762,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_74": 0.086471,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_75": 0.082322,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_76": 0.745369,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_77": 0.084605,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_78": 0.080572,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_79": 0.69013,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_80": 0.094793,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_81": 0.086393,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_82": 0.085332,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_83": 0.692873,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_84": 0.669804,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_85": 0.649816,
+        "app.modules.decision_support.scores.x_fib4__mutmut_1": 0.785221,
+        "app.modules.decision_support.scores.x_fib4__mutmut_2": 0.722002,
+        "app.modules.decision_support.scores.x_fib4__mutmut_3": 0.280589,
+        "app.modules.decision_support.scores.x_fib4__mutmut_4": 0.765788,
+        "app.modules.decision_support.scores.x_fib4__mutmut_5": 0.732671,
+        "app.modules.decision_support.scores.x_fib4__mutmut_6": 0.115513,
+        "app.modules.decision_support.scores.x_fib4__mutmut_7": 0.098429,
+        "app.modules.decision_support.scores.x_fib4__mutmut_8": 0.111142,
+        "app.modules.decision_support.scores.x_fib4__mutmut_9": 0.105213,
+        "app.modules.decision_support.scores.x_fib4__mutmut_10": 0.864355,
+        "app.modules.decision_support.scores.x_fib4__mutmut_11": 0.107577,
+        "app.modules.decision_support.scores.x_fib4__mutmut_12": 0.796701,
+        "app.modules.decision_support.scores.x_fib4__mutmut_13": 0.101419,
+        "app.modules.decision_support.scores.x_fib4__mutmut_14": 1.139089,
+        "app.modules.decision_support.scores.x_fib4__mutmut_15": 0.868966,
+        "app.modules.decision_support.scores.x_fib4__mutmut_16": 0.798609,
+        "app.modules.decision_support.scores.x_fib4__mutmut_17": 0.844189,
+        "app.modules.decision_support.scores.x_fib4__mutmut_18": 1.001958,
+        "app.modules.decision_support.scores.x_fib4__mutmut_19": 0.08906,
+        "app.modules.decision_support.scores.x_fib4__mutmut_20": 0.086251,
+        "app.modules.decision_support.scores.x_fib4__mutmut_21": 0.122718,
+        "app.modules.decision_support.scores.x_fib4__mutmut_22": 0.086753,
+        "app.modules.decision_support.scores.x_fib4__mutmut_23": 0.084982,
+        "app.modules.decision_support.scores.x_fib4__mutmut_24": 0.098507,
+        "app.modules.decision_support.scores.x_fib4__mutmut_25": 0.105205,
+        "app.modules.decision_support.scores.x_fib4__mutmut_26": 0.107959,
+        "app.modules.decision_support.scores.x_fib4__mutmut_27": 0.091582,
+        "app.modules.decision_support.scores.x_fib4__mutmut_28": 0.093947,
+        "app.modules.decision_support.scores.x_fib4__mutmut_29": 0.100843,
+        "app.modules.decision_support.scores.x_fib4__mutmut_30": 0.095195,
+        "app.modules.decision_support.scores.x_fib4__mutmut_31": 0.093728,
+        "app.modules.decision_support.scores.x_fib4__mutmut_32": 0.722361,
+        "app.modules.decision_support.scores.x_fib4__mutmut_33": 0.805482,
+        "app.modules.decision_support.scores.x_fib4__mutmut_34": 0.859869,
+        "app.modules.decision_support.scores.x_fib4__mutmut_35": 0.102673,
+        "app.modules.decision_support.scores.x_fib4__mutmut_36": 0.895889,
+        "app.modules.decision_support.scores.x_fib4__mutmut_37": 0.171902,
+        "app.modules.decision_support.scores.x_fib4__mutmut_38": 0.795947,
+        "app.modules.decision_support.scores.x_fib4__mutmut_39": 0.803581,
+        "app.modules.decision_support.scores.x_fib4__mutmut_40": 0.094079,
+        "app.modules.decision_support.scores.x_fib4__mutmut_41": 0.085618,
+        "app.modules.decision_support.scores.x_fib4__mutmut_42": 0.083065,
+        "app.modules.decision_support.scores.x_fib4__mutmut_43": 0.087337,
+        "app.modules.decision_support.scores.x_fib4__mutmut_44": 0.088986,
+        "app.modules.decision_support.scores.x_fib4__mutmut_45": 0.09022,
+        "app.modules.decision_support.scores.x_fib4__mutmut_46": 0.823839,
+        "app.modules.decision_support.scores.x_fib4__mutmut_47": 0.091453,
+        "app.modules.decision_support.scores.x_fib4__mutmut_48": 0.099959,
+        "app.modules.decision_support.scores.x_fib4__mutmut_49": 0.099552,
+        "app.modules.decision_support.scores.x_fib4__mutmut_50": 0.092952,
+        "app.modules.decision_support.scores.x_fib4__mutmut_51": 0.710447,
+        "app.modules.decision_support.scores.x_fib4__mutmut_52": 0.691056,
+        "app.modules.decision_support.scores.x_fib4__mutmut_53": 0.743809,
+        "app.modules.decision_support.scores.x_fib4__mutmut_54": 0.760839,
+        "app.modules.decision_support.scores.x_fib4__mutmut_55": 0.711407,
+        "app.modules.decision_support.scores.x_fib4__mutmut_56": 0.756796,
+        "app.modules.decision_support.scores.x_fib4__mutmut_57": 0.96893,
+        "app.modules.decision_support.scores.x_fib4__mutmut_58": 0.804285,
+        "app.modules.decision_support.scores.x_fib4__mutmut_59": 0.747234,
+        "app.modules.decision_support.scores.x_fib4__mutmut_60": 0.706175,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_1": 0.115597,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_2": 0.099085,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_3": 0.190455,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_4": 0.203003,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_5": 0.316542,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_6": 1.552164,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_7": 0.378168,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_8": 0.283418,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_9": 0.829097,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_10": 0.40056,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_11": 0.379527,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_12": 4.549394,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_13": 3.434854,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_14": 1.795797,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_15": 5.157178,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_16": 0.248745,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_17": 0.238336,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_18": 0.326228,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_19": 0.242196,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_20": 0.384733,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_21": 0.304454,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_22": 0.221506,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_23": 0.552592,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_24": 0.491048,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_25": 0.141103,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_26": 7.086751,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_27": 1.772038,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_28": 1.375139,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_29": 0.118218,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_30": 0.12811,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_31": 0.08502,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_32": 0.088819,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_33": 2.022674,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_34": 1.305635,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_35": 0.087754,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_36": 0.081937,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_37": 0.097695,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_38": 0.08742,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_39": 0.099717,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_40": 0.093546,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_41": 0.09307,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_42": 0.098549,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_43": 0.098409,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_44": 0.087552,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_45": 1.372701,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_46": 0.128572,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_47": 0.11424,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_48": 0.088711,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_49": 1.245992,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_50": 0.091551,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_51": 0.092339,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_52": 0.084137,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_53": 0.088341,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_54": 0.085728,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_55": 0.081304,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_56": 0.086365,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_57": 0.078329,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_58": 0.081133,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_59": 0.082973,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_60": 0.084524,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_61": 0.085337,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_62": 0.078606,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_63": 0.082122,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_64": 0.079372,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_65": 0.077384,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_66": 0.086387,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_67": 0.081635,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_68": 0.078244,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_69": 1.403844,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_70": 0.089623,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_71": 0.084585,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_72": 0.086705,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_73": 0.089345,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_74": 1.4847,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_75": 0.161436,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_76": 1.453028,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_77": 0.099483,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_78": 0.098105,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_79": 0.092036,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_80": 2.982769,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_81": 0.118613,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_82": 2.724545,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_83": 0.376445,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_84": 0.163666,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_85": 1.437581,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_86": 0.093924,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_87": 1.389692,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_88": 0.082553,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_89": 0.077364,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_90": 0.085242,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_91": 0.078186,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_92": 0.077576,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_93": 0.090763,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_94": 0.098426,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_95": 0.09342,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_96": 0.081222,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_97": 0.079592,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_98": 0.084576,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_99": 0.082337,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_100": 0.077899,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_101": 0.078205,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_102": 0.078954,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_103": 0.076991,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_104": 0.08518,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_105": 0.083616,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_106": 0.081044,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_107": 0.079868,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_108": 0.089137,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_109": 0.113363,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_110": 0.113974,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_111": 0.103877,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_112": 0.120586,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_113": 0.146732,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_114": 0.110991,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_115": 1.417232,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_116": 0.103116,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_117": 0.108749,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_118": 0.15796,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_119": 0.088924,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_120": 0.106482,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_121": 0.090595,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_122": 0.154811,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_123": 0.170743,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_124": 0.133292,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_125": 0.273271,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_126": 0.124144,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_127": 0.098403,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_128": 0.086106,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_129": 0.086917,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_130": 0.085135,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_131": 0.089982,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_132": 0.091623,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_133": 0.090783,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_134": 0.117334,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_135": 0.085401,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_136": 0.125949,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_137": 0.110554,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_138": 0.110069,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_139": 0.102284,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_140": 1.389443,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_141": 0.103355,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_142": 0.102071,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_143": 0.082284,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_144": 1.20537,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_145": 1.938414,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_146": 4.508593,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_147": 1.56136,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_148": 1.323968,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_149": 1.327719,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_150": 1.274494,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_151": 1.38785,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_152": 1.328941,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_153": 1.420806,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_154": 1.275913,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_1": 0.080956,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_2": 0.080726,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_3": 0.079525,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_4": 0.083345,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_5": 0.087071,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_6": 0.083412,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_7": 0.08572,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_8": 0.086925,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_9": 0.09076,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_10": 0.084954,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_11": 0.081265,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_12": 0.081963,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_13": 0.085278,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_14": 0.080414,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_15": 0.081828,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_16": 0.078961,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_17": 0.083932,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_18": 0.081072,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_19": 0.078698,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_20": 0.790954,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_21": 0.31445,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_22": 1.420518,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_23": 0.082205,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_24": 0.087261,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_25": 0.087629,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_26": 0.352092,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_27": 0.390583,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_28": 0.441042,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_29": 0.088323,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_30": 0.080392,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_31": 0.078792,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_32": 0.079562,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_33": 0.081652,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_34": 0.084129,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_35": 0.391,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_36": 0.080764,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_37": 0.084435,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_38": 0.079145,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_39": 0.079313,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_40": 0.082366,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_41": 0.083387,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_42": 0.370074,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_43": 0.08766,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_44": 0.095418,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_45": 0.097738,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_46": 0.080925,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_47": 0.409285,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_48": 0.086195,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_49": 0.086682,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_50": 0.381484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_51": 0.128511,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_52": 0.502921,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_53": 0.088812,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_54": 0.086737,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_55": 0.09385,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_56": 0.383901,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_57": 0.346678,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_58": 0.356589,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_1": 0.376977,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_2": 0.394427,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_3": 0.373475,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_4": 0.384204,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_5": 0.398088,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_6": 0.404254,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_7": 0.437683,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_8": 0.0841,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_9": 0.087686,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_10": 0.088159,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_11": 0.082767,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_12": 0.08153,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_13": 0.080389,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_14": 0.376261,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_15": 0.389442,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_16": 0.0937,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_17": 0.100071,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_18": 0.441347,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_19": 0.366369,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_20": 0.369629,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_21": 0.357565,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_22": 0.396956,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_23": 0.390136,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_24": 0.360495,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_25": 0.396997,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_26": 0.089612,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_27": 0.089861,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_28": 0.084518,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_29": 0.094628,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_30": 0.087761,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_31": 0.089067,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_32": 0.08415,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_33": 0.079755,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_34": 0.087238,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_35": 0.084241,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_36": 0.088129,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_37": 0.085293,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_38": 0.384331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_39": 0.082176,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_40": 0.381406,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_41": 0.090033,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_42": 0.083701,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_43": 0.093353,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_44": 0.087594,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_45": 0.358113,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_46": 0.090882,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_47": 0.116354,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_48": 0.117737,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_49": 0.311809,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_50": 0.279529,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_51": 0.208522,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_52": 0.155236,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_53": 0.215994,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_54": 0.168551,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_55": 0.184597,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_56": 0.174358,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_57": 0.180013,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_58": 0.097206,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_59": 0.092272,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_60": 0.096302,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_61": 0.105437,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_62": 0.08477,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_63": 0.090141,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_64": 0.102222,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_65": 0.098839,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_66": 0.107516,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_67": 0.09766,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_68": 0.112718,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_69": 0.098633,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_70": 0.086704,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_71": 0.102318,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_72": 0.466085,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_73": 0.090017,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_74": 0.086865,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_75": 0.089417,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_76": 0.089548,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_77": 0.091571,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_78": 0.370104,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_79": 0.368551,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_80": 0.085434,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_81": 0.083881,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_82": 0.386947,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_83": 0.13036,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_84": 0.424997,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_85": 0.083689,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_86": 0.085318,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_87": 0.08184
+    },
+    "estimated_durations_by_key": {
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_1": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_2": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_3": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_4": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_5": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_6": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_7": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_8": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_9": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_10": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_11": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_12": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_13": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_14": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_15": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_16": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_17": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_18": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_19": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_20": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_21": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_22": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_23": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_24": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_25": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_26": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_27": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_28": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_29": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_30": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_31": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_32": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_33": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_34": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_35": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_36": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_37": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_38": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_39": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_40": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_41": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_42": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_43": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_44": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_45": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_46": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_47": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_48": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_49": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_50": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_51": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_52": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_53": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_54": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_55": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_56": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_57": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_58": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_59": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_60": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_61": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_62": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_63": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_64": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_65": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_66": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_67": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_68": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_69": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_70": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_71": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_72": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_73": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_74": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_75": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_76": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_77": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_78": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_79": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_80": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_81": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_82": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_83": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_84": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_85": 0.06658358301501721,
+        "app.modules.decision_support.scores.x_fib4__mutmut_1": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_2": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_3": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_4": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_5": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_6": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_7": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_8": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_9": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_10": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_11": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_12": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_13": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_14": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_15": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_16": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_17": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_18": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_19": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_20": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_21": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_22": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_23": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_24": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_25": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_26": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_27": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_28": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_29": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_30": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_31": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_32": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_33": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_34": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_35": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_36": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_37": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_38": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_39": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_40": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_41": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_42": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_43": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_44": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_45": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_46": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_47": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_48": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_49": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_50": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_51": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_52": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_53": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_54": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_55": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_56": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_57": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_58": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_59": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_fib4__mutmut_60": 0.07895020907744765,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_1": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_2": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_3": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_4": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_5": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_6": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_7": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_8": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_9": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_10": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_11": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_12": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_13": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_14": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_15": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_16": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_17": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_18": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_19": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_20": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_21": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_22": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_23": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_24": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_25": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_26": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_27": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_28": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_29": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_30": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_31": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_32": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_33": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_34": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_35": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_36": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_37": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_38": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_39": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_40": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_41": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_42": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_43": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_44": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_45": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_46": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_47": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_48": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_49": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_50": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_51": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_52": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_53": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_54": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_55": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_56": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_57": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_58": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_59": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_60": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_61": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_62": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_63": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_64": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_65": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_66": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_67": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_68": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_69": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_70": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_71": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_72": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_73": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_74": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_75": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_76": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_77": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_78": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_79": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_80": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_81": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_82": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_83": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_84": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_85": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_86": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_87": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_88": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_89": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_90": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_91": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_92": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_93": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_94": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_95": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_96": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_97": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_98": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_99": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_100": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_101": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_102": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_103": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_104": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_105": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_106": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_107": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_108": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_109": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_110": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_111": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_112": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_113": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_114": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_115": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_116": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_117": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_118": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_119": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_120": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_121": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_122": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_123": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_124": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_125": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_126": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_127": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_128": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_129": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_130": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_131": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_132": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_133": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_134": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_135": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_136": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_137": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_138": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_139": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_140": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_141": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_142": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_143": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_144": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_145": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_146": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_147": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_148": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_149": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_150": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_151": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_152": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_153": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_154": 0.11597525211982429,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_1": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_2": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_3": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_4": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_5": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_6": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_7": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_8": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_9": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_10": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_11": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_12": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_13": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_14": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_15": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_16": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_17": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_18": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_19": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_20": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_21": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_22": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_23": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_24": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_25": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_26": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_27": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_28": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_29": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_30": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_31": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_32": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_33": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_34": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_35": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_36": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_37": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_38": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_39": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_40": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_41": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_42": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_43": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_44": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_45": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_46": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_47": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_48": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_49": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_50": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_51": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_52": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_53": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_54": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_55": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_56": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_57": 2.137280497001484,
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_58": 2.137280497001484,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_1": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_2": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_3": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_4": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_5": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_6": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_7": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_8": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_9": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_10": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_11": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_12": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_13": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_14": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_15": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_16": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_17": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_18": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_19": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_20": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_21": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_22": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_23": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_24": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_25": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_26": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_27": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_28": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_29": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_30": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_31": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_32": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_33": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_34": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_35": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_36": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_37": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_38": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_39": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_40": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_41": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_42": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_43": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_44": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_45": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_46": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_47": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_48": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_49": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_50": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_51": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_52": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_53": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_54": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_55": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_56": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_57": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_58": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_59": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_60": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_61": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_62": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_63": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_64": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_65": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_66": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_67": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_68": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_69": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_70": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_71": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_72": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_73": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_74": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_75": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_76": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_77": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_78": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_79": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_80": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_81": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_82": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_83": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_84": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_85": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_86": 2.138001080020331,
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_87": 2.138001080020331
+    },
+    "source_span_by_key": {
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_1": [
+            50,
+            7,
+            50,
+            68
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_2": [
+            50,
+            11,
+            50,
+            17
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_3": [
+            50,
+            19,
+            50,
+            25
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_4": [
+            50,
+            19,
+            50,
+            25
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_5": [
+            50,
+            27,
+            50,
+            35
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_6": [
+            50,
+            27,
+            50,
+            35
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_7": [
+            50,
+            46,
+            50,
+            52
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_8": [
+            50,
+            54,
+            50,
+            61
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_9": [
+            50,
+            54,
+            50,
+            61
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_10": [
+            50,
+            63,
+            50,
+            67
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_11": [
+            50,
+            63,
+            50,
+            67
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_12": [
+            51,
+            14,
+            51,
+            116
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_13": [
+            51,
+            28,
+            51,
+            115
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_14": [
+            51,
+            28,
+            51,
+            115
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_15": [
+            51,
+            28,
+            51,
+            115
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_16": [
+            52,
+            25,
+            52,
+            30
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_17": [
+            52,
+            25,
+            52,
+            30
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_18": [
+            52,
+            39,
+            52,
+            58
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_19": [
+            52,
+            39,
+            52,
+            58
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_20": [
+            52,
+            81,
+            52,
+            86
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_21": [
+            52,
+            81,
+            52,
+            86
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_22": [
+            52,
+            95,
+            52,
+            108
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_23": [
+            52,
+            95,
+            52,
+            108
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_24": [
+            53,
+            8,
+            53,
+            33
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_25": [
+            54,
+            11,
+            54,
+            32
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_26": [
+            54,
+            17,
+            54,
+            26
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_27": [
+            54,
+            26,
+            54,
+            32
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_28": [
+            55,
+            18,
+            55,
+            112
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_29": [
+            55,
+            35,
+            55,
+            57
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_30": [
+            55,
+            35,
+            55,
+            57
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_31": [
+            55,
+            35,
+            55,
+            57
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_32": [
+            55,
+            35,
+            55,
+            57
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_33": [
+            55,
+            48,
+            55,
+            51
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_34": [
+            55,
+            53,
+            55,
+            56
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_35": [
+            56,
+            4,
+            56,
+            40
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_36": [
+            57,
+            4,
+            57,
+            74
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_37": [
+            57,
+            17,
+            57,
+            30
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_38": [
+            57,
+            32,
+            57,
+            59
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_39": [
+            57,
+            61,
+            57,
+            74
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_40": [
+            58,
+            4,
+            58,
+            30
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_41": [
+            58,
+            9,
+            58,
+            30
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_42": [
+            59,
+            4,
+            59,
+            61
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_43": [
+            59,
+            13,
+            59,
+            35
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_44": [
+            59,
+            13,
+            59,
+            35
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_45": [
+            59,
+            13,
+            59,
+            16
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_46": [
+            59,
+            32,
+            59,
+            35
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_47": [
+            59,
+            37,
+            59,
+            61
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_48": [
+            59,
+            37,
+            59,
+            61
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_49": [
+            59,
+            37,
+            59,
+            40
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_50": [
+            59,
+            58,
+            59,
+            61
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_51": [
+            60,
+            4,
+            65,
+            5
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_52": [
+            61,
+            8,
+            61,
+            16
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_53": [
+            61,
+            8,
+            61,
+            16
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_54": [
+            61,
+            22,
+            61,
+            33
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_55": [
+            61,
+            22,
+            61,
+            33
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_56": [
+            61,
+            35,
+            61,
+            42
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_57": [
+            61,
+            44,
+            61,
+            51
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_58": [
+            61,
+            44,
+            61,
+            51
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_59": [
+            61,
+            57,
+            61,
+            71
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_60": [
+            61,
+            57,
+            61,
+            71
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_61": [
+            61,
+            73,
+            61,
+            80
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_62": [
+            61,
+            82,
+            61,
+            90
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_63": [
+            61,
+            82,
+            61,
+            90
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_64": [
+            61,
+            96,
+            61,
+            111
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_65": [
+            61,
+            96,
+            61,
+            111
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_66": [
+            61,
+            113,
+            61,
+            120
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_67": [
+            62,
+            8,
+            62,
+            20
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_68": [
+            62,
+            8,
+            62,
+            20
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_69": [
+            62,
+            22,
+            62,
+            47
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_70": [
+            62,
+            22,
+            62,
+            47
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_71": [
+            62,
+            44,
+            62,
+            47
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_72": [
+            62,
+            49,
+            62,
+            68
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_73": [
+            62,
+            49,
+            62,
+            68
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_74": [
+            62,
+            70,
+            62,
+            100
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_75": [
+            62,
+            70,
+            62,
+            100
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_76": [
+            62,
+            70,
+            62,
+            77
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_77": [
+            62,
+            97,
+            62,
+            100
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_78": [
+            63,
+            8,
+            63,
+            22
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_79": [
+            63,
+            8,
+            63,
+            22
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_80": [
+            63,
+            24,
+            63,
+            49
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_81": [
+            63,
+            24,
+            63,
+            49
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_82": [
+            63,
+            24,
+            63,
+            27
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_83": [
+            63,
+            51,
+            63,
+            72
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_84": [
+            63,
+            51,
+            63,
+            72
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_85": [
+            63,
+            74,
+            63,
+            104
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_86": [
+            63,
+            74,
+            63,
+            104
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_87": [
+            63,
+            74,
+            63,
+            77
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_88": [
+            63,
+            97,
+            63,
+            104
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_89": [
+            64,
+            8,
+            64,
+            16
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_90": [
+            64,
+            8,
+            64,
+            16
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_91": [
+            64,
+            22,
+            64,
+            37
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_92": [
+            64,
+            22,
+            64,
+            37
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_93": [
+            64,
+            39,
+            64,
+            46
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_94": [
+            64,
+            48,
+            64,
+            58
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_95": [
+            64,
+            48,
+            64,
+            58
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_96": [
+            66,
+            4,
+            66,
+            60
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_97": [
+            66,
+            12,
+            66,
+            60
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_98": [
+            66,
+            16,
+            66,
+            24
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_99": [
+            66,
+            37,
+            66,
+            59
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_100": [
+            66,
+            37,
+            66,
+            59
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_101": [
+            66,
+            37,
+            66,
+            59
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_102": [
+            66,
+            37,
+            66,
+            59
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_103": [
+            67,
+            4,
+            67,
+            45
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_104": [
+            67,
+            11,
+            67,
+            45
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_105": [
+            67,
+            11,
+            67,
+            14
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_106": [
+            67,
+            17,
+            67,
+            45
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_107": [
+            67,
+            23,
+            67,
+            45
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_108": [
+            67,
+            32,
+            67,
+            44
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_109": [
+            68,
+            4,
+            68,
+            30
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_110": [
+            68,
+            10,
+            68,
+            30
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_111": [
+            68,
+            10,
+            68,
+            30
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_112": [
+            68,
+            10,
+            68,
+            30
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_113": [
+            68,
+            10,
+            68,
+            30
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_114": [
+            68,
+            16,
+            68,
+            26
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_115": [
+            68,
+            23,
+            68,
+            26
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_116": [
+            68,
+            28,
+            68,
+            29
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_117": [
+            70,
+            4,
+            70,
+            155
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_118": [
+            70,
+            15,
+            70,
+            155
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_119": [
+            70,
+            15,
+            70,
+            155
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_120": [
+            70,
+            15,
+            70,
+            26
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_121": [
+            70,
+            15,
+            70,
+            26
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_122": [
+            70,
+            33,
+            70,
+            37
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_123": [
+            70,
+            36,
+            70,
+            37
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_124": [
+            70,
+            43,
+            70,
+            155
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_125": [
+            70,
+            43,
+            70,
+            155
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_126": [
+            70,
+            43,
+            70,
+            69
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_127": [
+            70,
+            43,
+            70,
+            69
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_128": [
+            70,
+            76,
+            70,
+            82
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_129": [
+            70,
+            79,
+            70,
+            82
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_130": [
+            70,
+            88,
+            70,
+            155
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_131": [
+            70,
+            88,
+            70,
+            155
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_132": [
+            70,
+            88,
+            70,
+            117
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_133": [
+            70,
+            88,
+            70,
+            117
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_134": [
+            70,
+            124,
+            70,
+            129
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_135": [
+            70,
+            127,
+            70,
+            129
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_136": [
+            70,
+            135,
+            70,
+            155
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_137": [
+            70,
+            135,
+            70,
+            155
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_138": [
+            71,
+            11,
+            71,
+            139
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_139": [
+            71,
+            11,
+            71,
+            139
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_140": [
+            71,
+            11,
+            71,
+            139
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_141": [
+            71,
+            11,
+            71,
+            139
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_142": [
+            71,
+            11,
+            71,
+            139
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_143": [
+            71,
+            11,
+            71,
+            139
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_144": [
+            71,
+            73,
+            71,
+            130
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_145": [
+            71,
+            73,
+            71,
+            130
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_146": [
+            71,
+            73,
+            71,
+            91
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_147": [
+            71,
+            73,
+            71,
+            91
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_148": [
+            71,
+            73,
+            71,
+            91
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_149": [
+            71,
+            100,
+            71,
+            108
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_150": [
+            71,
+            104,
+            71,
+            108
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_151": [
+            71,
+            104,
+            71,
+            108
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_152": [
+            71,
+            114,
+            71,
+            130
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_153": [
+            71,
+            114,
+            71,
+            130
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_154": [
+            71,
+            114,
+            71,
+            130
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_1": [
+            85,
+            11,
+            85,
+            17
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_2": [
+            85,
+            19,
+            85,
+            25
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_3": [
+            85,
+            19,
+            85,
+            25
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_4": [
+            85,
+            27,
+            85,
+            35
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_5": [
+            85,
+            27,
+            85,
+            35
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_6": [
+            86,
+            14,
+            86,
+            84
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_7": [
+            86,
+            28,
+            86,
+            83
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_8": [
+            86,
+            28,
+            86,
+            83
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_9": [
+            86,
+            28,
+            86,
+            83
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_10": [
+            87,
+            10,
+            87,
+            15
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_11": [
+            87,
+            13,
+            87,
+            15
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_12": [
+            88,
+            14,
+            88,
+            78
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_13": [
+            88,
+            28,
+            88,
+            77
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_14": [
+            88,
+            28,
+            88,
+            77
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_15": [
+            88,
+            28,
+            88,
+            77
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_16": [
+            89,
+            7,
+            89,
+            40
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_17": [
+            89,
+            11,
+            89,
+            14
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_18": [
+            89,
+            14,
+            89,
+            34
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_19": [
+            89,
+            34,
+            89,
+            40
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_20": [
+            89,
+            38,
+            89,
+            40
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_21": [
+            90,
+            14,
+            90,
+            112
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_22": [
+            90,
+            28,
+            90,
+            111
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_23": [
+            90,
+            28,
+            90,
+            111
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_24": [
+            90,
+            28,
+            90,
+            111
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_25": [
+            91,
+            4,
+            91,
+            70
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_26": [
+            91,
+            19,
+            91,
+            70
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_27": [
+            91,
+            19,
+            91,
+            70
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_28": [
+            91,
+            20,
+            91,
+            23
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_29": [
+            91,
+            25,
+            91,
+            31
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_30": [
+            91,
+            26,
+            91,
+            31
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_31": [
+            91,
+            39,
+            91,
+            51
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_32": [
+            91,
+            43,
+            91,
+            51
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_33": [
+            91,
+            43,
+            91,
+            51
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_34": [
+            91,
+            58,
+            91,
+            61
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_35": [
+            91,
+            63,
+            91,
+            69
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_36": [
+            91,
+            64,
+            91,
+            69
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_37": [
+            92,
+            4,
+            92,
+            32
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_38": [
+            92,
+            8,
+            92,
+            32
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_39": [
+            93,
+            4,
+            93,
+            111
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_40": [
+            93,
+            11,
+            93,
+            111
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_41": [
+            93,
+            11,
+            93,
+            73
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_42": [
+            93,
+            11,
+            93,
+            57
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_43": [
+            93,
+            11,
+            93,
+            35
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_44": [
+            93,
+            11,
+            93,
+            14
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_45": [
+            93,
+            17,
+            93,
+            35
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_46": [
+            93,
+            17,
+            93,
+            26
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_47": [
+            93,
+            17,
+            93,
+            26
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_48": [
+            93,
+            17,
+            93,
+            26
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_49": [
+            93,
+            17,
+            93,
+            26
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_50": [
+            93,
+            24,
+            93,
+            25
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_51": [
+            93,
+            38,
+            93,
+            57
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_52": [
+            93,
+            38,
+            93,
+            47
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_53": [
+            93,
+            38,
+            93,
+            47
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_54": [
+            93,
+            38,
+            93,
+            47
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_55": [
+            93,
+            38,
+            93,
+            47
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_56": [
+            93,
+            45,
+            93,
+            46
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_57": [
+            93,
+            51,
+            93,
+            57
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_58": [
+            93,
+            52,
+            93,
+            57
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_59": [
+            93,
+            60,
+            93,
+            73
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_60": [
+            93,
+            60,
+            93,
+            66
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_61": [
+            93,
+            77,
+            93,
+            110
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_62": [
+            93,
+            77,
+            93,
+            110
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_63": [
+            93,
+            77,
+            93,
+            82
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_64": [
+            93,
+            89,
+            93,
+            101
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_65": [
+            93,
+            93,
+            93,
+            101
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_66": [
+            93,
+            93,
+            93,
+            101
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_67": [
+            93,
+            107,
+            93,
+            110
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_68": [
+            94,
+            4,
+            94,
+            24
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_69": [
+            94,
+            10,
+            94,
+            24
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_70": [
+            94,
+            10,
+            94,
+            24
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_71": [
+            94,
+            10,
+            94,
+            24
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_72": [
+            94,
+            10,
+            94,
+            24
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_73": [
+            94,
+            22,
+            94,
+            23
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_74": [
+            95,
+            4,
+            95,
+            72
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_75": [
+            95,
+            12,
+            95,
+            72
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_76": [
+            95,
+            62,
+            95,
+            71
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_77": [
+            96,
+            11,
+            96,
+            92
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_78": [
+            96,
+            11,
+            96,
+            92
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_79": [
+            96,
+            11,
+            96,
+            92
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_80": [
+            96,
+            11,
+            96,
+            92
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_81": [
+            96,
+            11,
+            96,
+            92
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_82": [
+            96,
+            11,
+            96,
+            92
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_83": [
+            96,
+            35,
+            96,
+            91
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_84": [
+            96,
+            35,
+            96,
+            91
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_85": [
+            96,
+            35,
+            96,
+            91
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_1": [
+            106,
+            10,
+            106,
+            15
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_2": [
+            106,
+            13,
+            106,
+            15
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_3": [
+            107,
+            14,
+            107,
+            51
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_4": [
+            107,
+            28,
+            107,
+            50
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_5": [
+            107,
+            28,
+            107,
+            50
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_6": [
+            107,
+            28,
+            107,
+            50
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_7": [
+            108,
+            7,
+            108,
+            46
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_8": [
+            108,
+            7,
+            108,
+            46
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_9": [
+            108,
+            7,
+            108,
+            46
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_10": [
+            108,
+            7,
+            108,
+            46
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_11": [
+            108,
+            7,
+            108,
+            46
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_12": [
+            108,
+            7,
+            108,
+            46
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_13": [
+            108,
+            46,
+            108,
+            51
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_14": [
+            108,
+            50,
+            108,
+            51
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_15": [
+            109,
+            14,
+            109,
+            76
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_16": [
+            109,
+            28,
+            109,
+            75
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_17": [
+            109,
+            28,
+            109,
+            75
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_18": [
+            109,
+            28,
+            109,
+            75
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_19": [
+            110,
+            4,
+            110,
+            79
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_20": [
+            110,
+            12,
+            110,
+            79
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_21": [
+            110,
+            12,
+            110,
+            79
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_22": [
+            110,
+            12,
+            110,
+            79
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_23": [
+            110,
+            12,
+            110,
+            79
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_24": [
+            110,
+            18,
+            110,
+            75
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_25": [
+            110,
+            19,
+            110,
+            32
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_26": [
+            110,
+            37,
+            110,
+            74
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_27": [
+            110,
+            56,
+            110,
+            74
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_28": [
+            110,
+            77,
+            110,
+            78
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_29": [
+            111,
+            4,
+            111,
+            36
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_30": [
+            111,
+            10,
+            111,
+            36
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_31": [
+            111,
+            10,
+            111,
+            36
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_32": [
+            111,
+            10,
+            111,
+            13
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_33": [
+            111,
+            20,
+            111,
+            26
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_34": [
+            111,
+            24,
+            111,
+            26
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_35": [
+            111,
+            32,
+            111,
+            36
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_36": [
+            112,
+            12,
+            112,
+            18
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_37": [
+            113,
+            8,
+            113,
+            69
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_38": [
+            114,
+            14,
+            114,
+            22
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_39": [
+            114,
+            18,
+            114,
+            22
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_40": [
+            115,
+            8,
+            115,
+            48
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_41": [
+            117,
+            8,
+            117,
+            66
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_42": [
+            117,
+            14,
+            117,
+            66
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_43": [
+            117,
+            14,
+            117,
+            66
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_44": [
+            118,
+            11,
+            118,
+            114
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_45": [
+            118,
+            11,
+            118,
+            114
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_46": [
+            118,
+            11,
+            118,
+            114
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_47": [
+            118,
+            11,
+            118,
+            114
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_48": [
+            118,
+            11,
+            118,
+            114
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_49": [
+            118,
+            11,
+            118,
+            114
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_50": [
+            118,
+            35,
+            118,
+            113
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_51": [
+            118,
+            35,
+            118,
+            48
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_52": [
+            118,
+            35,
+            118,
+            48
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_53": [
+            118,
+            35,
+            118,
+            48
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_54": [
+            118,
+            52,
+            118,
+            112
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_55": [
+            118,
+            52,
+            118,
+            112
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_56": [
+            118,
+            52,
+            118,
+            91
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_57": [
+            118,
+            52,
+            118,
+            91
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_58": [
+            118,
+            98,
+            118,
+            104
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_59": [
+            118,
+            102,
+            118,
+            104
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_60": [
+            118,
+            110,
+            118,
+            112
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_1": [
+            125,
+            82,
+            125,
+            87
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_2": [
+            126,
+            10,
+            126,
+            15
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_3": [
+            126,
+            13,
+            126,
+            15
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_4": [
+            127,
+            14,
+            127,
+            81
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_5": [
+            127,
+            28,
+            127,
+            80
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_6": [
+            127,
+            28,
+            127,
+            80
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_7": [
+            127,
+            28,
+            127,
+            80
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_8": [
+            128,
+            11,
+            128,
+            17
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_9": [
+            128,
+            19,
+            128,
+            25
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_10": [
+            128,
+            19,
+            128,
+            25
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_11": [
+            128,
+            27,
+            128,
+            35
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_12": [
+            128,
+            27,
+            128,
+            35
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_13": [
+            129,
+            14,
+            129,
+            60
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_14": [
+            129,
+            28,
+            129,
+            59
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_15": [
+            129,
+            28,
+            129,
+            59
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_16": [
+            129,
+            28,
+            129,
+            59
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_17": [
+            130,
+            7,
+            130,
+            37
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_18": [
+            130,
+            11,
+            130,
+            12
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_19": [
+            130,
+            12,
+            130,
+            31
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_20": [
+            130,
+            31,
+            130,
+            37
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_21": [
+            130,
+            35,
+            130,
+            37
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_22": [
+            131,
+            14,
+            131,
+            110
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_23": [
+            131,
+            28,
+            131,
+            109
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_24": [
+            131,
+            28,
+            131,
+            109
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_25": [
+            131,
+            28,
+            131,
+            109
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_26": [
+            132,
+            4,
+            132,
+            66
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_27": [
+            132,
+            13,
+            132,
+            66
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_28": [
+            132,
+            13,
+            132,
+            66
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_29": [
+            132,
+            13,
+            132,
+            17
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_30": [
+            132,
+            24,
+            132,
+            34
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_31": [
+            132,
+            28,
+            132,
+            34
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_32": [
+            132,
+            28,
+            132,
+            34
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_33": [
+            132,
+            40,
+            132,
+            66
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_34": [
+            132,
+            40,
+            132,
+            66
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_35": [
+            132,
+            40,
+            132,
+            44
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_36": [
+            132,
+            62,
+            132,
+            66
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_37": [
+            133,
+            22,
+            133,
+            32
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_38": [
+            134,
+            15,
+            134,
+            118
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_39": [
+            134,
+            15,
+            134,
+            118
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_40": [
+            134,
+            15,
+            134,
+            118
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_41": [
+            134,
+            15,
+            134,
+            118
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_42": [
+            134,
+            15,
+            134,
+            118
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_43": [
+            134,
+            15,
+            134,
+            118
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_44": [
+            134,
+            44,
+            134,
+            73
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_45": [
+            134,
+            44,
+            134,
+            73
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_46": [
+            134,
+            44,
+            134,
+            73
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_47": [
+            135,
+            4,
+            135,
+            21
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_48": [
+            135,
+            17,
+            135,
+            21
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_49": [
+            136,
+            4,
+            136,
+            105
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_50": [
+            136,
+            10,
+            136,
+            105
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_51": [
+            136,
+            10,
+            136,
+            105
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_52": [
+            136,
+            10,
+            136,
+            16
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_53": [
+            136,
+            10,
+            136,
+            16
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_54": [
+            136,
+            35,
+            136,
+            49
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_55": [
+            136,
+            55,
+            136,
+            105
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_56": [
+            136,
+            55,
+            136,
+            105
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_57": [
+            136,
+            55,
+            136,
+            65
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_58": [
+            136,
+            55,
+            136,
+            65
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_59": [
+            136,
+            84,
+            136,
+            91
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_60": [
+            136,
+            88,
+            136,
+            91
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_61": [
+            136,
+            97,
+            136,
+            105
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_62": [
+            136,
+            97,
+            136,
+            105
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_63": [
+            137,
+            7,
+            137,
+            35
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_64": [
+            137,
+            10,
+            137,
+            22
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_65": [
+            137,
+            14,
+            137,
+            22
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_66": [
+            137,
+            14,
+            137,
+            22
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_67": [
+            138,
+            8,
+            138,
+            103
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_68": [
+            138,
+            14,
+            138,
+            103
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_69": [
+            138,
+            14,
+            138,
+            103
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_70": [
+            138,
+            14,
+            138,
+            20
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_71": [
+            138,
+            14,
+            138,
+            20
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_72": [
+            138,
+            39,
+            138,
+            47
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_73": [
+            138,
+            43,
+            138,
+            47
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_74": [
+            138,
+            53,
+            138,
+            103
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_75": [
+            138,
+            53,
+            138,
+            103
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_76": [
+            138,
+            53,
+            138,
+            63
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_77": [
+            138,
+            53,
+            138,
+            63
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_78": [
+            138,
+            82,
+            138,
+            89
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_79": [
+            138,
+            86,
+            138,
+            89
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_80": [
+            138,
+            95,
+            138,
+            103
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_81": [
+            138,
+            95,
+            138,
+            103
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_82": [
+            139,
+            11,
+            139,
+            112
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_83": [
+            139,
+            11,
+            139,
+            112
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_84": [
+            139,
+            11,
+            139,
+            112
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_85": [
+            139,
+            11,
+            139,
+            112
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_86": [
+            139,
+            11,
+            139,
+            112
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_87": [
+            139,
+            11,
+            139,
+            112
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_1": [
+            149,
+            4,
+            149,
+            12
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_2": [
+            150,
+            21,
+            150,
+            27
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_3": [
+            151,
+            8,
+            151,
+            25
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_4": [
+            152,
+            8,
+            152,
+            133
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_5": [
+            152,
+            14,
+            152,
+            133
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_6": [
+            152,
+            14,
+            152,
+            133
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_7": [
+            152,
+            14,
+            152,
+            36
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_8": [
+            152,
+            14,
+            152,
+            36
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_9": [
+            152,
+            41,
+            152,
+            47
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_10": [
+            152,
+            44,
+            152,
+            47
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_11": [
+            152,
+            53,
+            152,
+            133
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_12": [
+            152,
+            53,
+            152,
+            133
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_13": [
+            152,
+            53,
+            152,
+            84
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_14": [
+            152,
+            53,
+            152,
+            84
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_15": [
+            152,
+            89,
+            152,
+            95
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_16": [
+            152,
+            92,
+            152,
+            95
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_17": [
+            152,
+            101,
+            152,
+            133
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_18": [
+            152,
+            101,
+            152,
+            133
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_19": [
+            153,
+            8,
+            153,
+            62
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_20": [
+            153,
+            19,
+            153,
+            61
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_21": [
+            153,
+            19,
+            153,
+            61
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_22": [
+            153,
+            19,
+            153,
+            61
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_23": [
+            153,
+            19,
+            153,
+            61
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_24": [
+            153,
+            19,
+            153,
+            61
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_25": [
+            153,
+            19,
+            153,
+            61
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_26": [
+            153,
+            39,
+            153,
+            60
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_27": [
+            153,
+            39,
+            153,
+            60
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_28": [
+            153,
+            39,
+            153,
+            60
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_29": [
+            154,
+            29,
+            154,
+            35
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_30": [
+            155,
+            8,
+            155,
+            33
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_31": [
+            156,
+            8,
+            156,
+            147
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_32": [
+            156,
+            14,
+            156,
+            147
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_33": [
+            156,
+            14,
+            156,
+            147
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_34": [
+            156,
+            14,
+            156,
+            41
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_35": [
+            156,
+            14,
+            156,
+            41
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_36": [
+            156,
+            14,
+            156,
+            41
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_37": [
+            156,
+            46,
+            156,
+            52
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_38": [
+            156,
+            49,
+            156,
+            52
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_39": [
+            156,
+            58,
+            156,
+            147
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_40": [
+            156,
+            58,
+            156,
+            147
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_41": [
+            156,
+            58,
+            156,
+            93
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_42": [
+            156,
+            58,
+            156,
+            93
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_43": [
+            156,
+            58,
+            156,
+            93
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_44": [
+            156,
+            98,
+            156,
+            104
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_45": [
+            156,
+            101,
+            156,
+            104
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_46": [
+            156,
+            110,
+            156,
+            147
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_47": [
+            156,
+            110,
+            156,
+            147
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_48": [
+            156,
+            110,
+            156,
+            147
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_49": [
+            157,
+            8,
+            157,
+            79
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_50": [
+            157,
+            19,
+            157,
+            78
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_51": [
+            157,
+            19,
+            157,
+            78
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_52": [
+            157,
+            19,
+            157,
+            78
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_53": [
+            157,
+            19,
+            157,
+            78
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_54": [
+            157,
+            19,
+            157,
+            78
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_55": [
+            157,
+            19,
+            157,
+            78
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_56": [
+            157,
+            39,
+            157,
+            77
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_57": [
+            157,
+            39,
+            157,
+            77
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_58": [
+            157,
+            39,
+            157,
+            77
+        ]
+    },
+    "removed_span_by_key": {
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_24": [
+            53,
+            17,
+            53,
+            33
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_28": [
+            55,
+            32,
+            55,
+            111
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_35": [
+            56,
+            22,
+            56,
+            40
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_36": [
+            57,
+            17,
+            57,
+            74
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_40": [
+            58,
+            9,
+            58,
+            30
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_42": [
+            59,
+            13,
+            59,
+            61
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_51": [
+            60,
+            8,
+            65,
+            5
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_96": [
+            66,
+            12,
+            66,
+            60
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_97": [
+            66,
+            16,
+            66,
+            59
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_103": [
+            67,
+            11,
+            67,
+            45
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_107": [
+            67,
+            32,
+            67,
+            44
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_109": [
+            68,
+            10,
+            68,
+            30
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_110": [
+            68,
+            16,
+            68,
+            26
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_112": [
+            68,
+            16,
+            68,
+            26
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_117": [
+            70,
+            15,
+            70,
+            155
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_140": [
+            71,
+            38,
+            71,
+            138
+        ],
+        "app.modules.decision_support.scores.x_pce_10y_ascvd__mutmut_143": [
+            71,
+            38,
+            71,
+            138
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_25": [
+            91,
+            19,
+            91,
+            70
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_37": [
+            92,
+            8,
+            92,
+            32
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_39": [
+            93,
+            11,
+            93,
+            111
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_68": [
+            94,
+            10,
+            94,
+            24
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_74": [
+            95,
+            12,
+            95,
+            72
+        ],
+        "app.modules.decision_support.scores.x_egfr_ckd_epi_2021__mutmut_75": [
+            95,
+            17,
+            95,
+            71
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_19": [
+            110,
+            12,
+            110,
+            79
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_20": [
+            110,
+            18,
+            110,
+            75
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_22": [
+            110,
+            18,
+            110,
+            75
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_29": [
+            111,
+            10,
+            111,
+            36
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_37": [
+            113,
+            14,
+            113,
+            69
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_40": [
+            115,
+            14,
+            115,
+            48
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_46": [
+            118,
+            35,
+            118,
+            113
+        ],
+        "app.modules.decision_support.scores.x_fib4__mutmut_49": [
+            118,
+            35,
+            118,
+            113
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_26": [
+            132,
+            13,
+            132,
+            66
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_40": [
+            134,
+            75,
+            134,
+            117
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_43": [
+            134,
+            75,
+            134,
+            117
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_49": [
+            136,
+            10,
+            136,
+            105
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_67": [
+            138,
+            14,
+            138,
+            103
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_83": [
+            139,
+            40,
+            139,
+            73
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_84": [
+            139,
+            75,
+            139,
+            111
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_86": [
+            139,
+            40,
+            139,
+            73
+        ],
+        "app.modules.decision_support.scores.x_who_anaemia__mutmut_87": [
+            139,
+            75,
+            139,
+            111
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_1": [
+            149,
+            10,
+            149,
+            12
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_4": [
+            152,
+            14,
+            152,
+            133
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_19": [
+            153,
+            19,
+            153,
+            61
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_31": [
+            156,
+            14,
+            156,
+            147
+        ],
+        "app.modules.decision_support.scores.x_glycaemic_status__mutmut_49": [
+            157,
+            19,
+            157,
+            78
+        ]
+    }
+}
