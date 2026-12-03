@@ -104,7 +104,7 @@ def test_doctor_can_archive_an_unrestricted_record(client, doctor):
     r = client.patch("/patients/P001/records/REC-001/status", headers=doctor, json={"status": "ARCHIVED"})
     assert r.status_code == 200 and r.json()["status"] == "ARCHIVED"
 
-
+ 
 # --- Settings validation (app/core/config.py) ----------------------------------------------------
 def test_short_jwt_secret_is_refused():
     with pytest.raises(ValidationError, match="at least 32 characters"):
