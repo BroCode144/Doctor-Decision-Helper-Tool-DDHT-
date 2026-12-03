@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Coverage for app/modules/doctors/councils.py: 100%</title>
+    <link rel="icon" sizes="32x32" href="favicon_32_cb_c827f16f.png">
+    <link rel="stylesheet" href="style_cb_4667309f.css" type="text/css">
+    <script src="coverage_html_cb_54cfdca1.js" defer></script>
+</head>
+<body class="pyfile">
+<header>
+    <div class="content">
+        <h1>
+            <span class="text">Coverage for </span><b>app<span class="sep">/</span>modules<span class="sep">/</span>doctors<span class="sep">/</span>councils.py</b>:
+            <span class="pc_cov">100%</span>
+        </h1>
+        <aside id="help_panel_wrapper">
+            <input id="help_panel_state" type="checkbox">
+            <label for="help_panel_state">
+                <img id="keyboard_icon" src="keybd_closed_cb_900cfef5.png" alt="Show/hide keyboard shortcuts">
+            </label>
+            <div id="help_panel">
+                <p class="legend">Shortcuts on this page</p>
+                <div class="keyhelp">
+                    <p>
+                        <kbd>r</kbd>
+                        <kbd>m</kbd>
+                        <kbd>x</kbd>
+                        &nbsp; toggle line displays
+                    </p>
+                    <p>
+                        <kbd>j</kbd>
+                        <kbd>k</kbd>
+                        &nbsp; next/prev highlighted chunk
+                    </p>
+                    <p>
+                        <kbd>0</kbd> &nbsp; (zero) top of page
+                    </p>
+                    <p>
+                        <kbd>1</kbd> &nbsp; (one) first highlighted chunk
+                    </p>
+                    <p>
+                        <kbd>[</kbd>
+                        <kbd>]</kbd>
+                        &nbsp; prev/next file
+                    </p>
+                    <p>
+                        <kbd>u</kbd> &nbsp; up to the index
+                    </p>
+                    <p>
+                        <kbd>?</kbd> &nbsp; show/hide this help
+                    </p>
+                </div>
+            </div>
+        </aside>
+        <h2>
+            <span class="text">6 statements &nbsp;</span>
+            <button type="button" class="run button_toggle_run" value="run" data-shortcut="r" title="Toggle lines run">6<span class="text"> run</span></button>
+            <button type="button" class="mis show_mis button_toggle_mis" value="mis" data-shortcut="m" title="Toggle lines missing">0<span class="text"> missing</span></button>
+            <button type="button" class="exc show_exc button_toggle_exc" value="exc" data-shortcut="x" title="Toggle lines excluded">0<span class="text"> excluded</span></button>
+        </h2>
+        <p class="text">
+            <a id="prevFileLink" class="nav" href="z_919cac1a79a55798_service_py.html">&#xab; prev</a> &nbsp; &nbsp;
+            <a id="indexLink" class="nav" href="index.html">&Hat; index</a> &nbsp; &nbsp;
+            <a id="nextFileLink" class="nav" href="z_3a18d4d4bd755c38_doctor_documents_py.html">&#xbb; next</a>
+            &nbsp; &nbsp; &nbsp;
+            <a class="nav" href="https://coverage.readthedocs.io/en/7.17.5">coverage.py v7.17.5</a>,
+            created at 2026-12-03 20:41 +0530
+        </p>
+        <aside class="hidden">
+            <button type="button" class="button_next_chunk" data-shortcut="j"></button>
+            <button type="button" class="button_prev_chunk" data-shortcut="k"></button>
+            <button type="button" class="button_top_of_page" data-shortcut="0"></button>
+            <button type="button" class="button_first_chunk" data-shortcut="1"></button>
+            <button type="button" class="button_prev_file" data-shortcut="["></button>
+            <button type="button" class="button_next_file" data-shortcut="]"></button>
+            <button type="button" class="button_to_index" data-shortcut="u"></button>
+            <button type="button" class="button_show_hide_help" data-shortcut="?"></button>
+        </aside>
+    </div>
+</header>
+<main id="source">
+    <p class="pln"><span class="n"><a id="t1" href="#t1">1</a></span><span class="t"><span class="str">&quot;&quot;&quot;Medical councils a doctor can be registered with (NMC + State Medical Councils).</span>&nbsp;</span><span class="r"></span></p>
+    <p class="pln"><span class="n"><a id="t2" href="#t2">2</a></span><span class="t">&nbsp;</span><span class="r"></span></p>
+    <p class="pln"><span class="n"><a id="t3" href="#t3">3</a></span><span class="t"><span class="str">`match` = words that should appear on that council&#x27;s registration certificate (used by the document check).</span>&nbsp;</span><span class="r"></span></p>
+    <p class="pln"><span class="n"><a id="t4" href="#t4">4</a></span><span class="t"><span class="str">&quot;&quot;&quot;</span>&nbsp;</span><span class="r"></span></p>
+    <p class="pln"><span class="n"><a id="t5" href="#t5">5</a></span><span class="t">&nbsp;</span><span class="r"></span></p>
+    <p class="run"><span class="n"><a id="t6" href="#t6">6</a></span><span class="t"><span class="nam">NMC_REGISTER_URL</span> <span class="op">=</span> <span class="str">&quot;https://www.nmc.org.in/?p=191&quot;</span>  <span class="com"># NMC Indian Medical Register search (manual check by the admin)</span>&nbsp;</span><span class="r"></span></p>
+    <p class="pln"><span class="n"><a id="t7" href="#t7">7</a></span><span class="t">&nbsp;</span><span class="r"></span></p>
+    <p class="run"><span class="n"><a id="t8" href="#t8">8</a></span><span class="t"><span class="nam">COUNCILS</span> <span class="op">=</span> <span class="op">{</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t9" href="#t9">9</a></span><span class="t">    <span class="str">&quot;NMC&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;National Medical Commission (Indian Medical Register)&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;national medical commission&quot;</span><span class="op">,</span> <span class="str">&quot;medical council of india&quot;</span><span class="op">,</span> <span class="str">&quot;indian medical register&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t10" href="#t10">10</a></span><span class="t">    <span class="str">&quot;AP&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Andhra Pradesh Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;andhra pradesh&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t11" href="#t11">11</a></span><span class="t">    <span class="str">&quot;AR&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Arunachal Pradesh Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;arunachal&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t12" href="#t12">12</a></span><span class="t">    <span class="str">&quot;AS&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Assam Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;assam&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t13" href="#t13">13</a></span><span class="t">    <span class="str">&quot;BR&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Bihar Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;bihar&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t14" href="#t14">14</a></span><span class="t">    <span class="str">&quot;CG&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Chhattisgarh Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;chhattisgarh&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t15" href="#t15">15</a></span><span class="t">    <span class="str">&quot;DL&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Delhi Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;delhi&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t16" href="#t16">16</a></span><span class="t">    <span class="str">&quot;GA&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Goa Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;goa&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t17" href="#t17">17</a></span><span class="t">    <span class="str">&quot;GJ&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Gujarat Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;gujarat&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t18" href="#t18">18</a></span><span class="t">    <span class="str">&quot;HR&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Haryana Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;haryana&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t19" href="#t19">19</a></span><span class="t">    <span class="str">&quot;HP&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Himachal Pradesh Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;himachal&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t20" href="#t20">20</a></span><span class="t">    <span class="str">&quot;JK&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Jammu &amp; Kashmir Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;jammu&quot;</span><span class="op">,</span> <span class="str">&quot;kashmir&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t21" href="#t21">21</a></span><span class="t">    <span class="str">&quot;JH&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Jharkhand Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;jharkhand&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t22" href="#t22">22</a></span><span class="t">    <span class="str">&quot;KA&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Karnataka Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;karnataka&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t23" href="#t23">23</a></span><span class="t">    <span class="str">&quot;KL&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Travancore-Cochin Medical Council (Kerala)&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;travancore&quot;</span><span class="op">,</span> <span class="str">&quot;kerala&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t24" href="#t24">24</a></span><span class="t">    <span class="str">&quot;MP&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Madhya Pradesh Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;madhya pradesh&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t25" href="#t25">25</a></span><span class="t">    <span class="str">&quot;MH&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Maharashtra Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;maharashtra&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t26" href="#t26">26</a></span><span class="t">    <span class="str">&quot;MN&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Manipur Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;manipur&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t27" href="#t27">27</a></span><span class="t">    <span class="str">&quot;ML&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Meghalaya Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;meghalaya&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t28" href="#t28">28</a></span><span class="t">    <span class="str">&quot;MZ&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Mizoram Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;mizoram&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t29" href="#t29">29</a></span><span class="t">    <span class="str">&quot;NL&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Nagaland Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;nagaland&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t30" href="#t30">30</a></span><span class="t">    <span class="str">&quot;OD&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Odisha Council of Medical Registration&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;odisha&quot;</span><span class="op">,</span> <span class="str">&quot;orissa&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t31" href="#t31">31</a></span><span class="t">    <span class="str">&quot;PB&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Punjab Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;punjab&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t32" href="#t32">32</a></span><span class="t">    <span class="str">&quot;RJ&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Rajasthan Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;rajasthan&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t33" href="#t33">33</a></span><span class="t">    <span class="str">&quot;SK&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Sikkim Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;sikkim&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t34" href="#t34">34</a></span><span class="t">    <span class="str">&quot;TN&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Tamil Nadu Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;tamil nadu&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t35" href="#t35">35</a></span><span class="t">    <span class="str">&quot;TS&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Telangana State Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;telangana&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t36" href="#t36">36</a></span><span class="t">    <span class="str">&quot;TR&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Tripura State Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;tripura&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t37" href="#t37">37</a></span><span class="t">    <span class="str">&quot;UP&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Uttar Pradesh Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;uttar pradesh&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t38" href="#t38">38</a></span><span class="t">    <span class="str">&quot;UK&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;Uttarakhand Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;uttarakhand&quot;</span><span class="op">,</span> <span class="str">&quot;uttaranchal&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t39" href="#t39">39</a></span><span class="t">    <span class="str">&quot;WB&quot;</span><span class="op">:</span> <span class="op">(</span><span class="str">&quot;West Bengal Medical Council&quot;</span><span class="op">,</span> <span class="op">[</span><span class="str">&quot;west bengal&quot;</span><span class="op">]</span><span class="op">)</span><span class="op">,</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run run2"><span class="n"><a id="t40" href="#t40">40</a></span><span class="t"><span class="op">}</span>&nbsp;</span><span class="r"></span></p>
+    <p class="pln"><span class="n"><a id="t41" href="#t41">41</a></span><span class="t">&nbsp;</span><span class="r"></span></p>
+    <p class="pln"><span class="n"><a id="t42" href="#t42">42</a></span><span class="t">&nbsp;</span><span class="r"></span></p>
+    <p class="run"><span class="n"><a id="t43" href="#t43">43</a></span><span class="t"><span class="key">def</span> <span class="nam">options</span><span class="op">(</span><span class="op">)</span> <span class="op">-&gt;</span> <span class="nam">list</span><span class="op">[</span><span class="nam">dict</span><span class="op">]</span><span class="op">:</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run"><span class="n"><a id="t44" href="#t44">44</a></span><span class="t">    <span class="key">return</span> <span class="op">[</span><span class="op">{</span><span class="str">&quot;value&quot;</span><span class="op">:</span> <span class="nam">k</span><span class="op">,</span> <span class="str">&quot;label&quot;</span><span class="op">:</span> <span class="nam">v</span><span class="op">[</span><span class="num">0</span><span class="op">]</span><span class="op">}</span> <span class="key">for</span> <span class="nam">k</span><span class="op">,</span> <span class="nam">v</span> <span class="key">in</span> <span class="nam">COUNCILS</span><span class="op">.</span><span class="nam">items</span><span class="op">(</span><span class="op">)</span><span class="op">]</span>&nbsp;</span><span class="r"></span></p>
+    <p class="pln"><span class="n"><a id="t45" href="#t45">45</a></span><span class="t">&nbsp;</span><span class="r"></span></p>
+    <p class="pln"><span class="n"><a id="t46" href="#t46">46</a></span><span class="t">&nbsp;</span><span class="r"></span></p>
+    <p class="run"><span class="n"><a id="t47" href="#t47">47</a></span><span class="t"><span class="key">def</span> <span class="nam">name</span><span class="op">(</span><span class="nam">code</span><span class="op">:</span> <span class="nam">str</span><span class="op">)</span> <span class="op">-&gt;</span> <span class="nam">str</span><span class="op">:</span>&nbsp;</span><span class="r"></span></p>
+    <p class="run"><span class="n"><a id="t48" href="#t48">48</a></span><span class="t">    <span class="key">return</span> <span class="nam">COUNCILS</span><span class="op">.</span><span class="nam">get</span><span class="op">(</span><span class="nam">code</span><span class="op">,</span> <span class="op">(</span><span class="nam">code</span><span class="op">,</span> <span class="op">[</span><span class="op">]</span><span class="op">)</span><span class="op">)</span><span class="op">[</span><span class="num">0</span><span class="op">]</span>&nbsp;</span><span class="r"></span></p>
+</main>
+<footer>
+    <div class="content">
+        <p>
+            <a class="nav" href="z_919cac1a79a55798_service_py.html">&#xab; prev</a> &nbsp; &nbsp;
+            <a class="nav" href="index.html">&Hat; index</a> &nbsp; &nbsp;
+            <a class="nav" href="z_3a18d4d4bd755c38_doctor_documents_py.html">&#xbb; next</a>
+            &nbsp; &nbsp; &nbsp;
+            <a class="nav" href="https://coverage.readthedocs.io/en/7.17.5">coverage.py v7.17.5</a>,
+            created at 2026-12-03 20:41 +0530
+        </p>
+    </div>
+</footer>
+</body>
+</html>
