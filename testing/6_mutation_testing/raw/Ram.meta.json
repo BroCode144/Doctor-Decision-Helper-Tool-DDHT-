@@ -1,0 +1,3159 @@
+{
+    "exit_code_by_key": {
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_1": 1,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_2": 1,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_3": 1,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_4": 1,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_5": 1,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_6": 1,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_7": 1,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_8": 1,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_9": 1,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_10": 1,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_11": 1,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_12": 1,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_13": 1,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_14": 1,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_15": 1,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_16": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_1": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_2": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_3": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_4": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_5": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_6": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_7": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_8": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_9": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_10": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_11": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_12": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_13": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_14": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_15": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_16": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_17": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_18": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_19": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_20": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_21": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_22": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_23": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_24": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_25": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_26": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_27": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_28": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_29": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_30": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_31": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_32": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_33": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_34": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_35": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_36": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_37": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_38": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_39": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_40": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_41": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_42": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_43": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_44": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_45": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_46": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_47": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_48": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_49": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_50": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_51": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_52": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_53": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_54": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_55": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_56": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_57": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_58": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_59": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_60": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_61": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_62": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_63": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_64": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_65": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_66": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_67": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_68": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_69": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_70": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_71": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_72": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_73": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_74": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_75": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_76": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_77": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_78": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_79": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_80": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_81": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_82": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_83": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_84": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_85": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_86": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_87": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_88": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_89": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_90": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_91": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_92": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_93": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_94": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_95": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_96": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_97": 1,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_98": 1,
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_1": 1,
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_2": 1,
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_3": 1,
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_4": 1,
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_5": 1,
+        "app.shared.access_control.x_denied_error__mutmut_1": 1,
+        "app.shared.access_control.x_denied_error__mutmut_2": 0,
+        "app.shared.access_control.x_denied_error__mutmut_3": 1,
+        "app.shared.access_control.x_denied_error__mutmut_4": 1,
+        "app.shared.access_control.x_denied_error__mutmut_5": 1,
+        "app.shared.access_control.x_denied_error__mutmut_6": 1,
+        "app.shared.access_control.x_denied_error__mutmut_7": 1,
+        "app.shared.access_control.x_denied_error__mutmut_8": 1,
+        "app.shared.access_control.x_denied_error__mutmut_9": 1,
+        "app.shared.access_control.x_denied_error__mutmut_10": 1,
+        "app.shared.access_control.x_denied_error__mutmut_11": 1,
+        "app.shared.access_control.x_denied_error__mutmut_12": 0,
+        "app.shared.access_control.x_denied_error__mutmut_13": 0,
+        "app.shared.access_control.x_denied_error__mutmut_14": 1,
+        "app.shared.access_control.x_denied_error__mutmut_15": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_1": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_2": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_3": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_4": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_5": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_6": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_7": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_8": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_9": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_10": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_11": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_12": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_13": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_14": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_15": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_16": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_17": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_18": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_19": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_20": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_21": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_22": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_23": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_24": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_25": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_26": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_27": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_28": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_29": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_30": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_31": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_32": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_33": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_34": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_35": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_36": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_37": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_38": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_39": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_40": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_41": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_42": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_43": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_44": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_45": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_46": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_47": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_48": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_49": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_50": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_51": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_52": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_53": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_54": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_55": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_56": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_57": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_58": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_59": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_60": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_61": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_62": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_63": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_64": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_65": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_66": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_67": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_68": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_69": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_70": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_71": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_72": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_73": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_74": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_75": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_76": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_77": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_78": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_79": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_80": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_81": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_82": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_83": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_84": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_85": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_86": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_87": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_88": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_89": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_90": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_91": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_92": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_93": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_94": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_95": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_96": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_97": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_98": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_99": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_100": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_101": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_102": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_103": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_104": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_105": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_106": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_107": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_108": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_109": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_110": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_111": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_112": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_113": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_114": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_115": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_116": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_117": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_118": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_119": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_120": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_121": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_122": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_123": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_124": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_125": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_126": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_127": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_128": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_129": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_130": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_131": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_132": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_133": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_134": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_135": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_136": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_137": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_138": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_139": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_140": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_141": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_142": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_143": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_144": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_145": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_146": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_147": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_148": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_149": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_150": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_151": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_152": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_153": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_154": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_155": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_156": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_157": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_158": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_159": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_160": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_161": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_162": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_163": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_164": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_165": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_166": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_167": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_168": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_169": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_170": 1,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_171": 1,
+        "app.shared.access_control.x__existing__mutmut_1": 0,
+        "app.shared.access_control.x__existing__mutmut_2": 0,
+        "app.shared.access_control.x__existing__mutmut_3": 1,
+        "app.shared.access_control.x__existing__mutmut_4": 0,
+        "app.shared.access_control.x__existing__mutmut_5": 1,
+        "app.shared.access_control.x__existing__mutmut_6": 1,
+        "app.shared.access_control.x__existing__mutmut_7": 0
+    },
+    "hash_by_function_name": {
+        "x\u01c1AccessDecision\u01c1as_dict": "04e34c0f5465",
+        "x_check_doctor_patient_access": "b3b6558356fc",
+        "x\u01c1AuthorizedPatientContext\u01c1__post_init__": "70ea0d082b25",
+        "x_denied_error": "c2a54d87f37d",
+        "x_resolve_patient_context": "51e5cc5f11bc",
+        "x__existing": "4c9349cfb13e"
+    },
+    "type_check_error_by_key": {},
+    "durations_by_key": {
+        "app.shared.access_control.x__existing__mutmut_1": 5.066315,
+        "app.shared.access_control.x__existing__mutmut_2": 5.174997,
+        "app.shared.access_control.x__existing__mutmut_3": 0.633449,
+        "app.shared.access_control.x__existing__mutmut_4": 5.386488,
+        "app.shared.access_control.x__existing__mutmut_5": 0.663517,
+        "app.shared.access_control.x__existing__mutmut_6": 0.641259,
+        "app.shared.access_control.x__existing__mutmut_7": 5.472598,
+        "app.shared.access_control.x_denied_error__mutmut_1": 0.607988,
+        "app.shared.access_control.x_denied_error__mutmut_2": 6.681197,
+        "app.shared.access_control.x_denied_error__mutmut_3": 0.660586,
+        "app.shared.access_control.x_denied_error__mutmut_4": 0.63032,
+        "app.shared.access_control.x_denied_error__mutmut_5": 4.571014,
+        "app.shared.access_control.x_denied_error__mutmut_6": 0.702701,
+        "app.shared.access_control.x_denied_error__mutmut_7": 0.795528,
+        "app.shared.access_control.x_denied_error__mutmut_8": 0.776524,
+        "app.shared.access_control.x_denied_error__mutmut_9": 0.60596,
+        "app.shared.access_control.x_denied_error__mutmut_10": 4.587699,
+        "app.shared.access_control.x_denied_error__mutmut_11": 0.657023,
+        "app.shared.access_control.x_denied_error__mutmut_12": 7.358001,
+        "app.shared.access_control.x_denied_error__mutmut_13": 7.622582,
+        "app.shared.access_control.x_denied_error__mutmut_14": 0.693308,
+        "app.shared.access_control.x_denied_error__mutmut_15": 0.799337,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_1": 5.211368,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_2": 5.392545,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_3": 5.47098,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_4": 11.849911,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_5": 5.350687,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_6": 5.631276,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_7": 6.066179,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_8": 7.977884,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_9": 5.881428,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_10": 7.749317,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_11": 7.181488,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_12": 6.06098,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_13": 6.370221,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_14": 7.908732,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_15": 6.269504,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_16": 7.911579,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_1": 0.795941,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_2": 0.678311,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_3": 0.674027,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_4": 0.728473,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_5": 0.696776,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_6": 0.682904,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_7": 0.834614,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_8": 0.660207,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_9": 0.678627,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_10": 0.760832,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_11": 0.782999,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_12": 0.770558,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_13": 0.760928,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_14": 0.733214,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_15": 0.786474,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_16": 0.82146,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_17": 0.76989,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_18": 0.727925,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_19": 0.717343,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_20": 0.776835,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_21": 0.731905,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_22": 0.687559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_23": 0.715876,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_24": 0.721689,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_25": 0.778593,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_26": 0.803144,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_27": 0.855895,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_28": 1.126798,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_29": 1.032385,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_30": 0.774542,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_31": 1.08489,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_32": 0.752927,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_33": 0.769091,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_34": 0.733696,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_35": 0.744444,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_36": 0.723286,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_37": 0.717741,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_38": 0.795283,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_39": 0.74893,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_40": 0.770338,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_41": 0.788342,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_42": 0.704273,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_43": 0.759828,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_44": 0.723161,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_45": 0.72316,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_46": 3.137399,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_47": 2.138951,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_48": 0.784034,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_49": 1.574426,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_50": 1.028062,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_51": 0.721278,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_52": 0.849171,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_53": 1.025784,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_54": 1.236683,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_55": 1.048406,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_56": 1.728368,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_57": 1.732675,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_58": 1.329033,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_59": 1.687973,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_60": 4.934429,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_61": 0.741663,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_62": 0.757597,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_63": 0.764202,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_64": 0.88408,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_65": 0.802358,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_66": 0.74548,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_67": 0.763908,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_68": 1.582994,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_69": 0.876862,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_70": 1.235503,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_71": 0.826758,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_72": 0.761218,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_73": 0.769589,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_74": 0.787216,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_75": 0.805127,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_76": 0.879032,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_77": 0.775243,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_78": 0.731721,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_79": 0.746731,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_80": 0.815271,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_81": 0.745379,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_82": 0.755386,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_83": 0.911394,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_84": 0.95079,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_85": 1.15256,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_86": 0.950564,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_87": 1.005923,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_88": 1.441324,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_89": 0.838707,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_90": 1.348988,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_91": 1.081975,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_92": 0.834281,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_93": 0.90274,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_94": 0.856006,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_95": 0.808484,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_96": 0.897141,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_97": 2.091129,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_98": 3.417589,
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_1": 0.938734,
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_2": 0.927133,
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_3": 1.216035,
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_4": 0.791355,
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_5": 0.815912,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_1": 1.226156,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_2": 0.841613,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_3": 0.84015,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_4": 0.861158,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_5": 0.892943,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_6": 1.026953,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_7": 0.856563,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_8": 0.968505,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_9": 0.838656,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_10": 0.963962,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_11": 0.888206,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_12": 0.81229,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_13": 0.884997,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_14": 0.827541,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_15": 0.814092,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_16": 0.971277,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_17": 0.953674,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_18": 1.090867,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_19": 0.855697,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_20": 0.837828,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_21": 0.87234,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_22": 0.785493,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_23": 0.889428,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_24": 0.833021,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_25": 0.933786,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_26": 0.882213,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_27": 0.898954,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_28": 0.859273,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_29": 0.874376,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_30": 0.830019,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_31": 0.879193,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_32": 0.924825,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_33": 0.883106,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_34": 0.871995,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_35": 0.868664,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_36": 0.872888,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_37": 1.106083,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_38": 1.257654,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_39": 1.067017,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_40": 0.983245,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_41": 0.907868,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_42": 0.861188,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_43": 0.858243,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_44": 0.935211,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_45": 0.892328,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_46": 1.020385,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_47": 1.280775,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_48": 0.930895,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_49": 0.923652,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_50": 0.920829,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_51": 0.972928,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_52": 0.951243,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_53": 0.910269,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_54": 0.848348,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_55": 0.885681,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_56": 0.942914,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_57": 0.866051,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_58": 0.832647,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_59": 0.831085,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_60": 0.892046,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_61": 0.816566,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_62": 0.860794,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_63": 0.866676,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_64": 1.039379,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_65": 0.874498,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_66": 0.927297,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_67": 5.372349,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_68": 4.487455,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_69": 2.080337,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_70": 1.079531,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_71": 0.882484,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_72": 0.933217,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_73": 0.955012,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_74": 0.95122,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_75": 0.974797,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_76": 0.921683,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_77": 0.941418,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_78": 0.887048,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_79": 0.901487,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_80": 0.93277,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_81": 0.909113,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_82": 0.981089,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_83": 0.864451,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_84": 0.917038,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_85": 0.866652,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_86": 0.876222,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_87": 0.845708,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_88": 1.046757,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_89": 0.945348,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_90": 0.954164,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_91": 0.909394,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_92": 0.886256,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_93": 1.134067,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_94": 0.877915,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_95": 0.895089,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_96": 0.865265,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_97": 0.869953,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_98": 1.986645,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_99": 2.398946,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_100": 1.002384,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_101": 0.95901,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_102": 0.899002,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_103": 0.912338,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_104": 0.896332,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_105": 1.091455,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_106": 0.939498,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_107": 0.914141,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_108": 0.858201,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_109": 0.96181,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_110": 1.018309,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_111": 1.084881,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_112": 0.983725,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_113": 0.937129,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_114": 0.934671,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_115": 0.952085,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_116": 2.597704,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_117": 1.002962,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_118": 1.068749,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_119": 0.962235,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_120": 0.997103,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_121": 1.109007,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_122": 1.048637,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_123": 2.129318,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_124": 1.136307,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_125": 1.405727,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_126": 1.194451,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_127": 1.22456,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_128": 1.204658,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_129": 1.241326,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_130": 1.025886,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_131": 1.039087,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_132": 1.062439,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_133": 1.048218,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_134": 1.020148,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_135": 0.939353,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_136": 0.902385,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_137": 0.943171,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_138": 1.548725,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_139": 1.030291,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_140": 1.088097,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_141": 1.204457,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_142": 4.30494,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_143": 1.279605,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_144": 1.193097,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_145": 1.045274,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_146": 1.004781,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_147": 0.968987,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_148": 0.952997,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_149": 0.986544,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_150": 0.976481,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_151": 0.994675,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_152": 0.970209,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_153": 0.969128,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_154": 1.023773,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_155": 0.953945,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_156": 0.970724,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_157": 1.076045,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_158": 1.048612,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_159": 1.129579,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_160": 2.881556,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_161": 1.095497,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_162": 1.094626,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_163": 1.106265,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_164": 1.099441,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_165": 1.152463,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_166": 1.170135,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_167": 1.064889,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_168": 1.09859,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_169": 1.051153,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_170": 1.073426,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_171": 1.126292
+    },
+    "estimated_durations_by_key": {
+        "app.shared.access_control.x__existing__mutmut_1": 0.12472429312765598,
+        "app.shared.access_control.x__existing__mutmut_2": 0.12472429312765598,
+        "app.shared.access_control.x__existing__mutmut_3": 0.12472429312765598,
+        "app.shared.access_control.x__existing__mutmut_4": 0.12472429312765598,
+        "app.shared.access_control.x__existing__mutmut_5": 0.12472429312765598,
+        "app.shared.access_control.x__existing__mutmut_6": 0.12472429312765598,
+        "app.shared.access_control.x__existing__mutmut_7": 0.12472429312765598,
+        "app.shared.access_control.x_denied_error__mutmut_1": 0.5296771659050137,
+        "app.shared.access_control.x_denied_error__mutmut_2": 0.5296771659050137,
+        "app.shared.access_control.x_denied_error__mutmut_3": 0.5296771659050137,
+        "app.shared.access_control.x_denied_error__mutmut_4": 0.5296771659050137,
+        "app.shared.access_control.x_denied_error__mutmut_5": 0.5296771659050137,
+        "app.shared.access_control.x_denied_error__mutmut_6": 0.5296771659050137,
+        "app.shared.access_control.x_denied_error__mutmut_7": 0.5296771659050137,
+        "app.shared.access_control.x_denied_error__mutmut_8": 0.5296771659050137,
+        "app.shared.access_control.x_denied_error__mutmut_9": 0.5296771659050137,
+        "app.shared.access_control.x_denied_error__mutmut_10": 0.5296771659050137,
+        "app.shared.access_control.x_denied_error__mutmut_11": 0.5296771659050137,
+        "app.shared.access_control.x_denied_error__mutmut_12": 0.5296771659050137,
+        "app.shared.access_control.x_denied_error__mutmut_13": 0.5296771659050137,
+        "app.shared.access_control.x_denied_error__mutmut_14": 0.5296771659050137,
+        "app.shared.access_control.x_denied_error__mutmut_15": 0.5296771659050137,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_1": 0.7803626656532288,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_2": 0.7803626656532288,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_3": 0.7803626656532288,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_4": 0.7803626656532288,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_5": 0.7803626656532288,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_6": 0.7803626656532288,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_7": 0.7803626656532288,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_8": 0.7803626656532288,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_9": 0.7803626656532288,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_10": 0.7803626656532288,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_11": 0.7803626656532288,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_12": 0.7803626656532288,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_13": 0.7803626656532288,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_14": 0.7803626656532288,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_15": 0.7803626656532288,
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_16": 0.7803626656532288,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_1": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_2": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_3": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_4": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_5": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_6": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_7": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_8": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_9": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_10": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_11": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_12": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_13": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_14": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_15": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_16": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_17": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_18": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_19": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_20": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_21": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_22": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_23": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_24": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_25": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_26": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_27": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_28": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_29": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_30": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_31": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_32": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_33": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_34": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_35": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_36": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_37": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_38": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_39": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_40": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_41": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_42": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_43": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_44": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_45": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_46": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_47": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_48": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_49": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_50": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_51": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_52": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_53": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_54": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_55": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_56": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_57": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_58": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_59": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_60": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_61": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_62": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_63": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_64": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_65": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_66": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_67": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_68": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_69": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_70": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_71": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_72": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_73": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_74": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_75": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_76": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_77": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_78": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_79": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_80": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_81": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_82": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_83": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_84": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_85": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_86": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_87": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_88": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_89": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_90": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_91": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_92": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_93": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_94": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_95": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_96": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_97": 1.2343427066225559,
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_98": 1.2343427066225559,
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_1": 1.2343427066225559,
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_2": 1.2343427066225559,
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_3": 1.2343427066225559,
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_4": 1.2343427066225559,
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_5": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_1": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_2": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_3": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_4": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_5": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_6": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_7": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_8": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_9": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_10": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_11": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_12": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_13": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_14": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_15": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_16": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_17": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_18": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_19": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_20": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_21": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_22": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_23": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_24": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_25": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_26": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_27": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_28": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_29": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_30": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_31": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_32": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_33": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_34": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_35": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_36": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_37": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_38": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_39": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_40": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_41": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_42": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_43": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_44": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_45": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_46": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_47": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_48": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_49": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_50": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_51": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_52": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_53": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_54": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_55": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_56": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_57": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_58": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_59": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_60": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_61": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_62": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_63": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_64": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_65": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_66": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_67": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_68": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_69": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_70": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_71": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_72": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_73": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_74": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_75": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_76": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_77": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_78": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_79": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_80": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_81": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_82": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_83": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_84": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_85": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_86": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_87": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_88": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_89": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_90": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_91": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_92": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_93": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_94": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_95": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_96": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_97": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_98": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_99": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_100": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_101": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_102": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_103": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_104": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_105": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_106": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_107": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_108": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_109": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_110": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_111": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_112": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_113": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_114": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_115": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_116": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_117": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_118": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_119": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_120": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_121": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_122": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_123": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_124": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_125": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_126": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_127": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_128": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_129": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_130": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_131": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_132": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_133": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_134": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_135": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_136": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_137": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_138": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_139": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_140": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_141": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_142": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_143": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_144": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_145": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_146": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_147": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_148": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_149": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_150": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_151": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_152": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_153": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_154": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_155": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_156": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_157": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_158": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_159": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_160": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_161": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_162": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_163": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_164": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_165": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_166": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_167": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_168": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_169": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_170": 1.2343427066225559,
+        "app.shared.access_control.x_resolve_patient_context__mutmut_171": 1.2343427066225559
+    },
+    "source_span_by_key": {
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_1": [
+            58,
+            12,
+            58,
+            20
+        ],
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_2": [
+            58,
+            12,
+            58,
+            20
+        ],
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_3": [
+            59,
+            12,
+            59,
+            21
+        ],
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_4": [
+            59,
+            12,
+            59,
+            21
+        ],
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_5": [
+            60,
+            12,
+            60,
+            23
+        ],
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_6": [
+            60,
+            12,
+            60,
+            23
+        ],
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_7": [
+            61,
+            12,
+            61,
+            24
+        ],
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_8": [
+            61,
+            12,
+            61,
+            24
+        ],
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_9": [
+            62,
+            12,
+            62,
+            28
+        ],
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_10": [
+            62,
+            12,
+            62,
+            28
+        ],
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_11": [
+            63,
+            12,
+            63,
+            21
+        ],
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_12": [
+            63,
+            12,
+            63,
+            21
+        ],
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_13": [
+            64,
+            12,
+            64,
+            29
+        ],
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_14": [
+            64,
+            12,
+            64,
+            29
+        ],
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_15": [
+            65,
+            12,
+            65,
+            20
+        ],
+        "app.shared.access_control.x\u01c1AccessDecision\u01c1as_dict__mutmut_16": [
+            65,
+            12,
+            65,
+            20
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_1": [
+            72,
+            4,
+            72,
+            38
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_2": [
+            72,
+            13,
+            72,
+            38
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_3": [
+            72,
+            13,
+            72,
+            38
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_4": [
+            72,
+            13,
+            72,
+            38
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_5": [
+            72,
+            13,
+            72,
+            38
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_6": [
+            73,
+            4,
+            73,
+            41
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_7": [
+            73,
+            14,
+            73,
+            41
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_8": [
+            73,
+            14,
+            73,
+            41
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_9": [
+            73,
+            14,
+            73,
+            41
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_10": [
+            73,
+            14,
+            73,
+            41
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_11": [
+            74,
+            14,
+            74,
+            16
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_12": [
+            75,
+            14,
+            75,
+            68
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_13": [
+            75,
+            14,
+            75,
+            68
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_14": [
+            75,
+            14,
+            75,
+            68
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_15": [
+            75,
+            14,
+            75,
+            68
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_16": [
+            75,
+            14,
+            75,
+            68
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_17": [
+            75,
+            14,
+            75,
+            68
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_18": [
+            75,
+            23,
+            75,
+            26
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_19": [
+            75,
+            28,
+            75,
+            46
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_20": [
+            75,
+            28,
+            75,
+            46
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_21": [
+            75,
+            48,
+            75,
+            67
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_22": [
+            75,
+            48,
+            75,
+            67
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_23": [
+            75,
+            48,
+            75,
+            67
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_24": [
+            76,
+            15,
+            76,
+            17
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_25": [
+            77,
+            14,
+            77,
+            70
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_26": [
+            77,
+            14,
+            77,
+            70
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_27": [
+            77,
+            14,
+            77,
+            70
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_28": [
+            77,
+            14,
+            77,
+            70
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_29": [
+            77,
+            14,
+            77,
+            70
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_30": [
+            77,
+            14,
+            77,
+            70
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_31": [
+            77,
+            23,
+            77,
+            26
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_32": [
+            77,
+            28,
+            77,
+            47
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_33": [
+            77,
+            28,
+            77,
+            47
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_34": [
+            77,
+            49,
+            77,
+            69
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_35": [
+            77,
+            49,
+            77,
+            69
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_36": [
+            77,
+            49,
+            77,
+            69
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_37": [
+            79,
+            4,
+            79,
+            47
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_38": [
+            79,
+            32,
+            79,
+            47
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_39": [
+            80,
+            4,
+            80,
+            34
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_40": [
+            81,
+            4,
+            81,
+            72
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_41": [
+            81,
+            41,
+            81,
+            72
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_42": [
+            83,
+            4,
+            88,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_43": [
+            83,
+            10,
+            88,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_44": [
+            84,
+            8,
+            87,
+            9
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_45": [
+            84,
+            8,
+            87,
+            9
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_46": [
+            84,
+            8,
+            87,
+            9
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_47": [
+            84,
+            8,
+            87,
+            9
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_48": [
+            84,
+            8,
+            84,
+            41
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_49": [
+            85,
+            47,
+            85,
+            60
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_50": [
+            86,
+            48,
+            86,
+            62
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_51": [
+            89,
+            4,
+            89,
+            57
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_52": [
+            89,
+            21,
+            89,
+            57
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_53": [
+            89,
+            26,
+            89,
+            56
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_54": [
+            91,
+            4,
+            96,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_55": [
+            91,
+            18,
+            96,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_56": [
+            92,
+            8,
+            95,
+            9
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_57": [
+            92,
+            8,
+            95,
+            9
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_58": [
+            92,
+            8,
+            95,
+            9
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_59": [
+            92,
+            8,
+            95,
+            9
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_60": [
+            92,
+            8,
+            92,
+            36
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_61": [
+            93,
+            42,
+            93,
+            55
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_62": [
+            94,
+            43,
+            94,
+            57
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_63": [
+            97,
+            4,
+            97,
+            79
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_64": [
+            97,
+            14,
+            97,
+            79
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_65": [
+            97,
+            19,
+            97,
+            78
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_66": [
+            97,
+            53,
+            97,
+            78
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_67": [
+            99,
+            4,
+            99,
+            29
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_68": [
+            100,
+            7,
+            100,
+            20
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_69": [
+            101,
+            8,
+            101,
+            40
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_70": [
+            101,
+            17,
+            101,
+            40
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_71": [
+            101,
+            17,
+            101,
+            40
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_72": [
+            101,
+            17,
+            101,
+            40
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_73": [
+            102,
+            9,
+            102,
+            19
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_74": [
+            103,
+            8,
+            103,
+            32
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_75": [
+            104,
+            9,
+            104,
+            20
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_76": [
+            105,
+            8,
+            105,
+            34
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_77": [
+            106,
+            9,
+            106,
+            21
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_78": [
+            107,
+            8,
+            107,
+            36
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_79": [
+            109,
+            4,
+            109,
+            59
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_80": [
+            109,
+            14,
+            109,
+            59
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_81": [
+            109,
+            14,
+            109,
+            46
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_82": [
+            109,
+            14,
+            109,
+            34
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_83": [
+            110,
+            11,
+            118,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_84": [
+            110,
+            11,
+            118,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_85": [
+            110,
+            11,
+            118,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_86": [
+            110,
+            11,
+            118,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_87": [
+            110,
+            11,
+            118,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_88": [
+            110,
+            11,
+            118,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_89": [
+            110,
+            11,
+            118,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_90": [
+            110,
+            11,
+            118,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_91": [
+            110,
+            11,
+            118,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_92": [
+            110,
+            11,
+            118,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_93": [
+            110,
+            11,
+            118,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_94": [
+            110,
+            11,
+            118,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_95": [
+            110,
+            11,
+            118,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_96": [
+            110,
+            11,
+            118,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_97": [
+            117,
+            15,
+            117,
+            42
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_98": [
+            117,
+            15,
+            117,
+            42
+        ],
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_1": [
+            140,
+            24,
+            140,
+            30
+        ],
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_2": [
+            141,
+            18,
+            141,
+            103
+        ],
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_3": [
+            141,
+            31,
+            141,
+            102
+        ],
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_4": [
+            141,
+            31,
+            141,
+            102
+        ],
+        "app.shared.access_control.x\u01c1AuthorizedPatientContext\u01c1__post_init____mutmut_5": [
+            141,
+            31,
+            141,
+            102
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_1": [
+            153,
+            11,
+            159,
+            5
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_2": [
+            153,
+            11,
+            159,
+            5
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_3": [
+            153,
+            11,
+            159,
+            5
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_4": [
+            153,
+            11,
+            159,
+            5
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_5": [
+            153,
+            11,
+            159,
+            5
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_6": [
+            153,
+            11,
+            159,
+            5
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_7": [
+            153,
+            11,
+            159,
+            5
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_8": [
+            153,
+            11,
+            159,
+            5
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_9": [
+            153,
+            11,
+            159,
+            5
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_10": [
+            153,
+            11,
+            159,
+            5
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_11": [
+            154,
+            8,
+            154,
+            11
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_12": [
+            155,
+            8,
+            155,
+            23
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_13": [
+            155,
+            8,
+            155,
+            23
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_14": [
+            156,
+            8,
+            156,
+            23
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_15": [
+            156,
+            8,
+            156,
+            23
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_1": [
+            170,
+            22,
+            170,
+            26
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_2": [
+            173,
+            17,
+            173,
+            23
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_3": [
+            174,
+            8,
+            178,
+            9
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_4": [
+            175,
+            12,
+            177,
+            69
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_5": [
+            175,
+            12,
+            177,
+            69
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_6": [
+            175,
+            12,
+            175,
+            65
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_7": [
+            175,
+            12,
+            175,
+            65
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_8": [
+            175,
+            12,
+            175,
+            65
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_9": [
+            176,
+            24,
+            176,
+            38
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_10": [
+            177,
+            17,
+            177,
+            69
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_11": [
+            177,
+            17,
+            177,
+            69
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_12": [
+            177,
+            17,
+            177,
+            69
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_13": [
+            179,
+            8,
+            180,
+            68
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_14": [
+            179,
+            8,
+            180,
+            68
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_15": [
+            179,
+            8,
+            180,
+            68
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_16": [
+            179,
+            8,
+            180,
+            68
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_17": [
+            179,
+            8,
+            180,
+            68
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_18": [
+            179,
+            8,
+            180,
+            68
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_19": [
+            179,
+            8,
+            180,
+            68
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_20": [
+            179,
+            8,
+            180,
+            68
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_21": [
+            179,
+            8,
+            180,
+            68
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_22": [
+            179,
+            8,
+            180,
+            68
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_23": [
+            179,
+            8,
+            180,
+            68
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_24": [
+            179,
+            8,
+            180,
+            68
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_25": [
+            179,
+            8,
+            180,
+            68
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_26": [
+            179,
+            8,
+            180,
+            68
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_27": [
+            179,
+            73,
+            179,
+            98
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_28": [
+            179,
+            73,
+            179,
+            98
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_29": [
+            179,
+            73,
+            179,
+            98
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_30": [
+            179,
+            73,
+            179,
+            98
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_31": [
+            181,
+            14,
+            181,
+            53
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_32": [
+            181,
+            14,
+            181,
+            53
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_33": [
+            181,
+            14,
+            181,
+            53
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_34": [
+            181,
+            14,
+            181,
+            53
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_35": [
+            181,
+            14,
+            181,
+            53
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_36": [
+            181,
+            14,
+            181,
+            53
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_37": [
+            181,
+            23,
+            181,
+            26
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_38": [
+            181,
+            28,
+            181,
+            44
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_39": [
+            181,
+            28,
+            181,
+            44
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_40": [
+            183,
+            16,
+            183,
+            32
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_41": [
+            184,
+            8,
+            184,
+            55
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_42": [
+            184,
+            14,
+            184,
+            55
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_43": [
+            184,
+            14,
+            184,
+            55
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_44": [
+            185,
+            14,
+            185,
+            28
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_45": [
+            186,
+            12,
+            186,
+            74
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_46": [
+            186,
+            21,
+            186,
+            74
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_47": [
+            186,
+            21,
+            186,
+            74
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_48": [
+            186,
+            21,
+            186,
+            74
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_49": [
+            187,
+            12,
+            188,
+            72
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_50": [
+            187,
+            12,
+            188,
+            72
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_51": [
+            187,
+            12,
+            188,
+            72
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_52": [
+            187,
+            12,
+            188,
+            72
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_53": [
+            187,
+            12,
+            188,
+            72
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_54": [
+            187,
+            12,
+            188,
+            72
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_55": [
+            187,
+            12,
+            188,
+            72
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_56": [
+            187,
+            12,
+            188,
+            72
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_57": [
+            187,
+            12,
+            188,
+            72
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_58": [
+            187,
+            12,
+            188,
+            72
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_59": [
+            187,
+            12,
+            188,
+            72
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_60": [
+            187,
+            12,
+            188,
+            72
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_61": [
+            187,
+            12,
+            188,
+            72
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_62": [
+            187,
+            12,
+            188,
+            72
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_63": [
+            187,
+            77,
+            187,
+            102
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_64": [
+            187,
+            77,
+            187,
+            102
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_65": [
+            187,
+            77,
+            187,
+            102
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_66": [
+            187,
+            77,
+            187,
+            102
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_67": [
+            189,
+            18,
+            189,
+            80
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_68": [
+            189,
+            18,
+            189,
+            80
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_69": [
+            189,
+            18,
+            189,
+            80
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_70": [
+            189,
+            18,
+            189,
+            80
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_71": [
+            189,
+            18,
+            189,
+            80
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_72": [
+            189,
+            18,
+            189,
+            80
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_73": [
+            189,
+            18,
+            189,
+            80
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_74": [
+            189,
+            18,
+            189,
+            80
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_75": [
+            189,
+            27,
+            189,
+            30
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_76": [
+            189,
+            32,
+            189,
+            47
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_77": [
+            189,
+            32,
+            189,
+            47
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_78": [
+            189,
+            49,
+            189,
+            64
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_79": [
+            189,
+            49,
+            189,
+            64
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_80": [
+            190,
+            15,
+            190,
+            108
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_81": [
+            190,
+            15,
+            190,
+            108
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_82": [
+            190,
+            15,
+            190,
+            108
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_83": [
+            190,
+            15,
+            190,
+            108
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_84": [
+            190,
+            15,
+            190,
+            108
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_85": [
+            190,
+            15,
+            190,
+            108
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_86": [
+            190,
+            15,
+            190,
+            108
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_87": [
+            190,
+            15,
+            190,
+            108
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_88": [
+            192,
+            16,
+            192,
+            31
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_89": [
+            193,
+            23,
+            193,
+            25
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_90": [
+            194,
+            18,
+            194,
+            76
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_91": [
+            194,
+            18,
+            194,
+            76
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_92": [
+            194,
+            18,
+            194,
+            76
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_93": [
+            194,
+            18,
+            194,
+            76
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_94": [
+            194,
+            18,
+            194,
+            76
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_95": [
+            194,
+            18,
+            194,
+            76
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_96": [
+            194,
+            27,
+            194,
+            30
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_97": [
+            194,
+            32,
+            194,
+            48
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_98": [
+            194,
+            32,
+            194,
+            48
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_99": [
+            194,
+            50,
+            194,
+            75
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_100": [
+            194,
+            50,
+            194,
+            75
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_101": [
+            194,
+            50,
+            194,
+            75
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_102": [
+            195,
+            8,
+            195,
+            78
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_103": [
+            195,
+            19,
+            195,
+            78
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_104": [
+            195,
+            19,
+            195,
+            78
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_105": [
+            195,
+            19,
+            195,
+            78
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_106": [
+            195,
+            19,
+            195,
+            78
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_107": [
+            195,
+            19,
+            195,
+            78
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_108": [
+            195,
+            19,
+            195,
+            78
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_109": [
+            196,
+            11,
+            196,
+            31
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_110": [
+            197,
+            12,
+            198,
+            81
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_111": [
+            197,
+            12,
+            198,
+            81
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_112": [
+            197,
+            12,
+            198,
+            81
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_113": [
+            197,
+            12,
+            198,
+            81
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_114": [
+            197,
+            12,
+            198,
+            81
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_115": [
+            197,
+            12,
+            198,
+            81
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_116": [
+            197,
+            12,
+            198,
+            81
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_117": [
+            197,
+            12,
+            198,
+            81
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_118": [
+            197,
+            12,
+            198,
+            81
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_119": [
+            197,
+            12,
+            198,
+            81
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_120": [
+            197,
+            12,
+            198,
+            81
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_121": [
+            197,
+            12,
+            198,
+            81
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_122": [
+            197,
+            12,
+            198,
+            81
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_123": [
+            197,
+            12,
+            198,
+            81
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_124": [
+            199,
+            18,
+            199,
+            40
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_125": [
+            201,
+            12,
+            202,
+            57
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_126": [
+            201,
+            12,
+            202,
+            57
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_127": [
+            201,
+            12,
+            202,
+            57
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_128": [
+            201,
+            12,
+            202,
+            57
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_129": [
+            201,
+            12,
+            202,
+            57
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_130": [
+            201,
+            12,
+            202,
+            57
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_131": [
+            201,
+            12,
+            202,
+            57
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_132": [
+            201,
+            12,
+            202,
+            57
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_133": [
+            201,
+            12,
+            202,
+            57
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_134": [
+            201,
+            12,
+            202,
+            57
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_135": [
+            201,
+            12,
+            202,
+            57
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_136": [
+            201,
+            12,
+            202,
+            57
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_137": [
+            203,
+            15,
+            205,
+            9
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_138": [
+            203,
+            15,
+            205,
+            9
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_139": [
+            203,
+            15,
+            205,
+            9
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_140": [
+            203,
+            15,
+            205,
+            9
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_141": [
+            203,
+            15,
+            205,
+            9
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_142": [
+            203,
+            15,
+            205,
+            9
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_143": [
+            203,
+            15,
+            205,
+            9
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_144": [
+            203,
+            15,
+            205,
+            9
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_145": [
+            203,
+            15,
+            205,
+            9
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_146": [
+            203,
+            15,
+            205,
+            9
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_147": [
+            208,
+            7,
+            208,
+            34
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_148": [
+            208,
+            7,
+            208,
+            34
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_149": [
+            208,
+            7,
+            208,
+            34
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_150": [
+            208,
+            7,
+            208,
+            34
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_151": [
+            208,
+            35,
+            208,
+            37
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_152": [
+            209,
+            14,
+            209,
+            70
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_153": [
+            209,
+            14,
+            209,
+            70
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_154": [
+            209,
+            14,
+            209,
+            70
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_155": [
+            209,
+            14,
+            209,
+            70
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_156": [
+            209,
+            14,
+            209,
+            70
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_157": [
+            209,
+            14,
+            209,
+            70
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_158": [
+            209,
+            23,
+            209,
+            26
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_159": [
+            209,
+            28,
+            209,
+            47
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_160": [
+            209,
+            28,
+            209,
+            47
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_161": [
+            209,
+            49,
+            209,
+            69
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_162": [
+            209,
+            49,
+            209,
+            69
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_163": [
+            209,
+            49,
+            209,
+            69
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_164": [
+            210,
+            11,
+            210,
+            104
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_165": [
+            210,
+            11,
+            210,
+            104
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_166": [
+            210,
+            11,
+            210,
+            104
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_167": [
+            210,
+            11,
+            210,
+            104
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_168": [
+            210,
+            11,
+            210,
+            104
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_169": [
+            210,
+            11,
+            210,
+            104
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_170": [
+            210,
+            11,
+            210,
+            104
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_171": [
+            210,
+            11,
+            210,
+            104
+        ],
+        "app.shared.access_control.x__existing__mutmut_1": [
+            215,
+            11,
+            215,
+            74
+        ],
+        "app.shared.access_control.x__existing__mutmut_2": [
+            215,
+            11,
+            215,
+            74
+        ],
+        "app.shared.access_control.x__existing__mutmut_3": [
+            215,
+            25,
+            215,
+            52
+        ],
+        "app.shared.access_control.x__existing__mutmut_4": [
+            215,
+            25,
+            215,
+            52
+        ],
+        "app.shared.access_control.x__existing__mutmut_5": [
+            215,
+            25,
+            215,
+            52
+        ],
+        "app.shared.access_control.x__existing__mutmut_6": [
+            215,
+            25,
+            215,
+            52
+        ],
+        "app.shared.access_control.x__existing__mutmut_7": [
+            215,
+            53,
+            215,
+            59
+        ]
+    },
+    "removed_span_by_key": {
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_1": [
+            72,
+            13,
+            72,
+            38
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_6": [
+            73,
+            14,
+            73,
+            41
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_37": [
+            79,
+            16,
+            79,
+            47
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_39": [
+            80,
+            13,
+            80,
+            34
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_40": [
+            81,
+            15,
+            81,
+            72
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_42": [
+            83,
+            10,
+            88,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_43": [
+            84,
+            8,
+            87,
+            9
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_44": [
+            85,
+            12,
+            85,
+            60
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_45": [
+            86,
+            12,
+            86,
+            62
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_46": [
+            85,
+            12,
+            85,
+            60
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_47": [
+            86,
+            12,
+            86,
+            62
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_51": [
+            89,
+            21,
+            89,
+            57
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_52": [
+            89,
+            26,
+            89,
+            56
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_54": [
+            91,
+            18,
+            96,
+            5
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_55": [
+            92,
+            8,
+            95,
+            9
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_56": [
+            93,
+            12,
+            93,
+            55
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_57": [
+            94,
+            12,
+            94,
+            57
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_58": [
+            93,
+            12,
+            93,
+            55
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_59": [
+            94,
+            12,
+            94,
+            57
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_63": [
+            97,
+            14,
+            97,
+            79
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_64": [
+            97,
+            19,
+            97,
+            78
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_79": [
+            109,
+            14,
+            109,
+            59
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_89": [
+            117,
+            8,
+            117,
+            42
+        ],
+        "app.shared.access_control.x_check_doctor_patient_access__mutmut_96": [
+            117,
+            8,
+            117,
+            42
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_4": [
+            157,
+            8,
+            157,
+            30
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_5": [
+            158,
+            8,
+            158,
+            33
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_9": [
+            157,
+            8,
+            157,
+            30
+        ],
+        "app.shared.access_control.x_denied_error__mutmut_10": [
+            158,
+            8,
+            158,
+            33
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_3": [
+            175,
+            12,
+            177,
+            69
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_13": [
+            179,
+            14,
+            179,
+            34
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_14": [
+            179,
+            36,
+            179,
+            49
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_16": [
+            179,
+            62,
+            179,
+            98
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_20": [
+            179,
+            14,
+            179,
+            34
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_21": [
+            179,
+            36,
+            179,
+            49
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_23": [
+            179,
+            62,
+            179,
+            98
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_41": [
+            184,
+            14,
+            184,
+            55
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_49": [
+            187,
+            18,
+            187,
+            38
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_50": [
+            187,
+            40,
+            187,
+            53
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_52": [
+            187,
+            66,
+            187,
+            102
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_56": [
+            187,
+            18,
+            187,
+            38
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_57": [
+            187,
+            40,
+            187,
+            53
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_59": [
+            187,
+            66,
+            187,
+            102
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_102": [
+            195,
+            19,
+            195,
+            78
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_104": [
+            195,
+            51,
+            195,
+            65
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_107": [
+            195,
+            51,
+            195,
+            65
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_110": [
+            197,
+            18,
+            197,
+            38
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_111": [
+            197,
+            40,
+            197,
+            53
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_115": [
+            198,
+            41,
+            198,
+            63
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_117": [
+            197,
+            18,
+            197,
+            38
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_118": [
+            197,
+            40,
+            197,
+            53
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_122": [
+            198,
+            41,
+            198,
+            63
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_125": [
+            201,
+            18,
+            201,
+            39
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_126": [
+            201,
+            41,
+            201,
+            55
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_131": [
+            201,
+            18,
+            201,
+            39
+        ],
+        "app.shared.access_control.x_resolve_patient_context__mutmut_132": [
+            201,
+            41,
+            201,
+            55
+        ]
+    }
+}
