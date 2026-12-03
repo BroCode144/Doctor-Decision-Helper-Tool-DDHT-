@@ -1,0 +1,262 @@
+...............                                                          [100%]
+==================================== PASSES ====================================
+_________________ test_AT01_patient_registers_with_email_code __________________
+----------------------------- Captured stderr call -----------------------------
+2026-12-03 20:48:04,984 INFO httpx2: HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-12-03 20:48:04,990 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 403 Forbidden"
+2026-12-03 20:48:04,995 INFO httpx2: HTTP Request: POST http://testserver/auth/verify-email "HTTP/1.1 400 Bad Request"
+2026-12-03 20:48:05,003 INFO httpx2: HTTP Request: POST http://testserver/auth/verify-email "HTTP/1.1 200 OK"
+2026-12-03 20:48:05,009 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+------------------------------ Captured log call -------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 403 Forbidden"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/verify-email "HTTP/1.1 400 Bad Request"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/verify-email "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+______________________ test_AT01b_expired_code_is_refused ______________________
+----------------------------- Captured stderr call -----------------------------
+2026-12-03 20:48:05,397 INFO httpx2: HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+2026-12-03 20:48:05,402 INFO httpx2: HTTP Request: POST http://testserver/auth/verify-email "HTTP/1.1 400 Bad Request"
+------------------------------ Captured log call -------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/register "HTTP/1.1 201 Created"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/verify-email "HTTP/1.1 400 Bad Request"
+________________ test_AT02_patient_books_and_describes_problem _________________
+---------------------------- Captured stderr setup -----------------------------
+2026-12-03 20:48:05,834 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-12-03 20:48:05,843 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+------------------------------ Captured log setup ------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+----------------------------- Captured stderr call -----------------------------
+2026-12-03 20:48:05,873 INFO httpx2: HTTP Request: PUT http://testserver/doctors/me/availability "HTTP/1.1 200 OK"
+2026-12-03 20:48:05,890 INFO httpx2: HTTP Request: GET http://testserver/doctors/D001/availability "HTTP/1.1 200 OK"
+2026-12-03 20:48:05,911 INFO httpx2: HTTP Request: POST http://testserver/appointments "HTTP/1.1 201 Created"
+2026-12-03 20:48:05,919 INFO httpx2: HTTP Request: GET http://testserver/doctors/D001/availability "HTTP/1.1 200 OK"
+2026-12-03 20:48:05,940 INFO httpx2: HTTP Request: GET http://testserver/appointments/APT-01C0354B76/intake "HTTP/1.1 200 OK"
+------------------------------ Captured log call -------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: PUT http://testserver/doctors/me/availability "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/doctors/D001/availability "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/appointments "HTTP/1.1 201 Created"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/doctors/D001/availability "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/appointments/APT-01C0354B76/intake "HTTP/1.1 200 OK"
+_____________ test_AT03_dangerous_symptoms_show_emergency_message ______________
+---------------------------- Captured stderr setup -----------------------------
+2026-12-03 20:48:06,350 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-12-03 20:48:06,357 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+------------------------------ Captured log setup ------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+----------------------------- Captured stderr call -----------------------------
+2026-12-03 20:48:06,382 INFO httpx2: HTTP Request: POST http://testserver/intake/chat "HTTP/1.1 200 OK"
+2026-12-03 20:48:06,392 INFO httpx2: HTTP Request: POST http://testserver/intake/chat "HTTP/1.1 200 OK"
+2026-12-03 20:48:06,398 INFO httpx2: HTTP Request: PUT http://testserver/doctors/me/availability "HTTP/1.1 200 OK"
+2026-12-03 20:48:06,406 INFO httpx2: HTTP Request: GET http://testserver/doctors/D001/availability "HTTP/1.1 200 OK"
+2026-12-03 20:48:06,417 INFO httpx2: HTTP Request: POST http://testserver/appointments "HTTP/1.1 201 Created"
+2026-12-03 20:48:06,423 INFO httpx2: HTTP Request: GET http://testserver/appointments/APT-EFF8BC087C/intake "HTTP/1.1 200 OK"
+------------------------------ Captured log call -------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/intake/chat "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/intake/chat "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: PUT http://testserver/doctors/me/availability "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/doctors/D001/availability "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/appointments "HTTP/1.1 201 Created"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/appointments/APT-EFF8BC087C/intake "HTTP/1.1 200 OK"
+_____________ test_AT04_patient_controls_which_doctors_see_records _____________
+---------------------------- Captured stderr setup -----------------------------
+2026-12-03 20:48:06,815 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-12-03 20:48:06,823 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+------------------------------ Captured log setup ------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+----------------------------- Captured stderr call -----------------------------
+2026-12-03 20:48:06,839 INFO httpx2: HTTP Request: GET http://testserver/patients/P001/records "HTTP/1.1 200 OK"
+2026-12-03 20:48:06,847 INFO httpx2: HTTP Request: DELETE http://testserver/patients/P001/consent/D001 "HTTP/1.1 200 OK"
+2026-12-03 20:48:06,852 INFO httpx2: HTTP Request: GET http://testserver/patients/P001/records "HTTP/1.1 403 Forbidden"
+2026-12-03 20:48:06,860 INFO httpx2: HTTP Request: POST http://testserver/patients/P001/consent/D001 "HTTP/1.1 200 OK"
+2026-12-03 20:48:06,870 INFO httpx2: HTTP Request: GET http://testserver/patients/P001/records "HTTP/1.1 200 OK"
+------------------------------ Captured log call -------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P001/records "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: DELETE http://testserver/patients/P001/consent/D001 "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P001/records "HTTP/1.1 403 Forbidden"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/patients/P001/consent/D001 "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P001/records "HTTP/1.1 200 OK"
+______________________ test_AT05_patient_uploads_reports _______________________
+---------------------------- Captured stderr setup -----------------------------
+2026-12-03 20:48:07,279 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+------------------------------ Captured log setup ------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+----------------------------- Captured stderr call -----------------------------
+2026-12-03 20:48:07,301 INFO httpx2: HTTP Request: POST http://testserver/documents/upload "HTTP/1.1 201 Created"
+2026-12-03 20:48:07,314 INFO httpx2: HTTP Request: POST http://testserver/documents/upload "HTTP/1.1 422 Unprocessable Content"
+2026-12-03 20:48:07,339 INFO httpx2: HTTP Request: POST http://testserver/documents/upload "HTTP/1.1 413 Content Too Large"
+2026-12-03 20:48:07,344 INFO httpx2: HTTP Request: POST http://testserver/documents/upload "HTTP/1.1 422 Unprocessable Content"
+------------------------------ Captured log call -------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/documents/upload "HTTP/1.1 201 Created"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/documents/upload "HTTP/1.1 422 Unprocessable Content"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/documents/upload "HTTP/1.1 413 Content Too Large"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/documents/upload "HTTP/1.1 422 Unprocessable Content"
+_______________ test_AT06_doctor_sees_whole_history_in_one_place _______________
+---------------------------- Captured stderr setup -----------------------------
+2026-12-03 20:48:07,817 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-12-03 20:48:07,826 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+------------------------------ Captured log setup ------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+----------------------------- Captured stderr call -----------------------------
+2026-12-03 20:48:07,833 INFO httpx2: HTTP Request: GET http://testserver/patients/P001 "HTTP/1.1 200 OK"
+2026-12-03 20:48:07,847 INFO httpx2: HTTP Request: GET http://testserver/patients/P001/records "HTTP/1.1 200 OK"
+2026-12-03 20:48:07,876 INFO httpx2: HTTP Request: GET http://testserver/patients/P001/timeline "HTTP/1.1 200 OK"
+2026-12-03 20:48:07,882 INFO httpx2: HTTP Request: GET http://testserver/patients/P001/history "HTTP/1.1 200 OK"
+2026-12-03 20:48:07,889 INFO httpx2: HTTP Request: GET http://testserver/patients/P001/documents "HTTP/1.1 200 OK"
+2026-12-03 20:48:07,906 INFO httpx2: HTTP Request: GET http://testserver/patients/P001/intake "HTTP/1.1 200 OK"
+2026-12-03 20:48:07,912 INFO httpx2: HTTP Request: GET http://testserver/patients/P001 "HTTP/1.1 200 OK"
+2026-12-03 20:48:07,923 INFO httpx2: HTTP Request: GET http://testserver/patients/P001/records "HTTP/1.1 200 OK"
+2026-12-03 20:48:07,938 INFO httpx2: HTTP Request: GET http://testserver/patients/P001/timeline "HTTP/1.1 200 OK"
+2026-12-03 20:48:07,944 INFO httpx2: HTTP Request: GET http://testserver/patients/P001/history "HTTP/1.1 200 OK"
+2026-12-03 20:48:07,951 INFO httpx2: HTTP Request: GET http://testserver/patients/P001/documents "HTTP/1.1 200 OK"
+2026-12-03 20:48:07,958 INFO httpx2: HTTP Request: GET http://testserver/patients/P001/intake "HTTP/1.1 200 OK"
+2026-12-03 20:48:07,964 INFO httpx2: HTTP Request: GET http://testserver/patients/P003/records "HTTP/1.1 403 Forbidden"
+------------------------------ Captured log call -------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P001 "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P001/records "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P001/timeline "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P001/history "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P001/documents "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P001/intake "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P001 "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P001/records "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P001/timeline "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P001/history "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P001/documents "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P001/intake "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P003/records "HTTP/1.1 403 Forbidden"
+_______________________ test_AT07_ai_summary_has_sources _______________________
+---------------------------- Captured stderr setup -----------------------------
+2026-12-03 20:48:08,373 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+------------------------------ Captured log setup ------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+----------------------------- Captured stderr call -----------------------------
+2026-12-03 20:48:08,401 INFO httpx2: HTTP Request: POST http://testserver/ai/patients/P001/summary "HTTP/1.1 200 OK"
+2026-12-03 20:48:08,420 INFO httpx2: HTTP Request: POST http://testserver/ai/patients/P001/ask "HTTP/1.1 200 OK"
+------------------------------ Captured log call -------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/ai/patients/P001/summary "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/ai/patients/P001/ask "HTTP/1.1 200 OK"
+______________________ test_AT08_risk_scores_from_reports ______________________
+---------------------------- Captured stderr setup -----------------------------
+2026-12-03 20:48:08,818 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+------------------------------ Captured log setup ------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+----------------------------- Captured stderr call -----------------------------
+2026-12-03 20:48:08,838 INFO httpx2: HTTP Request: POST http://testserver/decision-support/patients/P001/analyze "HTTP/1.1 200 OK"
+------------------------------ Captured log call -------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/decision-support/patients/P001/analyze "HTTP/1.1 200 OK"
+________________ test_AT09_unsafe_medicine_combination_warning _________________
+---------------------------- Captured stderr setup -----------------------------
+2026-12-03 20:48:09,236 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+------------------------------ Captured log setup ------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+----------------------------- Captured stderr call -----------------------------
+2026-12-03 20:48:09,252 INFO httpx2: HTTP Request: POST http://testserver/decision-support/patients/P001/analyze "HTTP/1.1 200 OK"
+------------------------------ Captured log call -------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/decision-support/patients/P001/analyze "HTTP/1.1 200 OK"
+_________________ test_AT10_doctor_working_hours_and_time_off __________________
+---------------------------- Captured stderr setup -----------------------------
+2026-12-03 20:48:09,674 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-12-03 20:48:09,681 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+------------------------------ Captured log setup ------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+----------------------------- Captured stderr call -----------------------------
+2026-12-03 20:48:09,687 INFO httpx2: HTTP Request: PUT http://testserver/doctors/me/availability "HTTP/1.1 200 OK"
+2026-12-03 20:48:09,694 INFO httpx2: HTTP Request: GET http://testserver/doctors/D001/availability "HTTP/1.1 200 OK"
+2026-12-03 20:48:09,701 INFO httpx2: HTTP Request: POST http://testserver/doctors/me/time-off "HTTP/1.1 201 Created"
+2026-12-03 20:48:09,708 INFO httpx2: HTTP Request: GET http://testserver/doctors/D001/availability "HTTP/1.1 200 OK"
+------------------------------ Captured log call -------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: PUT http://testserver/doctors/me/availability "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/doctors/D001/availability "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/doctors/me/time-off "HTTP/1.1 201 Created"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/doctors/D001/availability "HTTP/1.1 200 OK"
+__________________ test_AT11_reception_checks_in_with_vitals ___________________
+----------------------------- Captured stderr call -----------------------------
+2026-12-03 20:48:10,135 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-12-03 20:48:10,147 INFO httpx2: HTTP Request: GET http://testserver/reception/appointments?tz=UTC "HTTP/1.1 200 OK"
+2026-12-03 20:48:10,158 INFO httpx2: HTTP Request: POST http://testserver/reception/appointments/APT-E56D38769E/check-in?tz=UTC "HTTP/1.1 201 Created"
+2026-12-03 20:48:10,163 INFO httpx2: HTTP Request: GET http://testserver/reception/appointments?tz=UTC "HTTP/1.1 200 OK"
+2026-12-03 20:48:10,165 INFO httpx2: HTTP Request: GET http://testserver/patients/P002/records "HTTP/1.1 403 Forbidden"
+2026-12-03 20:48:10,167 INFO httpx2: HTTP Request: POST http://testserver/ai/patients/P002/summary "HTTP/1.1 403 Forbidden"
+------------------------------ Captured log call -------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/reception/appointments?tz=UTC "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/reception/appointments/APT-E56D38769E/check-in?tz=UTC "HTTP/1.1 201 Created"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/reception/appointments?tz=UTC "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P002/records "HTTP/1.1 403 Forbidden"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/ai/patients/P002/summary "HTTP/1.1 403 Forbidden"
+_______________________ test_AT12_doctor_applies_online ________________________
+---------------------------- Captured stderr setup -----------------------------
+2026-12-03 20:48:10,587 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+------------------------------ Captured log setup ------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+----------------------------- Captured stderr call -----------------------------
+2026-12-03 20:48:10,633 INFO httpx2: HTTP Request: POST http://testserver/doctor-applications "HTTP/1.1 201 Created"
+2026-12-03 20:48:10,635 INFO httpx2: HTTP Request: GET http://testserver/doctor-applications/status?reference=DR-F8240A26&email=kavita.menon%40example.com "HTTP/1.1 200 OK"
+2026-12-03 20:48:10,649 INFO httpx2: HTTP Request: POST http://testserver/admin/doctor-applications/DR-F8240A26/approve "HTTP/1.1 200 OK"
+2026-12-03 20:48:10,656 INFO httpx2: HTTP Request: POST http://testserver/auth/set-password "HTTP/1.1 200 OK"
+2026-12-03 20:48:10,663 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-12-03 20:48:10,666 INFO httpx2: HTTP Request: GET http://testserver/users/me "HTTP/1.1 200 OK"
+------------------------------ Captured log call -------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/doctor-applications "HTTP/1.1 201 Created"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/doctor-applications/status?reference=DR-F8240A26&email=kavita.menon%40example.com "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/admin/doctor-applications/DR-F8240A26/approve "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/set-password "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/users/me "HTTP/1.1 200 OK"
+____________________ test_AT13_unverified_doctor_is_denied _____________________
+---------------------------- Captured stderr setup -----------------------------
+2026-12-03 20:48:11,093 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+------------------------------ Captured log setup ------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+----------------------------- Captured stderr call -----------------------------
+2026-12-03 20:48:11,101 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-12-03 20:48:11,106 INFO httpx2: HTTP Request: GET http://testserver/patients/P003/records "HTTP/1.1 403 Forbidden"
+2026-12-03 20:48:11,111 INFO httpx2: HTTP Request: POST http://testserver/admin/doctors/D003/verify "HTTP/1.1 200 OK"
+2026-12-03 20:48:11,119 INFO httpx2: HTTP Request: GET http://testserver/patients/P003/records "HTTP/1.1 200 OK"
+------------------------------ Captured log call -------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P003/records "HTTP/1.1 403 Forbidden"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/admin/doctors/D003/verify "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P003/records "HTTP/1.1 200 OK"
+_______________ test_AT14_admin_sees_who_accessed_which_patient ________________
+---------------------------- Captured stderr setup -----------------------------
+2026-12-03 20:48:11,547 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+2026-12-03 20:48:11,554 INFO httpx2: HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+------------------------------ Captured log setup ------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: POST http://testserver/auth/login "HTTP/1.1 200 OK"
+----------------------------- Captured stderr call -----------------------------
+2026-12-03 20:48:11,560 INFO httpx2: HTTP Request: GET http://testserver/patients/P003/records "HTTP/1.1 403 Forbidden"
+2026-12-03 20:48:11,567 INFO httpx2: HTTP Request: GET http://testserver/access-logs?patient_id=P003 "HTTP/1.1 200 OK"
+2026-12-03 20:48:11,571 INFO httpx2: HTTP Request: GET http://testserver/access-logs?result=DENIED "HTTP/1.1 200 OK"
+2026-12-03 20:48:11,575 INFO httpx2: HTTP Request: GET http://testserver/access-logs "HTTP/1.1 200 OK"
+2026-12-03 20:48:11,580 INFO httpx2: HTTP Request: GET http://testserver/access-logs "HTTP/1.1 200 OK"
+------------------------------ Captured log call -------------------------------
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/patients/P003/records "HTTP/1.1 403 Forbidden"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/access-logs?patient_id=P003 "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/access-logs?result=DENIED "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/access-logs "HTTP/1.1 200 OK"
+INFO     httpx2:_client.py:1085 HTTP Request: GET http://testserver/access-logs "HTTP/1.1 200 OK"
+=========================== short test summary info ============================
+PASSED tests/test_acceptance_user_stories.py::test_AT01_patient_registers_with_email_code
+PASSED tests/test_acceptance_user_stories.py::test_AT01b_expired_code_is_refused
+PASSED tests/test_acceptance_user_stories.py::test_AT02_patient_books_and_describes_problem
+PASSED tests/test_acceptance_user_stories.py::test_AT03_dangerous_symptoms_show_emergency_message
+PASSED tests/test_acceptance_user_stories.py::test_AT04_patient_controls_which_doctors_see_records
+PASSED tests/test_acceptance_user_stories.py::test_AT05_patient_uploads_reports
+PASSED tests/test_acceptance_user_stories.py::test_AT06_doctor_sees_whole_history_in_one_place
+PASSED tests/test_acceptance_user_stories.py::test_AT07_ai_summary_has_sources
+PASSED tests/test_acceptance_user_stories.py::test_AT08_risk_scores_from_reports
+PASSED tests/test_acceptance_user_stories.py::test_AT09_unsafe_medicine_combination_warning
+PASSED tests/test_acceptance_user_stories.py::test_AT10_doctor_working_hours_and_time_off
+PASSED tests/test_acceptance_user_stories.py::test_AT11_reception_checks_in_with_vitals
+PASSED tests/test_acceptance_user_stories.py::test_AT12_doctor_applies_online
+PASSED tests/test_acceptance_user_stories.py::test_AT13_unverified_doctor_is_denied
+PASSED tests/test_acceptance_user_stories.py::test_AT14_admin_sees_who_accessed_which_patient
+15 passed in 8.00s
